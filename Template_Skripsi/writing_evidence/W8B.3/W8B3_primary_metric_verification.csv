@@ -1,0 +1,7 @@
+"metric","unit","DLM_mean","BSC_mean","difference_DLM_minus_BSC","raw_p","holm_p","status"
+"final position error","m",0.067387,0.067817,-0.0004302404,0.0542339530,0.1084679060,"not rejected after Holm"
+"final orientation error","degree",2.3811,1.2298,1.1514,8.8381389967e-12,2.6514416990e-11,"BSC lower"
+"maximum lateral deviation","m",0.254594,0.270359,-0.0157644693,3.2124028810e-92,1.6062014405e-91,"DLM lower"
+"maximum longitudinal acceleration","m/s^2",2.595980,2.611649,-0.0156685481,0.0892879121,0.1084679060,"not rejected after Holm"
+"path-length ratio S_ideal/S_actual","dimensionless",0.951445,0.943975,0.0074701645,3.6461182664e-47,1.4584473066e-46,"DLM higher"
+

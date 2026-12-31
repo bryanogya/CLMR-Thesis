@@ -1,0 +1,22 @@
+{
+  "schema_version": "W8B3-1.0",
+  "hash_algorithm": "SHA-256",
+  "repository_commit_before_edit": "d1aa235e6118de922c651eb0347e4d4c85b3a857",
+  "branch": "writing/w8b3",
+  "protected_files": {
+    "Template_Skripsi/mainmatter/bab1.tex": "FC490FFFA0682DB9DC5436F9D5A19D44AE3F02DDD22C2E1872553DABC8D17AC3",
+    "Template_Skripsi/mainmatter/bab2.tex": "B360642A5FD6C97CE780B9F98E4F124A6C9FF73CA7078CB4AC55380F9D3FEFFA",
+    "Template_Skripsi/mainmatter/bab3.tex": "8733F5E1EEB238972E6F7AB40D5BDDCA273D884497B038F5853D188F62731410",
+    "Template_Skripsi/mainmatter/bab4.tex": "F502F39AD222B3D074F196AED0477CFE20C2A97D0AC7A96F3DC253522C077DAF",
+    "Template_Skripsi/Skripsi_main.tex": "F7CC9205E2F6513E3C7AC93E745E68F39CA709435FCB78EF1671174E10A3CB0A",
+    "Template_Skripsi/writing_evidence/W8B.2.zip": "PRESERVED_UNMODIFIED_ARTIFACT"
+  },
+  "authorized_manuscript": {
+    "Template_Skripsi/mainmatter/bab4.md": "DDEF3CC7EE1026EA44B5CC3A04CC6C3B245DD649BDE11E5F27519408834C6DC3"
+  },
+  "notes": [
+    "Chapter IV LaTeX remained read-only.",
+    "W8B.2.zip was preserved and not modified.",
+    "No simulation or PyBullet client was launched."
+  ]
+}

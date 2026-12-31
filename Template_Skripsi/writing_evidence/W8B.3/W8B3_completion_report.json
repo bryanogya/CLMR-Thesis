@@ -1,0 +1,23 @@
+{
+  "status": "W8B3_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "verified_issues": 10,
+  "resolved_issues": 8,
+  "partially_resolved_issues": 2,
+  "unresolved_issues": 4,
+  "verified_numerical_claims": 24,
+  "corrected_tables": 2,
+  "audited_figures": 14,
+  "primary_statistical_consistency": "verified; pooled paired t-test remains primary",
+  "path_length_ratio_resolution": "thesis-aligned field used; legacy inverse field remains dependency",
+  "settling_time_reconciliation": "verified; precision position-only undefined for 240/240",
+  "geometric_evaluation_reconciliation": "verified; DLM 112/120 and BSC 115/120 sampled avoidance",
+  "modified_files": ["Template_Skripsi/mainmatter/bab4.md", "Template_Skripsi/writing_evidence/W8B.3/*"],
+  "simulations": 0,
+  "pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "chapter4_latex_modified": false,
+  "chapter4_backup_status": "snapshot_created in W8B3 evidence; repository baseline remains available for exact pre-edit recovery",
+  "manual_latex_compilation_required": true,
+  "w8b4_ready_for_user_approval": false,
+  "limitations": ["physical validation pending", "sampled planar geometry", "conditional feasible-pose sampling", "legacy path-ratio field naming"]
+}

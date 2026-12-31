@@ -1,0 +1,8 @@
+"aspect","DLM","BSC","interpretation"
+"final orientation error","higher mean","lower mean","BSC descriptive advantage"
+"maximum lateral deviation","lower mean","higher mean","DLM descriptive advantage"
+"path-length ratio","higher mean","lower mean","DLM higher under thesis convention"
+"minimum sampled clearance","lower mean","higher mean","BSC descriptive advantage"
+"pose acceptance","120/120","120/120","same observed outcome, not equivalence"
+"sampled avoidance","112/120","115/120","McNemar p=0.25"
+

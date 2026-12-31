@@ -1,0 +1,8 @@
+"issue","status","resolution"
+"lateral terminology","RESOLVED","renamed maximum lateral deviation"
+"pooled versus stratified inference","RESOLVED","primary and sensitivity separated"
+"Wilcoxon reporting","RESOLVED","method and p-value documented"
+"path ratio legacy field","PARTIALLY_RESOLVED","thesis field retained; legacy dependency remains"
+"pose versus geometric success","RESOLVED","outcomes separated"
+"physical validation claims","RESOLVED_WITH_LIMITATION","simulation-only claims retained"
+

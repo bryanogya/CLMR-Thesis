@@ -1,0 +1,9 @@
+"item","count","interpretation"
+"scenario groups",12,"two sides by six nominal offsets"
+"paired initial conditions",120,"ten accepted conditions per group"
+"valid DLM executions",120,"performance observations"
+"valid BSC executions",120,"performance observations"
+"valid executions",240,"authoritative observations"
+"historical launches",241,"includes one infrastructure failure"
+"infrastructure failures",1,"excluded from performance observations"
+

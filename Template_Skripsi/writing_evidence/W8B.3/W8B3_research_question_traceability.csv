@@ -1,0 +1,7 @@
+"objective","evidence","support","limitation"
+"automatic parking system","final strategy and simulations","partial","simulation only"
+"point stabilization control","DLM/BSC frozen gains","supported in simulation","physical validation pending"
+"controller comparison","120 paired trials","supported in domain","not universal or physical"
+"pose accuracy","final errors and acceptance","supported in simulation","simulator state feedback"
+"maneuver quality","deviation, acceleration, settling, geometry","partial","no direct oscillation metric"
+

@@ -1,0 +1,10 @@
+"claim","value","source","status"
+"valid executions","240","final_phase9d4_report.json","verified"
+"paired trials","120","final_experimental_accounting.json","verified"
+"historical launches","241","final_experimental_accounting.json","verified"
+"precision position-only undefined","240/240","precision_position_settling_summary.json","verified"
+"DLM sampled avoidance","112/120","final supplementary results","verified"
+"BSC sampled avoidance","115/120","final supplementary results","verified"
+"positive planar overlaps","13","final_phase9d4_report.json","verified"
+"unexpected physical collisions","0","geometric closure","verified"
+

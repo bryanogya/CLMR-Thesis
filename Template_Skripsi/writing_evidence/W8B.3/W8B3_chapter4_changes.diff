@@ -1,0 +1,12 @@
+--- a/Template_Skripsi/mainmatter/bab4.md
++++ b/Template_Skripsi/mainmatter/bab4.md
+@@
+-| Amplitudo deviasi lateral | 120 | 0,254594 | 0,021786 | 0,262004 | 0,198619--0,285134 | m |
++| Deviasi lateral maksimum | 120 | 0,254594 | 0,021786 | 0,262004 | 0,198619--0,285134 | m |
+@@
+-| Amplitudo deviasi lateral | 120 | 0,270359 | 0,024370 | 0,278942 | 0,209103--0,304564 | m |
++| Deviasi lateral maksimum | 120 | 0,270359 | 0,024370 | 0,278942 | 0,209103--0,304564 | m |
+@@
+-#### Amplitudo Deviasi Lateral
++#### Deviasi Lateral Maksimum
+

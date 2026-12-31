@@ -538,7 +538,7 @@ Lintasan DLM bergerak menuju Goal 1, berpindah ke Goal 2 berdasarkan jarak, lalu
 |---|---:|---:|---:|---:|---:|---|
 | Galat posisi akhir | 120 | 0,067387 | 0,003307 | 0,068083 | 0,051016--0,070442 | m |
 | Galat orientasi akhir | 120 | 2,3811 | 0,9082 | 2,4379 | 0,0187--3,6938 | derajat |
-| Amplitudo deviasi lateral | 120 | 0,254594 | 0,021786 | 0,262004 | 0,198619--0,285134 | m |
+| Deviasi lateral maksimum | 120 | 0,254594 | 0,021786 | 0,262004 | 0,198619--0,285134 | m |
 | Percepatan longitudinal maksimum | 120 | 2,595980 | 0,145701 | 2,577055 | 2,274656--2,818267 | m/s$^2$ |
 | Rasio panjang lintasan | 120 | 0,951445 | 0,008145 | 0,951681 | 0,926020--0,969730 | tak berdimensi |
 | Combined pose settling time$^\ast$ | 120 | 10,3633 | 0,4225 | 10,3000 | 10,0000--12,8000 | s |
@@ -568,7 +568,7 @@ Lintasan BSC mengikuti urutan target dan aturan transisi yang sama. Perbedaan li
 |---|---:|---:|---:|---:|---:|---|
 | Galat posisi akhir | 120 | 0,067817 | 0,001670 | 0,067904 | 0,058118--0,071033 | m |
 | Galat orientasi akhir | 120 | 1,2298 | 1,1323 | 0,8052 | 0,0105--3,7826 | derajat |
-| Amplitudo deviasi lateral | 120 | 0,270359 | 0,024370 | 0,278942 | 0,209103--0,304564 | m |
+| Deviasi lateral maksimum | 120 | 0,270359 | 0,024370 | 0,278942 | 0,209103--0,304564 | m |
 | Percepatan longitudinal maksimum | 120 | 2,611649 | 0,138601 | 2,584540 | 2,307197--2,822660 | m/s$^2$ |
 | Rasio panjang lintasan | 120 | 0,943975 | 0,008950 | 0,942800 | 0,926479--0,963032 | tak berdimensi |
 | Combined pose settling time$^\ast$ | 120 | 10,3400 | 0,2461 | 10,3000 | 10,0000--11,8000 | s |
@@ -604,7 +604,7 @@ d_i=M_{\mathrm{DLM},i}-M_{\mathrm{BSC},i},
 
 dengan $i=1,\ldots,120$. Nilai negatif umumnya menguntungkan DLM untuk metrik galat, deviasi lateral, percepatan, dan waktu; untuk rasio panjang lintasan dan clearance, arah yang menguntungkan dibahas secara terpisah karena nilai yang lebih besar lebih dekat dengan tujuan metrik tersebut.
 
-Keluarga hipotesis primer dipertahankan seperti analisis sebelumnya dan terdiri atas galat posisi akhir, galat orientasi akhir, amplitudo deviasi lateral, percepatan longitudinal maksimum, dan rasio panjang lintasan. Pengujian utama menggunakan paired t-test dengan $\alpha=0{,}05$ dan koreksi Holm pada lima hipotesis. Interval bootstrap yang dilaporkan menggunakan 20.000 resampling berpasangan, seed 9025, dan stratifikasi pada 12 kelompok skenario. Analisis paired berstrata dan Wilcoxon digunakan sebagai analisis sensitivitas, bukan untuk menggantikan pengujian primer setelah hasil diketahui. Normalitas yang relevan adalah normalitas distribusi $d_i$, bukan normalitas masing-masing distribusi controller secara terpisah.
+Keluarga hipotesis primer dipertahankan seperti analisis sebelumnya dan terdiri atas galat posisi akhir, galat orientasi akhir, deviasi lateral maksimum, percepatan longitudinal maksimum, dan rasio panjang lintasan. Pengujian utama menggunakan paired t-test dengan $\alpha=0{,}05$ dan koreksi Holm pada lima hipotesis. Interval bootstrap yang dilaporkan menggunakan 20.000 resampling berpasangan, seed 9025, dan stratifikasi pada 12 kelompok skenario. Analisis paired berstrata dan Wilcoxon digunakan sebagai analisis sensitivitas, bukan untuk menggantikan pengujian primer setelah hasil diketahui. Normalitas yang relevan adalah normalitas distribusi $d_i$, bukan normalitas masing-masing distribusi controller secara terpisah.
 
 **Tabel 4.19. Ringkasan statistik primer perbedaan berpasangan**
 `\label{tab:hasil_statistik_primer_w6}`
@@ -665,9 +665,9 @@ Rata-rata combined pose settling time adalah 10,3633 s untuk DLM dan 10,3400 s u
 
 Untuk metrik posisi saja pada toleransi $0{,}10$ m, rata-rata settling time adalah 10,2842 s untuk DLM dan 10,3158 s untuk BSC. Untuk metrik orientasi saja pada toleransi $5^\circ$, rata-ratanya adalah 9,4842 s untuk DLM dan 9,1317 s untuk BSC. Angka-angka ini merupakan deskripsi tambahan dan tidak menggantikan combined pose settling time. Sebaliknya, settling time posisi saja dengan toleransi presisi Bab 2 sebesar $0{,}01$ m tetap tidak terdefinisi untuk 120 catatan DLM dan 120 catatan BSC.
 
-#### Amplitudo Deviasi Lateral
+#### Deviasi Lateral Maksimum
 
-Amplitudo deviasi lateral adalah maksimum nilai absolut jarak silang lintasan terhadap garis referensi yang menghubungkan posisi awal rear axle terukur dengan Goal 2. Oleh karena itu, metrik ini merepresentasikan penyimpangan geometris maksimum dari garis referensi; metrik tersebut tidak identik dengan osilasi, getaran, atau ketidakstabilan.
+Deviasi lateral maksimum adalah nilai absolut terbesar dari jarak silang lintasan terhadap garis referensi yang menghubungkan posisi awal rear axle terukur dengan Goal 2. Oleh karena itu, metrik ini merepresentasikan penyimpangan geometris maksimum dari garis referensi; metrik tersebut tidak identik dengan osilasi, getaran, atau ketidakstabilan.
 
 Rata-rata DLM adalah $0{,}254594$ m dan BSC $0{,}270359$ m. Perbedaan $-0{,}015764$ m menunjukkan nilai DLM lebih kecil. Jika reduksi DLM dihitung relatif terhadap rata-rata BSC, nilainya sekitar $5{,}831\%$. Paired t-test menghasilkan $p=3{,}21\times10^{-92}$ dan $p$ Holm $1{,}61\times10^{-91}$ dengan $d_z=-5{,}6345$. Hasil ini menunjukkan perbedaan statistik yang kuat pada metrik geometri lintasan, tetapi tidak berarti seluruh deviasi tersebut merupakan gerak osilasi yang tidak diinginkan. Deviasi yang lebih kecil juga tidak otomatis menyiratkan clearance obstacle yang lebih besar.
 
