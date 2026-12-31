@@ -1,0 +1,12 @@
+equation_or_topic,source,status,verification,limitation
+Kinematic bicycle model,Chapter II and frozen mathematical evidence,PASSED,Symbolic convention and nonholonomic identity,Ideal kinematic model is not the multibody plant
+Polar rho alpha beta,Chapter II and lampiranA,PASSED,Definitions and wrapped-angle convention reconciled,Polar chart singular at rho=0
+DLM control law,Chapter II patch and lampiranA,PASSED,Closed-loop substitution reproduced,Continuous ideal law only
+DLM Lyapunov derivative,Chapter II patch and lampiranA,PASSED,Cross terms cancel and derivative is non-positive,Convergence needs invariant-set argument
+BSC z transformation,Chapter II patch and lampiranB,PASSED,z=alpha-k_beta,B beta,Notation must retain controller-specific subscript
+BSC state matrix,Chapter II patch and Phase 8H evidence,PASSED,Correct for state order (beta,z),Local linearization only
+BSC Lyapunov derivative,Chapter II patch and lampiranB,PASSED,Cross terms cancel,Requires local domain and invariance conditions
+Pole matching,Phase 8G/8H and independent script,PASSED,Polynomial coefficients and poles agree,Not nonlinear equivalence
+Steering inverse,Chapter II patch and frozen interface,PASSED,Virtual/mechanical distinctions and velocity floor,Realized yaw rate depends on constraints and dynamics
+Maximum lateral deviation,W8A.1 and Chapter II patch,PASSED,Perpendicular distance from measured initial point to final-target line,Not direct oscillation metric
+Settling time,W8A.1 and Chapter II patch,PASSED,Precision position definition separated from supplementary acceptance metric,Discrete observations only

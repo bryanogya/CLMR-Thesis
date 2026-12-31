@@ -1,0 +1,14 @@
+check,value,tolerance,status
+DLM polynomial coefficient residual,1.1102230246251565e-16,1e-12,PASSED
+BSC polynomial coefficient residual,5.551115123125783e-16,1e-12,PASSED
+Angular pole 1,-3.146979612848778,1e-12,PASSED
+Angular pole 2,-0.2530203871512218,1e-12,PASSED
+Radial pole,-0.35,exact target,PASSED
+Natural frequency rad/s,0.8923284148787373,1e-12,PASSED
+Damping ratio,1.9051281699137879,1e-12,PASSED
+BSC solution 1 k_beta,0.6036928768687412,1e-12,PASSED
+BSC solution 1 k_z,3.1887074930959405,1e-12,PASSED
+BSC solution 2 k_beta,9.110592837416974,1e-12,PASSED
+BSC solution 2 k_z,0.21129250690405943,1e-12,PASSED
+Label uniqueness,0 duplicate labels,0,PASSED
+Local reference resolution,0 missing references,0,PASSED

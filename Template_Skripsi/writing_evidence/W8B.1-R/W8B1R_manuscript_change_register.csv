@@ -1,0 +1,4 @@
+change_id,file,change,status,reason
+R-001,mainmatter/bab2.tex,None applied during W8B.1-R,VERIFIED_NO_CHANGE_REQUIRED,Recovered Chapter II already contains recorded W8B.1 corrections
+R-002,mainmatter/bab2.tex,No new terminology change,VERIFIED_NO_CHANGE_REQUIRED,Deviasi Lateral Maksimum is already present
+R-003,mainmatter/bab2.tex,No new BSC matrix change,VERIFIED_NO_CHANGE_REQUIRED,(beta,z) matrix and characteristic polynomial are already correct

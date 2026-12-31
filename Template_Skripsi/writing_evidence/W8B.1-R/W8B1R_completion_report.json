@@ -1,0 +1,32 @@
+{
+  "status": "W8B1R_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "repository": "E:/Kuliah/SMT 8/SKRIPSI_RECOVERY/06_WORKING_THESIS",
+  "branch": "writing/w8b1",
+  "commit": "e710b8615b3f08e027cc8c18f162c25e4e8ed2f4",
+  "recovery_baseline": "main",
+  "working_tree_clean_before_validation": true,
+  "working_tree_status_after_validation": "only new untracked W8B.1-R evidence directory; no tracked files modified",
+  "modified_files": [],
+  "chapter2_modified": false,
+  "protected_files_modified": false,
+  "symbolic_checks": 2,
+  "numerical_checks": 12,
+  "static_label_reference_checks": 2,
+  "passed_checks": 16,
+  "failed_checks": 0,
+  "dlm_lyapunov_result": "negative_semidefinite on ideal polar domain; convergence requires invariant-set reasoning",
+  "bsc_lyapunov_result": "negative_semidefinite on the stated local domain; domain invariance is not a global conclusion",
+  "pole_matching": "verified local characteristic-polynomial/eigenvalue matching only",
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "manual_latex_compilation_required": false,
+  "user_compilation_confirmation": true,
+  "w8b2_ready": false,
+  "limitations": [
+    "byte-for-byte W8B.1 manuscript identity is not established",
+    "image-path normalization differs between recovered copies",
+    "independent LaTeX compilation was not rerun",
+    "path-length ratio reconciliation remains deferred",
+    "physical localization and hardware validation remain outside scope"
+  ]
+}
