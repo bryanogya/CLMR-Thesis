@@ -1,0 +1,8 @@
+"change_id","location","change","reason","source","status"
+"C01","bab3.tex: design and parameters","nominal/CAD/URDF distinction and exact geometry values","avoid unsupported physical-measurement claim","controller_interface.yaml; README","APPLIED"
+"C02","bab3.tex: localization","ArUco physical architecture separated from simulator state; encoder/odometry removed","approved user decision","W8B.1-R and user decision","APPLIED"
+"C03","bab3.tex: BSC section","final pole-matched gains inserted","stale values contradicted frozen configuration","frozen configuration; W8B.1-R","APPLIED"
+"C04","bab3.tex: Ackermann","virtual, CAD, and URDF steering limits distinguished","implementation mapping is not ideal-only","controller_interface.py","APPLIED"
+"C05","bab3.tex: parking state machine","final goals, transition, terminal confirmation, hold, timeout","methodology reconciliation","closure configuration and frozen metrics","APPLIED"
+"C06","bab3.tex: Monte Carlo","paired design and feasibility conditioning added","missing final methodology detail","Phase 9A/9B closure","APPLIED"
+"C07","bab3.tex: metrics","settling, lateral deviation, path ratio, geometric distinctions corrected","W8A.1/W8B.1 decisions","Chapter II and closure","APPLIED"

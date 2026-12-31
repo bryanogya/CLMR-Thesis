@@ -1,0 +1,16 @@
+W8B.2 targeted change summary
+
+Modified file: Template_Skripsi/mainmatter/bab3.tex
+Pre-edit SHA-256: 94936FF53C8A8175532AD29E6AF922C6950809A02E2F39AE81C7A806CCECCA7E
+
+Applied thematic corrections:
+- distinguished nominal dimensions, CAD values, and URDF simulation parameters;
+- replaced stale BSC gains with the frozen pole-matched gains;
+- removed encoder/odometry feedback from the physical architecture;
+- separated ArUco physical localization from simulator-state feedback;
+- documented actual CAD steering mapping and separate virtual/URDF limits;
+- documented final goals, distance transition, confirmation, hold, and timeout;
+- added paired Monte Carlo accounting and feasibility-conditioned sampling;
+- corrected metric terminology and path-ratio convention.
+
+No Chapter I, II, or IV source was modified.

@@ -1,0 +1,8 @@
+"dependency_id","topic","current_status","required_evidence","chapter3_claim"
+"P01","ArUco camera calibration","procedure described; result unavailable","calibration residual and repeatability","No completed accuracy claim"
+"P02","marker-to-rear-axle transform","geometry required","measured mounting transform","Pose reference must be transformed"
+"P03","marker loss handling","unresolved","validated recovery policy","Not claimed as validated"
+"P04","communication latency","unmeasured","timestamped end-to-end latency","Not claimed as validated"
+"P05","steering calibration","unmeasured","commanded versus measured wheel angle","Simulation mapping is not physical calibration"
+"P06","hardware dynamics","unvalidated","physical response measurements","Simulation is not hardware validation"
+"P07","encoder/odometry","not part of architecture","none","Must not be introduced"

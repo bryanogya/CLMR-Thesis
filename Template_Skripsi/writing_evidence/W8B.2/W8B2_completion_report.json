@@ -1,0 +1,49 @@
+{
+  "status": "W8B2_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "repository": "E:/Kuliah/SMT 8/SKRIPSI_RECOVERY/06_WORKING_THESIS",
+  "branch": "writing/w8b2",
+  "preflight_commit": "da1fc7900791773eec39db2cc09f87916fd4b071",
+  "recovery_baseline": "main",
+  "verified_methodological_issues": 10,
+  "resolved_issues": 9,
+  "partially_resolved_issues": 1,
+  "unresolved_issues": 5,
+  "modified_manuscript_sections": [
+    "Perancangan Perangkat Keras and Identifikasi Parameter Fisik",
+    "Perancangan Sistem Lokalisasi dan Estimasi Pose ArUco",
+    "Perancangan Sistem Kontrol and BSC parameters",
+    "Konversi Ackermann and Kalibrasi Sudut Kemudi",
+    "Arsitektur Perangkat Lunak",
+    "Algoritma Parkir Otomatis",
+    "Pengujian Kinerja Sistem and Evaluasi dan Analisis Data Sistem"
+  ],
+  "final_parameter_reconciliation": "verified with nominal/CAD/URDF distinctions",
+  "path_length_ratio_reconciliation": "final thesis convention verified; legacy inverse field discrepancy documented",
+  "localization_architecture_consistency": "consistent with ArUco-only physical localization; no wheel encoders or odometry",
+  "simulation_physical_separation": "explicitly documented",
+  "protected_files_modified": false,
+  "authorized_manuscript_file_modified": "Template_Skripsi/mainmatter/bab3.tex",
+  "pre_edit_chapter3_sha256": "94936FF53C8A8175532AD29E6AF922C6950809A02E2F39AE81C7A806CCECCA7E",
+  "post_edit_chapter3_sha256": "76D639A586E486A8CA127607918663EC699021FED414FF93BAA4E94C68AC202A",
+  "git_status_before": "clean",
+  "git_status_after": "modified bab3.tex and new W8B.2 evidence only",
+  "static_latex_validation": {
+    "duplicate_labels": 0,
+    "environment_mismatches": 0,
+    "missing_citation_keys": 0,
+    "cross_document_references": 6
+  },
+  "manual_latex_compilation_required": true,
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_physical_experiments": 0,
+  "new_statistical_hypothesis_tests": 0,
+  "w8b3_ready_for_user_approval": false,
+  "limitations": [
+    "path-ratio legacy field naming remains a cross-chapter dependency",
+    "physical localization and actuator validation remain unperformed",
+    "marker-loss policy remains unresolved",
+    "flowchart artwork does not show every terminal-policy branch",
+    "LaTeX compilation was not rerun under the restriction"
+  ]
+}

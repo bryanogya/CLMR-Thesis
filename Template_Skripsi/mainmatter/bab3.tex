@@ -87,9 +87,9 @@ Tahap studi literatur dilakukan untuk membangun landasan teoritis yang kokoh bag
 \subsection{Perancangan Perangkat Keras}
 Perancangan perangkat keras dalam penelitian ini dilaksanakan melalui dua tahapan utama, yaitu pengembangan desain robot dan konfigurasi sistem sensor untuk keperluan lokalisasi. Pada tahap pertama, desain robot difokuskan pada rancang bangun CLMR yang mengadopsi mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang (\textit{rear-wheel drive}). Tahap selanjutnya pemasangan ArUco \textit{marker} yang diposisikan secara presisi relatif terhadap titik pusat as roda belakang untuk meminimalkan kesalahan geometri saat manuver.
 \subsubsection{Desain Robot}
-Tahap perancangan mekanikal bertujuan untuk membangun struktur fisik robot yang merepresentasikan karakteristik kinematika CLMR. Desain robot dirancang menggunakan \textit{software} Autodesk Inventor 2026 dengan mengintegrasikan mekanisme \textit{stering} Ackermann pada roda depan dan sistem \textit{differential gear} pada penggerak roda belakang. Proses fabrikasi sasis utama dilakukan menggunakan metode \textit{laser cutting} pada material akrilik, sedangkan komponen mekanis kompleks seperti \textit{mounting} servo dan sistem kemudi dicetak menggunakan 3D \textit{print}. 
+Tahap perancangan mekanikal bertujuan untuk membangun struktur fisik robot yang merepresentasikan karakteristik kinematika CLMR. Desain robot dirancang menggunakan \textit{software} Autodesk Inventor 2026 dengan mengintegrasikan mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang. Proses fabrikasi sasis utama direncanakan menggunakan metode \textit{laser cutting} pada material akrilik, sedangkan komponen mekanis kompleks seperti \textit{mounting} servo dan sistem kemudi direncanakan dicetak menggunakan 3D \textit{printing}.
 
-Robot ini memiliki dimensi total panjang 45 cm, lebar 24 cm, dan tinggi 13 cm, dengan \textit{wheelbase} sepanjang 27 cm sebagaimana ditunjukkan pada Gambar \ref{fig:robot_umum}. Untuk kebutuhan lokalisasi, ArUco \textit{marker} berukuran 15 cm $\times$ 15 cm ditempatkan pada bagian atas robot, diposisikan sejajar vertikal dengan poros roda belakang sebagai titik referensi koordinat.
+Secara nominal, robot memiliki panjang 45 cm, lebar 24 cm, dan tinggi 13 cm, dengan \textit{wheelbase} sekitar 27 cm sebagaimana ditunjukkan pada Gambar \ref{fig:robot_umum}. Nilai nominal tersebut dibedakan dari parameter CAD dan parameter URDF yang digunakan pada simulasi. Untuk kebutuhan lokalisasi fisik, ArUco \textit{marker} berukuran 15 cm $\times$ 15 cm ditempatkan pada bagian atas robot. Hubungan antara pusat marker dan titik referensi kendali tetap harus ditentukan melalui transformasi geometris, sehingga marker tidak otomatis dianggap berimpit dengan titik tengah poros roda belakang.
 \begin{figure}[H]
 	\centering
 	% --- Gambar Pertama (Atas) ---
@@ -122,7 +122,7 @@ Perancangan sistem kontrol diawali dengan pemodelan kinematika untuk merepresent
 Dalam model ini, titik referensi posisi robot $(x, y)$ ditetapkan berada pada titik tengah as roda belakang, sedangkan orientasi $\theta$ adalah sudut hadap bodi robot terhadap sumbu positif $X$ global.
 
 \subsubsection{Identifikasi Parameter Fisik}
-Parameter kinematika robot ditentukan melalui pengukuran langsung pada perangkat keras yang telah dirakit. Parameter ini menjadi konstanta tetap dalam persamaan hukum kontrol. Spesifikasi dimensi dan batasan fisik robot disajikan pada Tabel \ref{tab:param_kinematika}.
+Parameter kinematika untuk perancangan kontrol ditentukan dari spesifikasi nominal dan geometri CAD, kemudian parameter numerik yang digunakan pada simulasi diambil dari konfigurasi URDF yang telah diverifikasi. Nilai tersebut bukan pengukuran eksperimental terhadap robot fisik. Spesifikasi dimensi dan batasan fisik nominal disajikan pada Tabel \ref{tab:param_kinematika}, sedangkan perbedaan antara nilai nominal dan parameter CAD/URDF dicatat dalam evaluasi model simulasi.
 
 \begin{table}[H]
 	\centering
@@ -142,7 +142,7 @@ Parameter kinematika robot ditentukan melalui pengukuran langsung pada perangkat
 		\hline
 	\end{tabularx}
 \end{table}
-Nilai batas sudut kemudi ($\delta_{max}$) sebesar $30^\circ$ (atau $\approx 0,52$ rad) ditetapkan sebagai \textit{saturation constraint} dalam program untuk melindungi mekanisme servo MG996R agar tidak melebihi jangkauan mekanis \textit{stering} Ackermann.
+Nilai pada Tabel \ref{tab:param_kinematika} merupakan spesifikasi nominal. Pada konfigurasi simulasi, nilai yang digunakan adalah $L=0{,}2699910138$ m, lebar jejak roda depan $0{,}2139211486$ m, lebar jejak roda belakang $0{,}2038489394$ m, jarak kingpin $0{,}1794219978$ m, dan radius roda $0{,}034$ m. Batas sudut virtual yang digunakan pada antarmuka simulasi adalah $26{,}6864^\circ$, sedangkan batas aman sendi kemudi pada URDF adalah $\pm30^\circ$. Keduanya tidak boleh diperlakukan sebagai parameter yang sama. Titik akhir geometri CAD yang digunakan dalam pemetaan roda adalah sekitar $30{,}0134^\circ$ untuk roda dalam dan $23{,}2425^\circ$ untuk roda luar; nilai tersebut berbeda dari batas sendi URDF.
 
 \subsubsection{Persamaan Kinematika dan Kendala Nonholonomik}
 Berdasarkan asumsi \textit{bicycle kinematic model} pada Gambar \ref{fig:kinematic model}, hubungan antara kecepatan linear ($v$) dan kecepatan sudut ($\omega$) terhadap perubahan pose robot dinyatakan dalam \eqref{eq:posisi_x} dan \ref{eq:posisi_y} untuk perubahan posisi, serta \eqref{eq:laju_orientasi} untuk perubahan orientasi. 
@@ -303,7 +303,7 @@ Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tega
 	\caption{Ilustrasi pengaturan kamera dan area kerja robot}
 	\label{fig:setup_3d_iso}
 \end{figure}
-Pada konfigurasi ini, kamera bertindak sebagai referensi kerangka global $\{W\}$ (\textit{World Frame}). Citra yang ditangkap akan diproses untuk mengekstraksi pose robot $(x, y, \theta)$ secara \textit{real-time} yang kemudian dikirimkan ke mikrokontroler.
+Pada konfigurasi ini, kamera bertindak sebagai referensi kerangka global $\{W\}$ (\textit{World Frame}). Citra yang ditangkap diproses untuk mengekstraksi pose robot $(x, y, \theta)$ dan, pada rencana implementasi fisik, hasilnya dikirimkan ke mikrokontroler. Validasi Monte Carlo pada penelitian ini tidak menggunakan kamera, melainkan menggunakan pose yang disediakan simulator sebagai keadaan terukur. Robot fisik tidak menggunakan encoder roda, odometri roda, atau fusi sensor berbasis odometri.
 
 \subsubsection{Kalibrasi Kamera dan Estimasi Pose ArUco}
 Sistem visi global memanfaatkan kamera \textit{overhead} untuk mendeteksi \textit{marker} ArUco yang ditempatkan di atas robot. Agar pembacaan posisi akurat, kamera wajib dikalibrasi untuk menghilangkan efek distorsi lensa. Proses kalibrasi dilakukan menggunakan metode \textit{chessboard calibration} dengan tahapan sebagai berikut:
@@ -598,11 +598,14 @@ Bentuk ini menggunakan koordinat polar, tetapi tetap berbeda dari hukum
 DLM karena dirancang melalui variabel virtual $\alpha$ dan error
 \textit{backstepping} $z$.
 
-Pada simulasi, digunakan nilai $k_\rho=0{,}25$,
-$k_\beta=0{,}50$, dan $k_z=1{,}20$. Nilai tersebut dipilih melalui
-penalaan awal pada skenario nominal dengan mempertimbangkan keberhasilan
-mencapai batas toleransi posisi dan orientasi. Nilai \textit{gain} ini
-digunakan secara sama pada seluruh skenario simulasi BSC.
+Pada konfigurasi akhir simulasi, digunakan nilai $k_\rho=0{,}350$,
+$k_\beta=0{,}6036928768687413$, dan
+$k_z=3{,}1887074930959405$. Nilai tersebut diperoleh melalui pencocokan
+kutub lokal terhadap pengendali DLM, bukan melalui penalaan independen BSC.
+Solusi positif lain yang memenuhi persamaan pencocokan tetap didokumentasikan
+sebagai hasil analitis, sedangkan satu solusi dipilih berdasarkan kriteria
+praktis yang telah ditetapkan sebelum validasi akhir. Kedua pengendali kemudian
+menggunakan antarmuka simulasi, batas aktuator, dan skenario yang sama.
 
 Untuk kontrol posisi statis, hukum tersebut merupakan formulasi praktis
 berbasis error polar. Kestabilan sistem keseluruhan tetap dipengaruhi oleh
@@ -624,7 +627,11 @@ Dengan melakukan inversi terhadap persamaan tersebut, diperoleh rumus konversi u
 	\delta_{target} = \arctan\left( \frac{L \omega}{v} \right)
 \end{equation}
 
-Nilai $\delta_{target}$ kemudian dibatasi oleh jangkauan mekanis maksimal servo ($\delta_{max} = 30^{\circ}$) untuk mencegah kerusakan perangkat keras:
+Nilai $\delta_{target}$ kemudian dibatasi oleh batas virtual yang digunakan
+antarmuka pengendali, sedangkan sudut roda hasil pemetaan dibatasi kembali oleh
+batas sendi URDF sebesar $\pm30^{\circ}$. Dengan demikian, batas virtual,
+sudut roda dalam/luar hasil geometri CAD, dan batas mekanis sendi merupakan
+besaran yang berbeda.
 \begin{equation}
 	\label{eq:saturation}
 	\delta_{cmd} =
@@ -638,11 +645,11 @@ Nilai $\delta_{target}$ kemudian dibatasi oleh jangkauan mekanis maksimal servo 
 di mana $\delta_{cmd}$ adalah sudut kemudi yang benar benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
 
 \subsubsection{Kalibrasi Sudut Kemudi}
-Kalibrasi sudut kemudi dilakukan untuk memastikan bahwa nilai sudut kemudi aktual kendaraan sesuai dengan sudut kemudi yang dihitung dari model kinematik pada Persamaan \ref{eq:steering_conversion}. Pada implementasi nyata, sudut kemudi yang diberikan oleh aktuator tidak selalu sama dengan sudut yang diasumsikan dalam model akibat adanya toleransi mekanik, nonlinearitas servo, serta kesalahan pemasangan.
+Pada simulasi, pemetaan sudut kemudi tidak digantikan oleh persamaan Ackermann ideal. Antarmuka menggunakan titik akhir sudut yang diturunkan dari geometri CAD, melakukan inversi numerik terhadap kelengkungan efektif roda, kemudian menerapkan batas virtual dan batas sendi URDF. Kalibrasi sudut kemudi terhadap aktuator fisik merupakan pekerjaan validasi eksperimental tersendiri dan belum dianggap selesai dalam penelitian ini.
 
-Proses kalibrasi dilakukan dengan cara memberikan beberapa nilai perintah sudut kemudi pada aktuator, kemudian mengukur sudut kemudi aktual roda depan kendaraan. Pengukuran dapat dilakukan menggunakan alat ukur sudut atau dengan mengamati perubahan orientasi kendaraan saat bergerak dengan kecepatan konstan.
+Prosedur kalibrasi fisik dapat dilakukan dengan memberikan beberapa nilai perintah sudut kemudi pada aktuator, kemudian mengukur sudut kemudi aktual roda depan kendaraan. Prosedur tersebut merupakan rencana pengujian dan tidak digunakan untuk menyatakan bahwa parameter aktuator fisik telah terkalibrasi pada tahap simulasi.
 
-Data pasangan antara sudut kemudi perintah dan sudut kemudi aktual kemudian digunakan untuk membentuk fungsi kalibrasi. Fungsi ini digunakan untuk mengoreksi sinyal kontrol sebelum dikirimkan ke aktuator kemudi sehingga sudut kemudi aktual kendaraan mendekati nilai yang dihitung menggunakan Persamaan \ref{eq:steering_conversion}.
+Data pasangan antara sudut kemudi perintah dan sudut kemudi aktual dapat digunakan untuk membentuk fungsi kalibrasi pada tahap eksperimen. Pada evaluasi simulasi, pemetaan CAD dan batas aktuator simulasi digunakan secara langsung; data kalibrasi fisik belum tersedia sebagai hasil validasi.
 
 \subsection{Implementasi Sistem}
 Pada tahap implementasi sistem, seluruh komponen kontrol diintegrasikan dalam bentuk alur pemrosesan sinyal dari masukan hingga keluaran sistem. Representasi alur tersebut ditunjukkan dalam bentuk blok diagram sistem pada Gambar \ref{fig:blok-sistem} untuk memperjelas hubungan antara referensi, kontrol, model kendaraan, serta \textit{feedback} sensor.
@@ -743,7 +750,7 @@ Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, mi
 			
 			% Baris 3: Low-Level (Bagian Bawah - Aktuator & Sensor)
 			\node [block, below=2cm of controller] (driver) {\textit{Driver} Motor\\\& Servo};
-			\node [block, right=of driver] (sensors) {Sensors\\(Encoder)};
+\t\t\t\node [block, right=of driver] (sensors) {Pose ArUco\\(Kamera)};
 			
 			
 			% --- 2. Jalur Koneksi (Panah) ---
@@ -764,7 +771,7 @@ Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, mi
 			% Umpan Balik (Feedback Ticks)
 			\draw [line] (sensors.south) -- ++(0,-0.6) 
 			-| ($(driver.west) - (0.7,0)$) 
-			|- node [label_text, near start, rotate=90] {\textit{Ticks (Feedback})} (controller.west);
+\t\t\t|- node [label_text, near start, rotate=90] {Pose $(x,y,\theta)$} (controller.west);
 			
 			
 			% --- 3. Kotak Pembungkus (Layer) ---
@@ -795,12 +802,12 @@ Pada \textit{High-Level Layer}, kamera \textit{overhead} digunakan untuk menangk
 
 Pada \textit{Low-Level Layer}, data pose robot yang diterima oleh mikrokontroler ESP32 digunakan sebagai informasi \textit{feedback} untuk proses kontrol. Nilai pose ini digunakan oleh algoritma pengendali berbasis Lyapunov untuk menghitung sinyal kontrol yang diperlukan agar robot bergerak menuju pose referensi. Hasil perhitungan pengendali berupa perintah kecepatan linear dan sudut kemudi yang kemudian dikonversi menjadi sinyal PWM untuk menggerakkan aktuator robot.
 
-Sinyal PWM tersebut dikirimkan ke \textit{driver} motor dan servo kemudi untuk menghasilkan aksi fisik pada robot. Pergerakan robot menghasilkan perubahan posisi dan orientasi yang selanjutnya diamati kembali oleh sistem persepsi visual pada \textit{High-Level Layer}. Selain itu, sensor \textit{encoder} pada robot juga digunakan untuk memantau pergerakan roda dan memberikan informasi tambahan mengenai kondisi gerak robot.
+Sinyal PWM tersebut dikirimkan ke \textit{driver} motor dan servo kemudi untuk menghasilkan aksi fisik pada robot. Pergerakan robot menghasilkan perubahan posisi dan orientasi yang, pada konfigurasi fisik yang direncanakan, diamati kembali oleh kamera \textit{overhead} melalui marker ArUco. Encoder roda dan odometri tidak digunakan sebagai sumber lokalisasi maupun sebagai masukan fusi sensor.
 
 Dengan mekanisme \textit{feedback} ini, sistem kontrol dapat secara terus-menerus memperbarui sinyal kontrol berdasarkan kondisi aktual robot sehingga robot mampu bergerak menuju pose referensi yang diinginkan.
 
 \subsubsection{Algoritma Parkir Otomatis}
-Algoritma parkir otomatis dirancang menggunakan pendekatan mesin keadaan terbatas untuk mengatur transisi target dari titik bantu (\textit{waypoint}) menuju titik parkir akhir. Algoritma utama yang diilustrasikan pada Gambar \ref{fig:flowchart_parking} dijalankan pada mikrokontroler ESP32 dengan periode sampling ($T_s$) 100 ms. Transisi target ditentukan menggunakan parameter $\epsilon_{\mathrm{trans}}$, yaitu batas jarak terhadap target aktif. Pada konfigurasi simulasi digunakan $\epsilon_{\mathrm{trans}} = 0{,}15$ m atau 15 cm. Nilai tersebut berfungsi sebagai batas perpindahan dari \textit{Goal} 1 menuju \textit{Goal} 2, bukan sebagai batas \textit{error} posisi akhir.
+Algoritma parkir otomatis dirancang menggunakan pendekatan mesin keadaan terbatas untuk mengatur transisi target dari titik bantu (\textit{waypoint}) menuju titik parkir akhir. Pada konfigurasi akhir simulasi, \textit{Goal} 1 adalah $(1{,}25,0{,}95,\pi/2)$ dan \textit{Goal} 2 adalah $(1{,}25,1{,}10,\pi/2)$ dalam kerangka arena global. Algoritma utama yang diilustrasikan pada Gambar \ref{fig:flowchart_parking} dijalankan dengan periode sampling ($T_s$) 100 ms. Transisi target ditentukan menggunakan parameter $\epsilon_{\mathrm{trans}}$, yaitu batas jarak terhadap target aktif. Pada konfigurasi simulasi digunakan $\epsilon_{\mathrm{trans}} = 0{,}15$ m atau 15 cm. Nilai tersebut berfungsi sebagai batas perpindahan dari \textit{Goal} 1 menuju \textit{Goal} 2, bukan sebagai batas \textit{error} posisi akhir. Titik bantu dipilih berdasarkan evaluasi pengembangan DLM dan kemudian digunakan bersama oleh kedua pengendali; pemilihan tersebut tidak menyatakan bahwa titik bantu optimal secara independen untuk BSC.
 \begin{figure}[H]
 	\centering
 	\begin{tikzpicture}[node distance=1.8cm, auto, >=latex, scale=0.9, transform shape]
@@ -870,13 +877,14 @@ Secara garis besar, alur logika program terdiri dari langkah-langkah berikut:
 	\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
 		\item Memeriksa jarak robot ke target aktif ($\rho$).
 		\item Jika $\rho < \epsilon_{\mathrm{trans}}$ dan target aktif adalah \textit{Goal} 1, maka sistem mengganti target aktif menjadi \textit{Goal} 2 (Slot Parkir) dan kembali ke proses pembaruan \textit{pose}.
-		\item Jika $\rho < \epsilon_{\mathrm{trans}}$ dan target aktif bukan \textit{Goal} 1 (dalam hal ini adalah \textit{Goal} 2), sistem memeriksa \textit{error} posisi dan orientasi akhir terhadap \textit{Goal} 2. Pada simulasi, misi dinyatakan selesai dan motor dihentikan apabila \textit{error} posisi memenuhi toleransi penghentian sebesar $0{,}01$ m dan \textit{error} orientasi memenuhi toleransi sebesar $5^\circ$.
+        \item Setelah \textit{Goal} 2 aktif, sistem mengevaluasi dua jalur penghentian. Kriteria presisi menggunakan toleransi posisi $0{,}01$ m dan orientasi $5^\circ$. Jalur kedua menggunakan kriteria penerimaan tesis, yaitu posisi $0{,}10$ m dan orientasi $5^\circ$ yang harus terpenuhi secara simultan selama $1{,}0$ s. Konfirmasi diulang dari awal ketika salah satu syarat dilanggar.
+        \item Setelah salah satu jalur penghentian terpicu, keadaan terminal dikunci, perintah kecepatan roda belakang diatur menjadi nol, pengendali tidak diaktifkan kembali, dan simulasi tetap diamati selama interval tahan $2{,}0$ s. Jika batas waktu kendali aktif $30$ s tercapai sebelum pemicu terminal yang sah, percobaan dicatat sebagai waktu habis dan tidak otomatis dianggap sebagai keberhasilan terminal.
 	\end{enumerate}
 	\item Kalkulasi Kontrol \\Jika kondisi berhenti belum terpenuhi, hitung kecepatan linear ($v$) dan kecepatan sudut ($\omega$) menggunakan hukum kontrol Lyapunov berdasarkan error terhadap target yang aktif.
 	\item Eksekusi Aktuator \\Konversi nilai $v$ dan $\omega$ menjadi sudut Ackermann ($\delta$) dan sinyal PWM untuk dikirim ke \textit{driver} motor serta servo.
 \end{enumerate}
 
-Proses ini berjalan secara berulang (\textit{looping}). Transisi target dari \textit{Goal} 1 ke \textit{Goal} 2 terjadi secara otomatis tanpa menghentikan laju robot, sehingga pergerakan manuver masuk ke slot parkir dapat berlangsung secara halus (\textit{smooth}) dan presisi.
+Proses ini berjalan secara berulang (\textit{looping}). Transisi target dari \textit{Goal} 1 ke \textit{Goal} 2 ditentukan oleh jarak $\rho<0{,}15$ m tanpa menghentikan robot. Pernyataan tersebut hanya menjelaskan logika transisi; keberhasilan pose, keberadaan di dalam slot, dan bebasnya lintasan dari tumpang tindih geometris dievaluasi secara terpisah.
 
 
 \subsection{Pengujian Sistem}
@@ -894,11 +902,13 @@ Pengujian sistem lokalisasi dengan kamera bertujuan untuk memvalidasi akurasi tr
 \end{equation}
 
 \subsubsection{Pengujian Kinerja Sistem}
-Pengujian kinerja sistem kontrol dilakukan dengan menerapkan algoritma \textit{Point Stabilization Control} berbasis Lyapunov pada skenario parkir tegak lurus maju (\textit{head-in perpendicular parking}). Area pengujian dimodelkan dalam koordinat Kartesius, di mana pose (posisi dan orientasi) awal robot ditetapkan sebagai $(x_0, y_0, \theta_0) = (0, 0, 0^\circ)$, sedangkan pose target parkir berada pada koordinat $(x_d, y_d, 90^\circ)$.
+Pengujian kinerja sistem kontrol dilakukan dengan menerapkan algoritma \textit{Point Stabilization Control} berbasis Lyapunov pada skenario parkir tegak lurus maju (\textit{head-in perpendicular parking}). Contoh pose awal $(x_0,y_0,\theta_0)=(0,0,0^\circ)$ dan target dengan orientasi $90^\circ$ digunakan sebagai ilustrasi model, bukan sebagai pengganti konfigurasi skenario akhir yang dijelaskan pada metodologi Monte Carlo.
 
-Proses validasi dilaksanakan secara bertahap yang mencakup pengujian simulasi dan pengujian eksperimental. Tahap simulasi bertujuan memverifikasi logika kontrol dan kestabilan global menggunakan metode Monte-Carlo pada lingkungan virtual yang dibangun menggunakan bahasa pemrograman Python dan simulator PyBullet. Sedangkan tahap eksperimental bertujuan menguji keandalan sistem terhadap dinamika fisik pada robot sesungguhnya dengan arena berukuran 2,5 m $\times$ 1,5 m.
+Proses validasi mencakup evaluasi simulasi dan rencana pengujian eksperimental. Evaluasi simulasi digunakan untuk memverifikasi perilaku pengendali, strategi parkir, integritas pencatatan, dan perbandingan kinerja pada model multibenda PyBullet; evaluasi ini tidak menjadi bukti kestabilan global atau validasi fisik. Pengujian eksperimental pada robot sesungguhnya merupakan tahap terpisah untuk menilai pengaruh dinamika fisik dan lokalisasi ArUco.
 
-Mengingat karakteristik robot dengan \textit{steering} Ackermann yang memiliki batasan \textit{nonholonomik} dan tidak bisa bergeser ke samping, strategi navigasi dalam pengujian ini menerapkan pendekatan dua tahap. Robot tidak langsung diperintahkan menuju target akhir, melainkan diarahkan terlebih dahulu ke titik bantu (\textit{waypoint}) di depan slot parkir (\textit{Goal} 1). Tujuannya adalah untuk melakukan \textit{alignment} agar tubuh robot sejajar dengan slot parkir. Setelah orientasi robot lurus, target kontrol otomatis dialihkan menuju titik akhir di dalam area parkir (\textit{Goal} 2). Strategi ini diterapkan untuk meminimalisasi \textit{error} sudut saat memasuki area sempit sehingga parkir menjadi lebih presisi.
+Pada evaluasi Monte Carlo akhir, kondisi awal dikelompokkan menjadi dua sisi dan enam offset orientasi nominal, yaitu $0^\circ$, $10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$. Posisi nominal sisi kiri adalah $(0{,}25,0{,}15)$ m dengan $\theta=\text{offset}$, sedangkan sisi kanan adalah $(2{,}25,0{,}15)$ m dengan $\theta=180^\circ-\text{offset}$, dengan representasi sudut ekuivalen setelah pembungkusan. Setiap kelompok berisi sepuluh pasangan kondisi awal yang digunakan oleh DLM dan BSC, sehingga terdapat 120 kondisi awal berpasangan dan 240 eksekusi pengendali yang valid. Kondisi yang diterima berasal dari distribusi usulan yang disaring berdasarkan kelayakan geometris; oleh karena itu, sampel akhir tidak dinyatakan sebagai sampel seragam bebas tanpa syarat.
+
+Mengingat karakteristik robot dengan \textit{steering} Ackermann yang memiliki batasan \textit{nonholonomik} dan tidak bisa bergeser ke samping, strategi navigasi dalam pengujian ini menerapkan pendekatan dua tahap. Robot tidak langsung diperintahkan menuju target akhir, melainkan diarahkan terlebih dahulu ke titik bantu (\textit{waypoint}) di depan slot parkir (\textit{Goal} 1). Tujuannya adalah untuk melakukan \textit{alignment} agar tubuh robot sejajar dengan slot parkir. Setelah orientasi robot mendekati arah slot, target kontrol otomatis dialihkan menuju titik akhir di dalam area parkir (\textit{Goal} 2). Strategi ini dimaksudkan untuk mengurangi galat orientasi pada tahap pendekatan, tetapi tidak menjamin bebas hambatan geometris atau kesetaraan kinerja kedua pengendali pada seluruh kondisi awal.
 
 Untuk mengevaluasi performa pada kedua tahapan tersebut, dirancang dua skenario manuver standar sebagai berikut:
 \begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*,labelsep=1em]
@@ -1063,11 +1073,11 @@ Tahap evaluasi dan analisis data dilakukan untuk memvalidasi performa
 algoritma \textit{point stabilization} berbasis Lyapunov melalui dua skema
 utama, yaitu simulasi numerik dan pengujian eksperimental pada perangkat
 keras. Pada simulasi numerik, digunakan toleransi posisi akhir sebesar
-$0{,}01$ m atau $1$ cm sebagai kriteria penghentian simulasi. Toleransi
+$0{,}01$ m atau $1$ cm sebagai salah satu jalur penghentian presisi. Toleransi
 tersebut digunakan untuk mengevaluasi kemampuan kontrol dalam mencapai
 pose akhir secara presisi pada kondisi simulasi yang tetap. Pada
-setiap percobaan, posisi dan orientasi robot diamati menggunakan sistem
-kamera eksternal berbasis ArUco \textit{marker} untuk menghitung
+setiap percobaan simulasi, posisi dan orientasi robot dihitung dari keadaan
+simulator pada titik referensi poros roda belakang untuk menghitung
 \textit{error} posisi ($e_p$) dan \textit{error} orientasi ($e_\theta$)
 terhadap target yang telah ditentukan. Standar keberhasilan manuver
 ditetapkan menggunakan batas toleransi absolut, yaitu \textit{error}
@@ -1079,12 +1089,15 @@ sistem kemudi, dan error pembacaan sistem lokalisasi.
 
 Analisis data selanjutnya berfokus pada penilaian kualitas manuver dan
 konsistensi sistem menggunakan parameter kinerja yang telah dirumuskan pada
-Bab \ref{Bab2}. Kriteria evaluasi mencakup pengukuran \textit{settling
-time} ($t_s$), yang dihitung sejak robot mulai bergerak hingga posisi dan
-orientasinya menetap di dalam batas toleransi absolut. Selain itu,
-kestabilan konvergensi dievaluasi berdasarkan amplitudo osilasi lateral,
-sedangkan kualitas perubahan kecepatan dievaluasi berdasarkan percepatan
-maksimum. Efisiensi gerak dievaluasi menggunakan rasio efisiensi lintasan.
-Seluruh hasil evaluasi ini kemudian dibandingkan dengan kinerja BSC untuk
-memvalidasi efektivitas serta keunggulan metode Lyapunov langsung dalam
-menghasilkan manuver parkir yang stabil, efisien, dan responsif.
+Bab \ref{Bab2}. Kriteria evaluasi mencakup pengukuran \textit{settling time}
+($t_s$) posisi berdasarkan definisi presisi asli dan metrik tambahan
+\textit{settling time} pose yang menggunakan penerimaan posisi $0{,}10$ m dan
+orientasi $5^\circ$. Deviasi lintasan dievaluasi menggunakan Deviasi Lateral
+Maksimum, yaitu penyimpangan geometris maksimum terhadap garis referensi;
+metrik ini tidak disebut sebagai pengukuran langsung osilasi. Kualitas
+perubahan gerak dievaluasi menggunakan percepatan longitudinal, percepatan
+sudut, dan jerk, sedangkan efisiensi gerak dievaluasi menggunakan
+$R_L=S_{ideal}/S_{act}$. Keberhasilan pose, keberhasilan tahan, containment
+geometris, dan penghindaran geometris tersampel dicatat sebagai keluaran yang
+berbeda. Seluruh prosedur ini digunakan untuk membandingkan DLM dan BSC tanpa
+mengubah perbedaan antara verifikasi simulasi dan validasi robot fisik.
