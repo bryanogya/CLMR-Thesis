@@ -1,0 +1,7 @@
+"file","location","change","source","status"
+"mainmatter/bab1.tex","background proposal","removed encoder; separated simulation from physical localization","W8B.2/W8A.1 decisions","APPLIED"
+"mainmatter/bab1.tex","limitations","qualified ideal no-slip model and renamed lateral metric","W8A.1/W8B.2","APPLIED"
+"mainmatter/bab4.md","4.2.1 simulator feedback","removed encoder/odometry implication","W8B.2 localization audit","APPLIED"
+"mainmatter/bab2.tex","none","no change; verified terminology already reconciled","W8B.1-R","NO CHANGE"
+"mainmatter/bab3.tex","none","no change; W8B.2 already reconciled","W8B.2","NO CHANGE"
+

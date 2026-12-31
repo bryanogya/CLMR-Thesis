@@ -1,0 +1,8 @@
+"item","expected","chapter2","chapter3","chapter4","status"
+"rear-axle reference","midpoint rear axle","verified","verified","verified","consistent"
+"DLM gains","0.350, 3.400, 6.500","verified","verified","verified","consistent"
+"BSC gains","0.350, 0.6036928768687413, 3.1887074930959405","verified","verified","verified","consistent"
+"pole matching","local eigenvalue matching","verified","verified","verified","qualified"
+"stability scope","ideal assumptions only","qualified","qualified","qualified","consistent"
+"steering mapping","CAD-derived numerical mapping","verified","verified","verified","consistent"
+

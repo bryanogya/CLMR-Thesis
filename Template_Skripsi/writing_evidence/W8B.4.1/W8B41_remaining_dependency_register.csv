@@ -1,0 +1,12 @@
+"dependency","class","status","blocks_academic_refinement","required_stage"
+"camera calibration","physical validation","pending","no","physical experiment"
+"ArUco pose accuracy","physical validation","pending","no","physical experiment"
+"marker-loss handling","physical validation","pending","no","physical experiment"
+"actuator and steering calibration","physical validation","pending","no","physical experiment"
+"physical automatic parking","physical validation","pending","no","physical experiment"
+"continuous collision avoidance","methodological limitation","pending","no","W8C qualification"
+"legacy path-ratio field name","cross-chapter substantive","partial","no","W8C/W9"
+"citation and novelty verification","editorial/citation","deferred","no","W8C"
+"terminal repetition and mixed terminology","editorial","deferred","no","W8C"
+"Markdown-to-LaTeX integration","integration","pending","yes for final manuscript","W9"
+

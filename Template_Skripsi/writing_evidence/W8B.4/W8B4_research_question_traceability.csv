@@ -1,0 +1,6 @@
+"question","objective","theory","method","metric/result","claim","limitation"
+"RQ1","system design","CLMR and point stabilization","simulation integration and strategy","240 valid executions","system implemented in simulation","physical validation pending"
+"RQ1","localization","ArUco architecture","planned camera procedure; simulator state for evaluation","no physical accuracy result","architecture specified","marker loss/calibration pending"
+"RQ2","performance","DLM/BSC and Lyapunov assumptions","paired Monte Carlo","pose and motion metrics","comparison supported in tested domain","not universal stability"
+"RQ2","geometric quality","footprint evaluation","sampled planar geometry","112/120 and 115/120","geometric differences observed","sampling and projection limitations"
+

@@ -1,0 +1,8 @@
+"authority","source","role","status"
+"chapter sources","Template_Skripsi/mainmatter/bab1.tex-bab4.tex","manuscript definitions","audited"
+"methodology evidence","Template_Skripsi/writing_evidence/W8B.2","reconciled methodology","authoritative for reconciliation"
+"results evidence","Template_Skripsi/writing_evidence/W8B.3","reconciled results","authoritative for reporting"
+"simulation closure","results/phase9/final_evaluation_closure/run_20261231_114219","final metrics and accounting","authoritative"
+"frozen baseline","results/phase8/frozen_baseline/run_20261223_171722","configuration and implementation","authoritative"
+"physical plan","Chapter III physical sections","planned hardware procedure","not completed evidence"
+

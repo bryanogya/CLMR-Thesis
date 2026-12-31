@@ -1,0 +1,9 @@
+"file","location","change","issue_id","status"
+"mainmatter/bab1.tex","background","CLMR claims contextualized","I01","APPLIED"
+"mainmatter/bab1.tex","control motivation","tracking/path following/stabilization distinguished","I02,I03","APPLIED"
+"mainmatter/bab1.tex","localization","ArUco primary; no encoder/odometry","I04","APPLIED"
+"mainmatter/bab1.tex","scope","prototype testing stated as planned","I05","APPLIED"
+"mainmatter/bab1.tex","acceptance threshold","inclusive inequalities","I06","APPLIED"
+"mainmatter/bab4.md","gain ranking","maximum lateral deviation terminology","I08","APPLIED"
+"mainmatter/bab4.md","pole matching","local eigenvalue interpretation","I09","APPLIED"
+

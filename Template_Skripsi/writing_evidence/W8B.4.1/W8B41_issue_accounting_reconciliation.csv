@@ -1,0 +1,7 @@
+"category","count","issue_ids","mutually_exclusive"
+"RESOLVED",8,"I01,I02,I03,I04,I05,I06,I08,I09","yes"
+"PARTIALLY_RESOLVED",3,"I07,I10,I11","yes"
+"UNRESOLVED_OR_DEFERRED",1,"I12","yes"
+"TOTAL_UNIQUE",12,"I01-I12","yes"
+"overlapping_W8B4_reported_count",4,"legacy ratio, physical validation, citations/editorial, integration","no; informational overlap"
+

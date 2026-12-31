@@ -1,0 +1,10 @@
+"metric","definition","unit","class","chapter4_result","status"
+"final position error","distance to Goal 2 at final observation","m","primary","DLM 0.067387; BSC 0.067817","consistent"
+"final orientation error","wrapped absolute orientation error","degree","primary","DLM 2.3811; BSC 1.2298","consistent"
+"precision settling","0.01 m position sustained to endpoint","s","original","undefined 240/240","consistent"
+"combined pose settling","Goal 2; 0.10 m and 5 degree sustained","s","supplementary","DLM 10.3633; BSC 10.3400","consistent"
+"maximum lateral deviation","max absolute perpendicular distance to initial-target line","m","primary","DLM 0.254594; BSC 0.270359","consistent"
+"path-length ratio","S_ideal/S_actual","dimensionless","primary","DLM 0.951445; BSC 0.943975","qualified legacy field"
+"pose acceptance","0.10 m and 5 degree","binary","supplementary","120/120 each","consistent"
+"sampled avoidance","no sampled planar overlap","binary","supplementary","DLM 112/120; BSC 115/120","qualified"
+

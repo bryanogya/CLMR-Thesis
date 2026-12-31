@@ -90,7 +90,7 @@ Nilai `force` untuk joint rotasi dinyatakan sebagai batas torsi kendali dalam sa
 
 Pada setiap interval, keadaan robot dibaca pada titik tengah gandar belakang, kesalahan pose terhadap target aktif dihitung, dan pengendali menghasilkan kecepatan longitudinal serta kemudi virtual. Kemudi virtual dipetakan menjadi sudut roda kiri dan kanan, kecepatan roda belakang dihitung, kemudian perintah aktuator diterapkan. Setelah langkah fisika selesai, keadaan aktual, perintah, saturasi, dan informasi kontak dicatat. DLM dan BSC menggunakan model simulasi, antarmuka keadaan, pemetaan aktuator, dan format evaluasi yang sama.
 
-State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera, marker ArUco, dan sensor robot. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, *noise* encoder, atau penggabungan odometri. Pada naskah final, uraian mengenai PyBullet perlu dilengkapi rujukan platform; kunci bibliografi yang terverifikasi belum ditemukan pada berkas bibliografi proyek yang diaudit.
+State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera dan marker ArUco. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, ketidakpastian lokalisasi, atau kehilangan marker pada sistem fisik. Pada naskah final, uraian mengenai PyBullet perlu dilengkapi rujukan platform; kunci bibliografi yang terverifikasi belum ditemukan pada berkas bibliografi proyek yang diaudit.
 
 #### Validasi Model Simulasi
 
@@ -158,7 +158,7 @@ Pencarian numerik dilakukan dari coarse ke fine. Ruang Cartesian coarse memiliki
 
 Angka tersebut membedakan kandidat, catatan evaluasi kandidat-skenario, dan simulasi baru. Tahap extended menambahkan offset nominal $10^\circ$, $15^\circ$, dan $45^\circ$ pada sisi kiri dan kanan. Penyaring gain positif adalah penyaring ruang pencarian, bukan bukti kestabilan sistem terbatas.
 
-Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, amplitudo lateral, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot.
+Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, deviasi lateral maksimum, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot. Nama field historis pada evaluator dipertahankan hanya untuk traceability dan tidak mengubah interpretasi metrik sebagai deviasi geometris.
 
 \begin{equation}
 J_{\mathrm{pose}}=\frac{1}{n}\sum_{i=1}^{n}\left(\frac{e_{p,i}}{\varepsilon_{p,\mathrm{tuning}}}+\frac{|e_{\theta,i}|}{\varepsilon_{\theta,\mathrm{tuning}}}\right),
@@ -268,7 +268,7 @@ Kedua pengendali memiliki polinom lokal $P(s)=s^2+3{,}4s+0{,}79625$ dengan pole 
 
 ##### Batas interpretasi *pole matching*
 
-*Pole matching* menyamakan dinamika galat linear lokal tanpa saturasi. DLM dan BSC tetap berbeda pada struktur nonlinear, variabel bantu, respons transien, pemetaan aktuator, kendala nonholonomik, dan perpindahan waypoint. Desain ini mengurangi satu sumber perbedaan pada dinamika nominal, tetapi tidak menyamakan seluruh perilaku atau menjamin perbandingan yang adil pada semua kondisi. BSC juga tidak dioptimasi nonlinear secara independen setelah pencocokan, sehingga pemilihan solusi berpotensi dipengaruhi oleh gain DLM yang telah ditetapkan.
+*Pole matching* menghasilkan eigenvalue yang sama pada model galat linear lokal kedua pengendali berdasarkan asumsi model ideal tanpa saturasi. Hal tersebut tidak menyamakan matriks keadaan, koordinat keadaan, respons transien, dinamika nonlinear, perintah aktuator, atau perilaku konvergensi global. DLM dan BSC tetap berbeda pada struktur nonlinear, variabel bantu, pemetaan aktuator, kendala nonholonomik, dan perpindahan waypoint. BSC juga tidak dioptimasi nonlinear secara independen setelah pencocokan, sehingga pemilihan solusi berpotensi dipengaruhi oleh gain DLM yang telah ditetapkan.
 
 ### 4.2.3 Validasi Strategi Parkir Otomatis
 
@@ -767,7 +767,7 @@ Kinerja akhir merupakan hasil gabungan gain, dua target, transisi berbasis jarak
 
 Model yang digunakan merupakan representasi rigid-body berbasis CAD dengan penyederhanaan pada drivetrain, aktuasi roda belakang, steering mechanism, friction, dan contact response. Internal rack-and-pinion dynamics, backlash, compliance, serta parameter actuator dan friction yang terkalibrasi secara eksperimental belum tersedia. Verifikasi geometri, struktur, dan perilaku numerik simulasi tidak sama dengan validasi model terhadap robot fisik.
 
-State feedback berasal dari simulator. Eksperimen ini tidak mengukur error ArUco, kalibrasi kamera, homography, noise encoder, odometry drift, communication latency, localization dropout, atau kinerja sensor fusion. Dengan demikian, hasil tidak dapat dipakai untuk menyatakan bahwa sistem lokalisasi fisik telah tervalidasi.
+State feedback berasal dari simulator. Eksperimen ini tidak mengukur error ArUco, kalibrasi kamera, homography, communication latency, atau localization dropout pada sistem lokalisasi fisik. Sistem fisik yang direncanakan tidak menggunakan encoder roda, odometri roda, atau sensor fusion berbasis odometri. Dengan demikian, hasil tidak dapat dipakai untuk menyatakan bahwa sistem lokalisasi fisik telah tervalidasi.
 
 Domain eksperimen terbatas pada satu konfigurasi robot, satu arena, satu slot, satu target akhir, satu waypoint, dan dua belas strata kondisi awal feasible. Randomisasi hanya berlaku pada pose awal yang lolos penyaringan geometri. DLM dituning sebelum BSC ditentukan melalui pole matching, sementara waypoint dipilih terutama berdasarkan evaluasi DLM. Desain ini mengontrol plant, actuator constraints, target, dan termination strategy agar sama, tetapi tidak membandingkan seluruh keluarga controller setelah optimasi nonlinear independen yang setara.
 

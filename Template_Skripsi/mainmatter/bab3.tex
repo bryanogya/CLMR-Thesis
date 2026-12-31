@@ -750,7 +750,7 @@ Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, mi
 			
 			% Baris 3: Low-Level (Bagian Bawah - Aktuator & Sensor)
 			\node [block, below=2cm of controller] (driver) {\textit{Driver} Motor\\\& Servo};
-\t\t\t\node [block, right=of driver] (sensors) {Pose ArUco\\(Kamera)};
+			\node [block, right=of driver] (sensors) {Pose ArUco\\(Kamera)};
 			
 			
 			% --- 2. Jalur Koneksi (Panah) ---
@@ -771,7 +771,7 @@ Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, mi
 			% Umpan Balik (Feedback Ticks)
 			\draw [line] (sensors.south) -- ++(0,-0.6) 
 			-| ($(driver.west) - (0.7,0)$) 
-\t\t\t|- node [label_text, near start, rotate=90] {Pose $(x,y,\theta)$} (controller.west);
+			|- node [label_text, near start, rotate=90] {Pose $(x,y,\theta)$} (controller.west);
 			
 			
 			% --- 3. Kotak Pembungkus (Layer) ---

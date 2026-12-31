@@ -1,0 +1,9 @@
+"dependency","status","required evidence"
+"ArUco calibration accuracy","pending","measured camera and pose error"
+"marker-loss handling","pending","validated recovery policy"
+"communication latency","pending","timestamped hardware measurements"
+"steering calibration","pending","measured wheel-angle response"
+"actuator/friction calibration","pending","physical response measurements"
+"physical parking trials","pending","controlled hardware experiments"
+"simulation-to-hardware comparison","pending","matched physical and simulation dataset"
+

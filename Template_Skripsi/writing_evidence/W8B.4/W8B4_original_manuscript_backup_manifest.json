@@ -1,0 +1,10 @@
+{
+  "backup_files": [
+    "W8B4_original_chapter1_backup.tex",
+    "W8B4_original_chapter2_backup.tex",
+    "W8B4_original_chapter3_backup.tex",
+    "W8B4_original_chapter4_md_backup.md"
+  ],
+  "created_before_authorized_revisions": true,
+  "chapter4_latex_protected": true
+}

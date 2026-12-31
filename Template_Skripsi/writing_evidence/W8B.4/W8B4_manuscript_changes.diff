@@ -1,0 +1,17 @@
+--- a/Template_Skripsi/mainmatter/bab1.tex
++++ b/Template_Skripsi/mainmatter/bab1.tex
+@@
+-Sistem lokalisasi dan estimasi pose akan menggunakan ArUco marker dan encoder motor.
++Sistem lokalisasi fisik dan estimasi pose direncanakan menggunakan kamera overhead dan ArUco marker, sedangkan evaluasi simulasi menggunakan keadaan robot yang disediakan simulator.
+@@
+-tanpa mempertimbangkan efek dinamis seperti slip ban.
++tidak memasukkan slip ban; respons kontak multibodi simulasi dibedakan dari model kinematika ideal.
+@@
+-amplitudo osilasi lateral, percepatan maksimum sebagai laju perubahan kecepatan, dan rasio efisiensi lintasan.
++deviasi lateral maksimum, percepatan longitudinal dan sudut, jerk, settling time, serta rasio panjang lintasan.
+--- a/Template_Skripsi/mainmatter/bab4.md
++++ b/Template_Skripsi/mainmatter/bab4.md
+@@
+-State feedback ... kamera, marker ArUco, dan sensor robot ... noise encoder ... odometri.
++State feedback ... kamera dan marker ArUco ... ketidakpastian lokalisasi dan kehilangan marker pada sistem fisik.
+

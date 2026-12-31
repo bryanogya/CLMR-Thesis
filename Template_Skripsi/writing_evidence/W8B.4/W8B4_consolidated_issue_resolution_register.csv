@@ -1,0 +1,10 @@
+"issue_id","source","status","affected_area","required_action"
+"W8A-METRIC","W8A.1","RESOLVED","Chapter I/IV","use maximum lateral deviation"
+"W8B1-POLAR","W8B.1-R","RESOLVED","Chapter II-IV","retain verified conventions"
+"W8B2-LOCALIZATION","W8B.2","RESOLVED","Chapter I/III/IV","ArUco separated from simulator state"
+"W8B2-PATH","W8B.2","PARTIALLY_RESOLVED","Chapter II-IV","future legacy field harmonization"
+"W8B3-RESULTS","W8B.3","RESOLVED","Chapter IV","statistics and geometric semantics aligned"
+"W8B4-TITLE","W8B.4","RESOLVED_WITHOUT_CHANGE","title/frontmatter","title has no odometry"
+"W8B4-PHYSICAL","W8B.4","REQUIRES_PHYSICAL_VALIDATION","all chapters","calibration and hardware evidence"
+"W8B4-CITATIONS","W8B.4","DEFERRED_TO_W8C","background","verify novelty and platform citations"
+

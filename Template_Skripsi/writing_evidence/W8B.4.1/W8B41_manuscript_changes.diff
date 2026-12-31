@@ -1,0 +1,20 @@
+--- a/Template_Skripsi/mainmatter/bab1.tex
++++ b/Template_Skripsi/mainmatter/bab1.tex
+@@
+-Sistem ini akan diuji melalui evaluasi simulasi dan, apabila dilaksanakan, validasi prototipe di laboratorium.
++Sistem ini akan diuji melalui evaluasi simulasi dan pengujian eksperimental pada prototipe CLMR skala kecil di lingkungan laboratorium.
+@@
+-Sistem lokalisasi ... encoder motor.
++Sistem lokalisasi fisik ... kamera overhead tanpa encoder roda atau odometri.
+@@
+-error posisi di bawah 10 cm dan error orientasi di bawah 5 derajat
++error posisi paling besar 0,10 m dan error orientasi paling besar 5 derajat
+--- a/Template_Skripsi/mainmatter/bab4.md
++++ b/Template_Skripsi/mainmatter/bab4.md
+@@
+-amplitudo lateral
++deviasi lateral maksimum
+@@
+-Pole matching menyamakan dinamika galat linear lokal tanpa saturasi.
++Pole matching menghasilkan eigenvalue yang sama pada model galat linear lokal kedua pengendali berdasarkan asumsi model ideal tanpa saturasi.
+

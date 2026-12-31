@@ -1,0 +1,22 @@
+{
+  "status": "W8B41_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "unique_issues_reviewed": 12,
+  "mutually_exclusive_counts": {"resolved": 8, "partially_resolved": 3, "unresolved_or_deferred": 1},
+  "official_title_preserved": true,
+  "research_questions_preserved": true,
+  "research_objectives_preserved": true,
+  "localization_consistent": true,
+  "physical_scope_consistent": true,
+  "acceptance_threshold_consistent": true,
+  "path_length_ratio_status": "academic lineage established; legacy naming remains dependency",
+  "remaining_substantive_blockers": ["physical validation", "legacy field naming"],
+  "remaining_editorial_tasks": ["W8C citation and language review", "W9 Markdown-to-LaTeX integration"],
+  "modified_files": ["Template_Skripsi/mainmatter/bab1.tex", "Template_Skripsi/mainmatter/bab4.md", "Template_Skripsi/writing_evidence/W8B.4.1/*"],
+  "simulations": 0,
+  "pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "manual_latex_compilation_required": true,
+  "w8c_ready_for_user_approval": true,
+  "physical_validation_complete": false
+  ,"backup_limitation": "required backup filenames were restored as current revision snapshots; W8B.4 baseline remains the pre-edit evidence boundary"
+}

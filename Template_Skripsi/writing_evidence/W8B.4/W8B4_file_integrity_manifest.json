@@ -1,0 +1,25 @@
+{
+  "schema_version": "W8B4-1.0",
+  "hash_algorithm": "SHA-256",
+  "repository_commit_before_edit": "8b2ded64fb179019af4a69123d7f0c1015ec3bc4",
+  "branch": "writing/w8b4",
+  "protected_files": {
+    "Template_Skripsi/mainmatter/bab2.tex": "B360642A5FD6C97CE780B9F98E4F124A6C9FF73CA7078CB4AC55380F9D3FEFFA",
+    "Template_Skripsi/mainmatter/bab3.tex": "8733F5E1EEB238972E6F7AB40D5BDDCA273D884497B038F5853D188F62731410",
+    "Template_Skripsi/mainmatter/bab4.tex": "F502F39AD222B3D074F196AED0477CFE20C2A97D0AC7A96F3DC253522C077DAF",
+    "Template_Skripsi/Skripsi_main.tex": "F7CC9205E2F6513E3C7AC93E745E68F39CA709435FCB78EF1671174E10A3CB0A"
+  },
+  "authorized_revisions": {
+    "Template_Skripsi/mainmatter/bab1.tex": "D5103CC4931BCA852D529AEB5746A49B7C4BFAEF8C7D8BA150E33B245AF2F61C",
+    "Template_Skripsi/mainmatter/bab4.md": "C8B0469D26974DAFA6D5D3C47734DCDEF830E7789AC69321AB3E3491FFDEBF2E"
+  },
+  "backup_files": [
+    "W8B4_original_chapter1_backup.tex",
+    "W8B4_original_chapter2_backup.tex",
+    "W8B4_original_chapter3_backup.tex",
+    "W8B4_original_chapter4_md_backup.md"
+  ],
+  "simulation_count": 0,
+  "pybullet_client_count": 0,
+  "new_statistical_test_count": 0
+}

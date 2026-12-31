@@ -1,0 +1,10 @@
+"term","chapter1","chapter2","chapter3","chapter4","status"
+"car-like mobile robot","CLMR","CLMR","CLMR","CLMR","consistent"
+"point stabilization","used","defined","implemented","evaluated","consistent"
+"rear-axle midpoint","implicit/target pose","controller reference","simulation reference","metric reference","clarified"
+"virtual steering angle","not detailed","defined","mapped to wheels","reported separately","consistent"
+"pose acceptance","10 cm/5 degree","metric context","terminal policy","120/120","consistent"
+"maximum lateral deviation","corrected","defined","metric distinction","reported","corrected"
+"path-length ratio","not detailed","S_ideal/S_actual","same convention","same convention; legacy qualified","qualified"
+"geometric success","not detailed","defined supplementary","methodology","112/120 and 115/120","consistent"
+
