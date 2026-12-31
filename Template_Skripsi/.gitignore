@@ -1,0 +1,27 @@
+# LaTeX generated files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.loa
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Build directories
+/build/
+/out/
+
+# Editor
+.vscode/

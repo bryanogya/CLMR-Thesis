@@ -1,0 +1,522 @@
+% Kelas Dokumen dengan ukuran huruf 12pt, format buku satu sisi (Tidak bolak balik).
+\documentclass[12pt,oneside]{book}
+
+% warna dan tabel
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+
+% font
+\usepackage{fontspec}
+\usepackage{unicode-math}
+
+
+\setmainfont{Times New Roman}
+\setmathfont[Scale=MatchLowercase, StylisticSet=1]{Cambria Math}
+
+\unimathsetup{
+	math-style=ISO,
+	bold-style=ISO
+}
+
+% bahasa dokumen
+\usepackage{polyglossia}
+\setdefaultlanguage[variant=indonesian]{malay}
+
+% sitasi
+\usepackage[style=apa,backend=biber]{biblatex}
+% Mencegah error karena tidak ada file bahasa-apa.lbx
+\DeclareLanguageMapping{malay}{english-apa}
+\DeclareLanguageMapping{indonesian}{english-apa}
+\DeclareLanguageMapping{bahasa}{english-apa}
+%
+\DefineBibliographyStrings{english}{
+	and = {dan},
+	andothers = {dkk.,}
+}
+
+\addbibresource{new_ref.bib}
+\setlength{\bibhang}{1cm}       % Indentasi baris kedua 1 cm
+\setlength{\bibitemsep}{8pt}    % Jarak antar kepustakaan 8 poin
+\renewcommand*{\bibfont}{\interlinepenalty 10000\relax} % Mencegah referensi terpotong di beda halaman
+
+% micro typography
+\usepackage[protrusion=true]{microtype}
+\tolerance=2000
+%\pretolerance=1000
+\emergencystretch=5em
+\hfuzz=1pt
+\hbadness=2000
+
+% matematika
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amstext}
+\usepackage{mathtools}
+\usepackage{amscd}
+
+% gambar
+\usepackage{graphicx}
+\usepackage{graphics}
+\usepackage{subcaption}
+\usepackage{adjustbox}
+\usepackage{newfloat}
+\usepackage{float}
+
+% layout
+\usepackage{textcomp}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{layout}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\setlength{\parindent}{0.38in}
+\usepackage{ragged2e}
+\usepackage[titles]{tocloft}
+
+% tabel tambahan
+\usepackage{calc}
+
+% halaman landscape
+\usepackage{pdflscape}
+\usepackage{afterpage}
+
+% judul dan daftar isi
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{etoolbox}
+
+% kode program
+\usepackage{listings}
+
+% referensi silang
+\usepackage{xr}
+
+
+
+% gambar pdf
+\usepackage{pdfpages}
+
+% simbol tambahan
+\usepackage{units}
+\usepackage{upgreek}
+
+% counter
+\usepackage{chngcntr}
+
+% caption
+\usepackage[labelsep=space,skip=10pt,font=small]{caption}
+
+% tikz
+\usepackage{tikz}
+\usetikzlibrary{
+	shapes.geometric,
+	arrows,
+	calc,
+	positioning,
+	arrows.meta,
+	patterns,
+	fit,
+	backgrounds,
+	bending,
+	decorations.markings,
+	quotes,
+	angles
+}
+
+% hyperlink harus hampir terakhir
+\usepackage[
+bookmarks,
+pdftitle={Skripsi},
+pdfauthor={Bryan Ogya Kusuma},
+bookmarksnumbered=false,
+hypertexnames=false,
+colorlinks=true,
+unicode,
+linkcolor=black,
+citecolor=black,
+urlcolor=black
+]{hyperref}
+
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+
+\makeatletter
+\patchcmd{\@afterheading}
+{\@nobreaktrue}
+{\@nobreakfalse}
+{}{}
+\makeatother
+
+\titleformat{name=\chapter,numberless}[block]
+{\normalfont\bfseries\centering\fontsize{12}{12}\selectfont}
+{}{0pt}{\MakeUppercase}
+
+\titlespacing*{name=\chapter,numberless}{0pt}{-30pt}{12pt}
+
+\DeclareFloatingEnvironment[
+    fileext=lod,
+    listname={Daftar Kode},
+    name=Kode,
+    placement=!htbp,
+]{kode}
+
+%\setlist[enumerate]{labelsep=0.1em}  % adjust spacing here
+\setlist{
+	topsep=0pt,      % Menghilangkan jarak kosong di atas list
+	partopsep=0pt,   % Menghilangkan jarak ekstra jika list diawali paragraf baru
+	itemsep=4pt,     % Jarak ideal antar-item (poin 1 ke poin 2)
+	parsep=0pt,      % Jarak antar paragraf di dalam satu item
+	labelsep=0.1em   % Memberi spasi normal antara angka "1." dan teks
+}
+
+\makeatletter
+\patchcmd{\@makecaption}
+  {\vskip\abovecaptionskip}
+  {\vspace{6pt}} % or \vspace{0pt}, tune this as needed
+  {}{}
+\patchcmd{\@makecaption}
+  {\vskip\belowcaptionskip}
+  {} % remove below caption space
+  {}{}
+\makeatother
+
+\lstset{
+language=tcl,
+basicstyle=\normalfont\sffamily,
+numbers=left,
+numberstyle=\normalfont,
+frame=tb,
+columns=fullflexible,
+showstringspaces=false,
+xleftmargin=1.5em
+}
+
+\definecolor{LightCyan}{rgb}{0.88,1,1}
+\definecolor{Gray}{gray}{0.9}
+\definecolor{Warnaku}{rgb}{0.7,0.45,0.32}
+\definecolor{Warnaku2}{RGB}{50,135,100}
+\definecolor{scheduleGray}{gray}{0.6}
+
+\captionsetup[table]{justification=raggedright, singlelinecheck=false}
+\captionsetup[lstlisting]{%  
+  font=small,      % ukuran 10pt
+  labelfont=normal,      % bold label "Listing"
+  singlelinecheck=false, % allow left alignment
+  justification=raggedright % align to the left
+}
+
+\captionsetup[figure]{
+	font={small,stretch=1.25},
+	belowskip=-10pt % Tambahkan ini untuk menarik paragraf ke atas
+}
+
+\captionsetup[attachment]{%  
+	font=small,      % ukuran 10pt
+	labelfont=normal,      % bold label "Listing"
+	singlelinecheck=false, % allow left alignment
+	justification=raggedright % align to the left
+}
+
+%============================================================================
+\makeindex
+\geometry{a4paper, top=4cm, bottom=3cm, left=4cm, right=3cm, footskip=1.5cm}
+%\include{hypen}
+% Daftar pemenggalan suku kata dan istilah dalam LaTeX
+\hyphenation{%
+	ke-u-mu-man
+	me-nye-di-a-kan
+	ba-ta-san
+	di-re-pre-sen-ta-si-kan
+	di-tun-juk-kan
+	meng-gu-na-kan
+	me-nun-juk-kan
+	ke-sta-bi-lan
+	me-nga-rah-kan
+	trans-for-ma-si
+	di-trans-for-ma-si-kan
+	ke-se-ba-ngu-nan
+	di-nya-ta-kan
+	me-nge-ta-hu-i
+	di-de-fi-ni-si-kan
+	lin-ta-san
+	ke-ce-pa-tan
+	peng-am-bi-lan
+	pe-ran-ca-ngan
+	pe-nem-pa-tan
+	se-dang-kan
+	me-ru-pa-kan
+	ko-or-di-nat
+	ling-ku-ngan
+	me-ngem-bang-kan
+	me-la-ku-kan
+	non-ho-lo-no-mik
+}
+%\include{hype.indonesia}
+
+% Perintah untuk membuat perintah/variabel baru. 
+\newcommand{\var}[2]{\newcommand{#1}{#2}}
+% 
+% Perintah untuk membuat perintah/variabel baru. Teks yang ditulis dalam 
+% perintah ini akan diformat ulang menggunakan huruf kapital. 
+\newcommand{\Var}[2]{\newcommand{#1}{\uppercase{#2}}}
+
+% Gambar
+\newcommand{\figref}[1]{Gambar~\ref{#1}}
+% Persamaaan
+\newcommand{\qref}[1]{Persamaan~\ref{#1}}
+
+\renewcommand{\eqref}[1]{Persamaan~\ref{#1}}
+% Tabel
+\newcommand{\tabref}[1]{Tabel~\ref{#1}}
+%Lampiran
+\newcommand{\attref}[1]{Lampiran~\ref{#1}}
+
+%============================================================================
+\renewcommand{\baselinestretch}{1.5}
+\renewcommand{\chaptername}{BAB}
+\renewcommand{\contentsname}{DAFTAR ISI}
+\renewcommand{\listtablename}{DAFTAR TABEL}
+\renewcommand{\listfigurename}{DAFTAR GAMBAR}
+
+% Buat Daftar Lampiran dari nol
+\newcommand{\listattachmentname}{DAFTAR LAMPIRAN}
+\newlistof{attachment}{loa}{\listattachmentname}
+
+% Paksa Daftar Lampiran bekerja 100% persis seperti Daftar Gambar
+\makeatletter
+\renewcommand{\listofattachment}{%
+	\chapter*{\listattachmentname}%
+	\@starttoc{loa}%
+}
+\makeatother
+
+\renewcommand{\bibname}{DAFTAR PUSTAKA}
+\renewcommand{\figurename}{Gambar}
+\renewcommand{\tablename}{Tabel}
+\newcommand{\attachmentname}{Lampiran}
+\renewcommand{\lstlistingname}{Kode}
+
+
+% Jarak antar entri BAB (chapter) di TOC
+\setlength{\cftbeforechapskip}{2pt}
+% Jarak antar entri Section di TOC
+\setlength{\cftbeforesecskip}{1pt}
+% (Opsional) Jarak antar entri Subsection di TOC
+\setlength{\cftbeforesubsecskip}{0pt}
+
+% =========================================================
+
+\counterwithin{kode}{chapter}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\theequation}{\arabic{chapter}.\arabic{equation}} % Format penomoran persamaan. Angka arab bab+angka arab persamaan
+\renewcommand{\thefigure}{\arabic{chapter}.\arabic{figure}}% Format penomoran gambar. Angka arab bab+angka arab persamaan
+\renewcommand{\thetable}{\arabic{chapter}.\arabic{table}}% Format penomoran tabel. Angka arab bab+angka arab persamaan
+\renewcommand{\theattachment}{\arabic{attachment}}% Format penomoran lampiran. Angka arab lampiran
+\renewcommand\thesection{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thekode}{\arabic{chapter}.\arabic{kode}}
+\titlespacing*{\chapter}{0pt}{-25pt}{12pt}
+
+
+\pagestyle{plain} 
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\centering}
+  {BAB~\thechapter}{0pt}{\bfseries}
+  {}
+
+\setlength{\abovecaptionskip}{6pt}   
+\setlength{\belowcaptionskip}{3pt}  
+
+% Mengatur lebar spasi antara text dan objek float
+\setlength{\intextsep}{4pt plus 2pt minus 2pt}     % Spasi atas bawah ketika menjadi bagian dari teks. Ini untuk setting h
+\setlength{\textfloatsep}{3pt plus 2pt minus 2pt}  % Spasi atas bawa ketika jadi objek tersendiri, Ini untuk t dan b
+\setlength{\floatsep}{6pt plus 2pt minus 2pt} % Spasi antara gambar dan tabel.
+
+\renewcommand{\arraystretch}{1.5} % Setting spasi pada tabel
+  
+
+\makeatletter
+\renewcommand{\cftchappresnum}{BAB~} % Menambahkan teks "BAB"x	
+\renewcommand{\cftchapnumwidth}{4em}     % Pengaturan jarak
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}  % Menambah titik-titik lurus nomor halaman
+
+% Bagian ini mengatur section pada daftar isi agar rata kiri
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{0pt} % indentasi subsection pada daftar isi
+\setlength{\cftsecnumwidth}{2.0em}  % Mengatur jarak nomor dengan teks pada daftar isi
+
+% === SOLUSI DEFINITIF: Redefinisi \@chapter tanpa addvspace di LOF/LOT ===
+\makeatletter
+\def\@chapter[#1]#2{\ifnum \c@secnumdepth >\m@ne
+	\if@mainmatter
+	\refstepcounter{chapter}%
+	\typeout{\@chapapp\space\thechapter.}%
+	\addcontentsline{toc}{chapter}%
+	{\protect\numberline{\thechapter}#1}%
+	\else
+	\addcontentsline{toc}{chapter}{#1}%
+	\fi
+	\else
+	\addcontentsline{toc}{chapter}{#1}%
+	\fi
+	\chaptermark{#1}%
+	\if@twocolumn
+	\@topnewpage[\@makechapterhead{#2}]%
+	\else
+	\@makechapterhead{#2}%
+	\@afterheading
+	\fi}
+\makeatother
+% === AKHIR REDEFINISI ===
+
+
+% Mengatur indentasi nomor gambar dan tabel
+\renewcommand{\cftfigpresnum}{Gambar~~} 
+\renewcommand{\cfttabpresnum}{Tabel~~}
+\renewcommand{\cftattachmentpresnum}{Lampiran~~}
+\renewcommand{\cftfigaftersnum}{\hspace{1em}}
+\renewcommand{\cfttabaftersnum}{\hspace{1em}}
+\renewcommand{\cftattachmentaftersnum}{\hspace{1em}}
+\setlength{\cftfigindent}{0pt}
+\setlength{\cfttabindent}{0pt}
+\setlength{\cftattachmentindent}{0pt}
+\setlength{\cftfignumwidth}{5.9em}  % Adjust width as needed
+\setlength{\cfttabnumwidth}{4.5em}  % Adjust width as needed
+\setlength{\cftattachmentnumwidth}{5.5em}  % Adjust width as needed
+\makeatother
+%==============================================================
+\captionsetup[kode]{  
+    labelfont=normalfont,
+    textfont=normalfont,
+    justification=raggedright,
+    singlelinecheck=false,
+    font=small,
+    position=above
+}
+
+\titleformat{\section}
+  {\normalfont\bfseries\fontsize{12}{12}\selectfont}
+  {\thesection}
+  {1em}
+  {}
+
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{12}\selectfont}
+  {\thesubsection}
+  {1em}
+  {}
+  
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{12}\selectfont}
+  {\thesubsubsection}
+  {1em}
+  {}
+  
+\titlespacing*{\section}
+  {0pt}   % No left indent
+  {\baselineskip}   % Before
+  {0pt}   % After
+
+\titlespacing*{\subsection}
+  {0pt}   % No left indent
+  {\baselineskip}   % Before
+  {0pt}   % After
+  
+\titlespacing*{\subsubsection}
+  {0pt}   % No left indent
+  {\baselineskip}   % Before
+  {0pt}   % After
+  
+% --- PERINTAH INPUT LAMPIRAN (VERSI FINAL UKURAN 10pt) ---
+\newcommand{\inputAtt}[2]{%
+	%\clearpage
+	\refstepcounter{attachment}
+	
+	% 1. Masukkan ke Daftar (LOA)
+	\addcontentsline{loa}{attachment}{\protect\numberline{\theattachment}#2}
+	
+	% 2. Tampilan di Halaman Fisik
+	% Penjelasan Logika:
+	% - \fontsize{10}{12}\selectfont : Memaksa ukuran jadi 10pt (spasi baris 12pt)
+	% - \textbf{...}                 : Menebalkan "Lampiran X"
+	% - \mdseries                    : "Medium Series", artinya tulisan setelahnya TIDAK BOLD (tapi ukuran tetap 10pt)
+	\section*{%
+		\fontsize{12}{12}\selectfont % Atur ukuran 10pt
+		\textbf{Lampiran \theattachment}\enskip\mdseries{#2}%
+	}
+	
+	\label{#1}
+}
+  
+\begin{document}
+%\sloppy
+\frenchspacing
+\setcounter{secnumdepth}{3}
+\frontmatter
+\include{frontmatter/cover}
+\setcounter{page}{2}
+\include{frontmatter/pengesahan}
+%\include{frontmatter/orisinalitas}
+\include{frontmatter/prakata}
+%\include{frontmatter/pedoman}
+%\include{frontmatter/abstrak}
+%\include{frontmatter/abstract}
+
+\begingroup
+\singlespacing
+%\phantomsection
+%\addcontentsline {toc}{chapter}{HALAMAN PENGESAHAN}
+%\markboth{HALAMAN PENGESAHAN}{\textbf{HALAMAN PENGESAHAN}}
+%\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR ISI} \tableofcontents
+%\tableofcontents
+\markboth{DAFTAR ISI}{\textbf{DAFTAR ISI}}
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR TABEL} \listoftables
+%\listoftables
+\markboth{DAFTAR TABEL}{\textbf{DAFTAR TABEL}}
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR GAMBAR} \listoffigures
+%\listoffigures
+\markboth{DAFTAR GAMBAR}{\textbf{DAFTAR GAMBAR}}
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR LAMPIRAN} \listofattachment
+\markboth{DAFTAR LAMPIRAN}{\textbf{DAFTAR LAMPIRAN}}
+%\include{frontmatter/singkatan}
+%\include{frontmatter/simbol}
+\endgroup
+
+\setstretch{1.5}
+
+\mainmatter
+\include{mainmatter/bab1}
+\include{mainmatter/bab2}
+\include{mainmatter/bab3}
+%\include{mainmatter/bab4}
+%\include{mainmatter/bab5}
+
+
+\backmatter
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
+
+\begingroup
+\singlespacing % Mengubah menjadi spasi 1. Bisa diganti \onehalfspacing jika ingin 1.5
+\printbibliography[title={DAFTAR PUSTAKA}]
+\endgroup
+\include{backmatter/lampiranA}
+\include{backmatter/lampiranB}
+%\include{backmatter/lampiranC}
+%\include{backmatter/lampiranD}
+%\include{backmatter/lampiranE}
+%\include{backmatter/lampiranF}
+\end{document}

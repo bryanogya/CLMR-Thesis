@@ -1,0 +1,1412 @@
+\chapter{LAMPIRAN A: Code c++}
+\section*{edft.cpp}
+\scriptsize
+\begin{verbatim}
+//Memasukkan include paket
+#include "edft.h"
+#include "package.h"
+#include "out.h"
+#include "opmat.h"
+#include "setup.h"
+#include "poisson.h"
+#include "ewald.h"
+#include "dft.h"
+#include "band.h"
+//c-Memasukkan definisi
+#define PI 3.14159265358979323846264338327950288419716939
+//c-Program utama
+int main()
+{
+ //c-Cara cepat untuk mendefinisikan vektor dan matrik 
+ typedef std::vector<int> vector_int; 
+ typedef std::vector<double> vector_double;
+ typedef std::vector<vector_int> vector_vector;
+ typedef std::vector<vector_double> vector_vector_double;
+ typedef std::vector<vector_vector_double> tensor_double;
+ typedef std::vector<vector_vector> tensor_int;
+ //o-S=[3,4,5] 
+ vector_int S(3); //c-Definisi %S merupakan vektor integer
+ S[0]=20;
+ S[1]=25;
+ S[2]=30;
+ int batas=pac_prod(S);
+ //c-Memasukkan %latice vector untuk menghitung matriks Diagonal.
+ vector_int Latice(3); //c-Definisi %Lattice vektor integer
+ Latice[0]=6;
+ Latice[1]=6;
+ Latice[2]=6;
+ double Z=1.;
+ std::vector<double> r(batas*3),g2(batas),g(batas*3); //c-inisiasi vektor r dan g.
+ set_setup(S,Latice,&r[0],&g2[0],&g[0]); //c-menghitung r dan g, dari paket setup
+// out_dm(opmat_vtm(g,batas,3),batas,3);
+ vector_vector_double vec(batas);
+ set_dplot(g2,S);
+ std::vector<std::vector<int> > R=pac_Diag(Latice);
+ std::cout<<"package -- poisson \n";
+ poisson(r,S,R,g2);
+ std::vector<double> X(6),gx(batas*2); //c-%X adalah posisi atom 
+ for (int i=0;i<6;i++)
+   X[i]=0.; X[3]=1.75;
+ double complex *Sf;
+ Sf=(double complex*) malloc(sizeof (double complex)*batas);
+ //c-ewald_Sf 
+ ewald_Sf(&g[0],X,batas,&Sf[0]);
+/* for(int i=0;i<batas;i++)
+    {
+     std::cout<<creal(Sf[i])<<" "<<cimag(Sf[i])<<"\n";
+    }*/
+ std::cout<<"Package -- ewald \n"; 
+ ewald(S,r,R,Z,&Sf[0],g2);
+ dft(ewald(S,r,R,Z,&Sf[0],g2),g2,S,Z);
+ eband(dft(ewald(S,r,R,Z,&Sf[0],g2),g2,S,Z),r,S);
+// out_dm(opmat_vtm(r,batas,3),batas,3); 
+ return 0;
+free(Sf);
+}
+\end{verbatim}
+
+\normalsize
+
+\section*{edft.h}
+\scriptsize
+\begin{verbatim}
+#ifndef EDFT_H
+#define EDFT_H
+
+#include <vector>
+#include <iostream>
+#include <stdlib.h>
+#include <math.h>
+#include <complex.h>
+#include <fftw3.h>
+#include <string>
+#include <fstream>
+#include <sstream>
+#include "OpenBlas/include/cblas.h"
+
+#endif
+\end{verbatim}
+
+\section*{opmat.h}
+\scriptsize
+\begin{verbatim}
+ #ifndef OPMAT_H
+#define OPMAT_H
+/*
+#include <vector>
+#include <stdlib.h>
+#include <iostream>
+#include <math.h>
+#include <cmath> */
+
+//Fungsi ini untuk mencari invers matrix menggunakan Gauss Seidel $opmat_inverse
+std::vector<std::vector<double> > opmat_inverse(std::vector<std::vector<int> > M);
+
+//Fungsi untuk mencari perkalian matriks double $opmat_kali
+std::vector<std::vector<double> > opmat_kali(std::vector<std::vector<double> > M,int p1,int l1, std::vector<std::vector<double> > N,int p2, int l2);
+
+//Fungsi untuk merubah integer ke double matrix $opmat_intodoub
+std::vector<std::vector<double> > opmat_intodoub(std::vector<std::vector<int> > M, int b, int k);
+
+//Fungsi untuk inverse matriks Gauss seidel double $opmat_inv_double
+std::vector<std::vector<double> > opmat_inv_double(std::vector<std::vector<double> > M);
+
+//Fungsi untuk membangun transpose matrix %opmat_transpose
+std::vector<std::vector<double> > opmat_transpose_double(std::vector<std::vector<double> > M,int b,int k);
+
+//c-Fungsi untuk mengalikan matriks dan titik.
+std::vector<std::vector<double> > opmat_kali_titik(std::vector<std::vector<double> > M, int b, int k, double a);
+
+//c-fungsi untuk mengkuadratkan elemen matriks.
+std::vector<std::vector<double> > opmat_kuadrat(std::vector<std::vector<double> > M, int b, int k);
+
+//c-%opmat_dkuadrat mencoba mengkuadratkan dengan bentuk vektor
+std::vector<double> opmat_vkuadrat(std::vector<double> V);
+
+//c-fungsi untuk menjumlahkan kolom matriks 
+std::vector<double> opmat_sumd(std::vector<std::vector<double> > M,int b,int k);
+
+//c-%opmat_mtv fungsi ini berfungsi untuk mengubah matriks menjadi vektor
+std::vector<double> opmat_mtv(std::vector<std::vector<double> > M,int b,int k);
+
+//c-%opmat_vtm : berfungsi untuk mengubah vektor menjadi matriks.
+std::vector<std::vector<double> > opmat_vtm(std::vector<double> V,int b, int k);
+
+//c-%opmat_vtm3 : konversi vektor menjadi tensor.
+std::vector<std::vector<std::vector<double> > > opmat_vtt(std::vector<double> V,int x,int y,int z);
+
+//c-%opmat_ttv: komversi dari tensor ke vector
+std::vector<double> opmat_ttv(std::vector<std::vector<std::vector<double> > > T,int x,int y,int z);
+
+//c-%opmat_ones: membuat matriks 1 dengan ukuran (b,k)
+std::vector<double> opmat_ones(int b, int k);
+
+//c-opmat opmat_vkali_titik()
+std::vector<double> opmat_vkali_titik(std::vector<double> v, double t);
+
+//c-opmat_mmin() pengurangan matriks
+std::vector<std::vector<double> > opmat_mmin(std::vector<std::vector<double> > M1,std::vector<std::vector<double> > M2,int b,int k);
+
+//c-opmat_sqrt() akar dalam matrix
+std::vector<double> opmat_sqrt(std::vector<double> v);
+
+//c-opmat_vexp() eksponensial vektor
+std::vector<double> opmat_vexp(std::vector<double> v);
+
+//c-opmat_vcbrt() akar pangkat 3
+std::vector<double> opmat_vcbrt(std::vector<double> v);
+
+//c-opmat_vmin() pengurangan vektor
+std::vector<double> opmat_vmin(std::vector<double> va, std::vector<double> vb);
+
+//c-opmat_sum() menjumlahkan semua elemen vektor
+double opmat_sum(std::vector<double> v);
+
+//c-opmat_det3() mencari determinan 3x3
+double opmat_det3(std::vector<std::vector<double> > m);
+
+//c-%opmat_csumd()
+void opmat_csumd(double complex *gxi,double complex *hasil,int b,int k);
+
+//c-%opmat_cvkali() perkalian bilangan complex yang berupaisinya.
+fftw_complex *opmat_cvkali(fftw_complex *a, fftw_complex *b,int batas);
+
+//c-%opmat_cvkali1() merupakan perkalian vektor kali vektor yang hasilnya bilangan titik.
+double complex opmat_cvkali1(fftw_complex *a,fftw_complex *b,int batas);
+
+#endif
+\end{verbatim}
+\normalsize
+\section*{opmat.cpp}
+\scriptsize
+\begin{verbatim}
+ #include "edft.h"
+#include "opmat.h"
+
+typedef std::vector<int> vector_int;
+typedef std::vector<double> vector_double;
+typedef std::vector<vector_int> vector_vector;
+typedef std::vector<vector_double> vector_vector_double;
+typedef std::vector<vector_vector_double> tensor_double;
+typedef std::vector<vector_vector> tensor_int;
+
+//Fungsi ini untuk mencari invers matrix menggunakan Gauss Seidel integer %opmat_inverse
+vector_vector_double opmat_inverse(vector_vector M)
+{
+ vector_vector_double hasil;
+ vector_double sementara(M.size());
+ 
+ for (int i=0;i<M.size();i++)
+  {
+    for (int j=0;j<M.size();j++)
+      {
+       if(M[i][j]==0) sementara[j]=0; else
+       sementara[j]=1./M[i][j];
+      }
+   hasil.push_back(sementara);
+  }
+  return hasil;
+  //bersih bersih
+  hasil.clear(); sementara.clear(); M.clear();
+}
+
+//Fungsi untuk mencari perkalian matriks double %opmat_kali
+vector_vector_double opmat_kali(vector_vector_double M,int b1, int k1,vector_vector_double N,int b2,int k2)
+{
+ double A;
+ int batas;
+ vector_vector_double hasil;
+ batas=b1;
+ vector_double kolom(batas);
+
+ for(int i=0;i<b1;i++)
+  {
+  // for (int l=0;l<batas;l++) kolom[l]=0.0;
+   for (int j=0;j<k2;j++)
+     {   
+       A=0.0;
+        for (int k=0;k<k1;k++)
+          {
+            A+=M[i][k]*N[k][j];
+          }    
+        kolom[j]=A;     
+     }
+   hasil.push_back(kolom);
+  }
+ return hasil;
+ hasil.clear(); M.clear(); N.clear(); kolom.clear();
+}
+
+//Fungsi untuk inverse matriks Gauss seidel double %opmat_inv_double
+vector_vector_double opmat_inv_double(vector_vector_double M)
+{
+ int batas=M.size();
+ vector_vector_double hasil;
+ vector_double x(batas), xx(batas), l(batas), bs(batas), hasem(batas);
+ vector_vector_double b;
+ int iter=0;
+ 
+ for (int h=0;h<3;h++)
+  {
+   for (int g=0;g<3;g++)
+    {
+     if(h==g) bs[g]=1; else bs[g]=0;
+    }
+   b.push_back(bs);
+  }
+/////////////////////////////////////////////
+ for (int k=0;k<batas;k++)
+ {
+  do {
+      for (int h=0;h<batas;h++) l[h]=0;
+      for (int i=0;i<batas;i++)
+        {
+          for (int j=0;j<batas;j++)
+            {
+             if (i!=j)
+              {
+               if (j>i)
+                  l[i]=l[i]+((M[i][j]*x[j])/M[i][i]); else
+               if (j<i)
+                {
+                 l[i]=l[i]+((M[i][j]*xx[j])/M[i][i]);
+                }
+              }
+            }
+          xx[i]=(b[k][i]/M[i][i])-l[i];
+          iter+=1;
+        }
+     }
+  while(iter<10); 
+   hasil.push_back(xx);
+   for (int hh=0;hh<batas;hh++) x[hh]=xx[hh];
+ }
+ return hasil;
+ hasil.clear(); M.clear();
+ x.clear(); xx.clear(); l.clear(); bs.clear(); hasem.clear();
+ b.clear();
+}
+
+//Fungsi untuk merubah integer ke double matrix %opmat_intodoub
+vector_vector_double opmat_intodoub(vector_vector M,int b,int k)
+{
+ vector_vector_double hasil;
+ vector_double A(k);
+  
+ for (int i=0;i<b;i++)
+   {
+    for (int j=0;j<k;j++)
+      {
+        A[j]=(double) M[i][j];
+      }
+    hasil.push_back(A);
+   }
+  return hasil;
+  hasil.clear();A.clear();M.clear();
+}
+
+//Fungsi untuk membangun transpose matrix %opmat_transpose
+vector_vector_double opmat_transpose_double(vector_vector_double M,int b,int k)
+{
+  vector_double A(b);
+  vector_vector_double hasil;
+
+  for (int i=0;i<k;i++)
+      {
+       for (int j=0;j<b;j++)
+           {
+            A[j]=M[j][i];
+           }
+        hasil.push_back(A);
+      }
+  return hasil;
+  hasil.clear();A.clear();M.clear();
+}
+
+//c-Fungsi untuk mengalikan matriks dan titik.
+vector_vector_double opmat_kali_titik(vector_vector_double M,int b,int k,double a)
+{
+ vector_double A(b);
+ vector_vector_double hasil;
+  
+ for (int i=0;i<b;i++)
+     {
+      for (int j=0;j<k;j++)
+          {
+            A[j]=M[i][j]*a;
+          }
+      hasil.push_back(A);
+     }
+ return hasil;
+ hasil.clear();A.clear();M.clear();
+}
+
+//c-%opmat_kuadrat paket untuk mengkuadratkan nilai didalam matrix
+vector_vector_double opmat_kuadrat(vector_vector_double M, int b, int k)
+{ 
+ vector_double A(b);
+ vector_vector_double hasil;
+  
+ for (int i=0;i<b;i++)
+     {
+      for (int j=0;j<k;j++)
+          {
+            A[j]=M[i][j]*M[i][j];
+          }
+      hasil.push_back(A);
+     }
+ return hasil;
+ hasil.clear(); A.clear(); M.clear();
+}
+
+//c-%opmat_vkuadrat mencoba mengkuadratkan dengan bentuk vektor
+vector_double opmat_vkuadrat(vector_double V)
+{
+ vector_double hasil(V.size());
+ for (int i=0;i<V.size();i++)
+     hasil[i]=V[i]*V[i];
+ return hasil;
+ hasil.clear(); V.clear();
+}
+
+//c-%opmat_sumd berfungsi untuk menjumlahkan matriks kolom menjadi sebuah vektor
+vector_double opmat_sumd(vector_vector_double M,int b,int k)
+{
+ vector_double hasil(b);
+ double a=0.;
+ for(int i=0;i<b;i++)
+    {
+     for (int j=0;j<k;j++)
+         {
+           a+=M[i][j];
+         }
+      hasil[i]=a;
+      a=0.;
+    }
+ return hasil;
+ hasil.clear();M.clear();
+}
+
+//c-%opmat_mtv fungsi ini berfungsi untuk mengubah matriks menjadi vector
+vector_double opmat_mtv(vector_vector_double M,int b,int k)
+{
+ vector_double hasil(b*k);
+ for (int i=0;i<b;i++)
+   {
+    for (int j=0;j<k;j++)
+      {
+       hasil[i*k+j]=M[i][j];
+      }
+   }
+ return hasil;
+ hasil.clear();M.clear();
+}
+
+//c-%opmat_vtm : berfungsi untuk mengubah vektor menjadi matriks.
+vector_vector_double opmat_vtm(vector_double V,int b,int k)
+{
+ vector_vector_double hasil;
+ vector_double a(k);
+ for (int i=0;i<b;i++)
+     {
+      for(int j=0;j<k;j++)
+        {
+         a[j]=V[i*k+j];
+        }
+      hasil.push_back(a);
+     }
+ return hasil;
+ hasil.clear(); V.clear(); a.clear();
+}
+
+//c-%opmat_vtt : konversi vektor menjadi tensor.
+tensor_double opmat_vtt(vector_double V,int x,int y,int z)
+{
+ vector_double s(x);
+ vector_vector_double M;
+ tensor_double hasil;
+
+ if(x*y*z != V.size())
+ {std::cout<<"Ukuran matriks tak cocok";}
+
+ for (int i=0;i<z;i++)
+    {
+     for (int j=0;j<y;j++)
+      {
+       for (int k=0;k<x;k++)
+         {
+          s[k]=V[i*y*x+j*x+k];
+         }
+       M.push_back(s);
+      }
+     hasil.push_back(M);
+     M.clear();
+    }
+  return hasil;
+  s.clear(); M.clear(); hasil.clear(); V.clear();
+}
+
+//-c%opmat_ttv: komversi dari tensor ke vector
+vector_double opmat_ttv(tensor_double T,int x,int y,int z)
+{
+ vector_double v(x*y*z);
+
+ for (int i=0;i<z;i++)
+   {
+    for (int j=0;j<y;j++)
+      {
+       for (int k=0;k<x;k++)
+         {
+           v[i*y*x+j*x+k]=T[i][j][k];
+         }
+      }
+   }
+ return v;
+ v.clear(); T.clear();
+}
+
+//c-%opmat_ones: membuat matrix dengan nilai 1 sejumlah (x,y)
+std::vector<double> opmat_ones(int b, int k)
+{
+ std::vector<double> kolom(b*k);
+ 
+ for (int i=0;i<b*k;i++)
+     {
+      kolom[i]=1.0;
+     }
+
+ return kolom;
+ kolom.clear(); 
+}
+
+//c-opmat opmat_vkali_titik()
+std::vector<double> opmat_vkali_titik(std::vector<double> v, double t)
+{
+ std::vector<double> hasil(v.size());
+ 
+ for (int i=0;i<v.size();i++)
+   {
+     hasil[i]=v[i]*t;
+   }
+ return hasil;
+ v.clear(); hasil.clear(); 
+}
+
+//c-opmat_mmin() pengurangan matriks
+std::vector<std::vector<double> > opmat_mmin(std::vector<std::vector<double> > M1,std::vector<std::vector<double> > M2,int b,int k)
+{
+ std::vector<std::vector<double> > hasil;
+ std::vector<double> v(k); 
+
+ for(int i=0;i<b;i++)
+   {
+    for(int j=0;j<k;j++)
+      {
+       v[j]=M1[i][j]-M2[i][j];
+      }
+    hasil.push_back(v);
+   }
+ return hasil;
+ hasil.clear(); v.clear(); M1.clear(); M2.clear();
+}
+
+//c-opmat_sqrt() akar dalam matrix
+std::vector<double> opmat_sqrt(std::vector<double> v)
+{
+ std::vector<double> hasil(v.size());
+ 
+ for(int i=0;i<v.size();i++)
+   {
+    hasil[i]=sqrt(v[i]);
+   }
+ return hasil;
+ hasil.clear(); v.clear(); 
+}
+
+//c-opmat_vexp() eksponensial vektor
+std::vector<double> opmat_vexp(std::vector<double> v)
+{
+ std::vector<double> hasil(v.size());
+ 
+ for(int i=0;i<v.size();i++)
+   {
+    hasil[i]=exp(v[i]);
+   }
+ return hasil;
+ hasil.clear(); v.clear();
+}
+
+//c-opmat_vcbrt() akar pangkat 3
+std::vector<double> opmat_vcbrt(std::vector<double> v)
+{
+ std::vector<double> hasil(v.size());
+ 
+ for(int i=0;i<v.size();i++)
+   {
+    hasil[i]=cbrt(v[i]);
+   }
+ return hasil;
+ hasil.clear(); v.clear();
+}
+
+//c-opmat_vmin() pengurangan vektor
+std::vector<double> opmat_vmin(std::vector<double> va, std::vector<double> vb)
+{
+ std::vector<double> hasil(va.size());
+ 
+ for(int i=0;i<va.size();i++)
+   {
+    hasil[i]=va[i]-vb[i];
+   }
+ return hasil;
+ hasil.clear(); va.clear(); vb.clear();
+}
+
+//c-opmat_sum() menjumlahkan semua elemen vektor
+double opmat_sum(std::vector<double> v)
+{
+ double hasil=0;
+ 
+ for(int i=0;i<v.size();i++)
+    {
+     hasil+=v[i];
+    }
+ return hasil;
+ v.clear();
+}
+
+//c-%opmat_det3() mencari determinan 3x3
+double opmat_det3(std::vector<std::vector<double> > m)
+{
+ double hasil;
+ hasil=m[0][0]*(m[1][1]*m[2][2]-m[2][1]*m[1][2]+m[0][1]*(m[1][0]*m[2][2]-m[2][0]*m[1][2])+m[0][2]*(m[1][0]*m[2][1]-m[2][0]*m[1][1]));
+ return hasil;
+ m.clear();
+}
+
+//c-%opmat_csumd()
+void opmat_csumd(fftw_complex *gxi,double complex *hasil,int b,int k)
+{
+ for (int i=0;i<b;i++)
+    {
+     hasil[i]=0+0*I;
+     for (int j=0;j<k;j++)
+       {
+        hasil[i]+=gxi[i*k+j];
+       }
+    }
+}
+
+//c-%opmat_cvkali() perkalian bilangan complex yang berupaisinya.
+fftw_complex *opmat_cvkali(fftw_complex *a, fftw_complex *b,int batas)
+{
+ fftw_complex *hasil;
+ hasil=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ 
+ for (int i=0;i<batas;i++)
+   {
+    hasil[i]=a[i]*b[i];
+   }
+ return hasil;
+ fftw_free(hasil); fftw_free(a); fftw_free(b);
+}
+
+//c-%opmat_cvkali1() merupakan perkalian vektor kali vektor yang hasilnya bilangan titik.
+double complex opmat_cvkali1(fftw_complex *a,fftw_complex *b,int batas)
+{
+ double complex hasil;
+ double complex *ca,*cb;
+ ca=(double complex*) malloc(sizeof(double complex)*batas);
+ cb=(double complex*) malloc(sizeof(double complex)*batas);
+ double cek;
+
+ float complex *fa,*fb;
+ fa=(float complex*) malloc(sizeof(float complex)*batas); 
+ fb=(float complex*) malloc(sizeof(float complex)*batas); 
+
+ for (int i=0;i<batas;i++)
+     {
+      ca[i]=a[i]; fa[i]=(float complex) a[i]; fb[i]=(float complex) b[i];  cb[i]=b[i]; // std::cout<<creal(a[i])<<" "<<creal(fa[i])<<"\n";
+     }
+
+// cblas_cdotu(batas,&fa[0],1,&fb[0],1);
+ 
+ for (int i=0;i<batas;i++)
+    {
+     hasil+=ca[i]*cb[i]; // std::cout<<creal(ca[i])<<"+"<<cimag(ca[i])<<" "<<creal(cb[i])<<"+"<<cimag(cb[i])<<" "<<creal(ca[i]*cb[i])<<"+"<<cimag(ca[i]*cb[i])<<"\n";
+     cek+=creal(ca[i])*creal(cb[i]);
+    } 
+// std::cout<<cek<<"\n";
+ return hasil;
+
+// free(a); free(b);
+}
+\end{verbatim}
+
+\section*{package.h}
+\scriptsize
+\begin{verbatim}
+ #ifndef PAC_H
+#define PAC_H
+
+//Jumlah yang ada didalam vektor integer $prod
+int pac_prod(std::vector<int> S);
+
+//Rem merupakan nilai sisa pembagian $rem
+int pac_rem(int a, int b);
+
+//besar adalah paket untuk mencari nilai lebih besar jika > 1, < 0. $besar
+std::vector<int> pac_besar(std::vector<int> m, int s);
+
+//Paket untuk menjadikan vektor menjadi matrix Diagonal $Diag
+std::vector<std::vector<int> > pac_Diag(std::vector<int> m);
+
+//Matrix to Vector $diag
+std::vector<int> pac_diag(std::vector<std::vector<int> > M);
+#endif
+\end{verbatim}
+\normalsize
+\section*{package.cpp}
+\scriptsize
+\begin{verbatim}
+#include "edft.h"
+#include "package.h"
+
+typedef std::vector<int> vector_int;
+typedef std::vector<double> vector_double;
+typedef std::vector<vector_int> vector_vector;
+
+//c-%pac_prod Jumlah yang ada didalam vektor integer $prod
+int pac_prod(std::vector<int> S)
+{
+ int hasil=1;
+ for(int i=0;i<S.size();i++)
+  {
+   hasil=hasil*S[i];
+  } 
+ return hasil;
+ S.clear();
+}
+
+//c- %pac_rem merupakan nilai sisa pembagian $rem 
+int pac_rem(int a, int b)
+{
+ int hasil;
+ div_t divresult;
+ divresult=div(a,b);
+ hasil = divresult.rem;
+ return hasil;
+}
+
+//c-%pac_besar merupakan fungsi untuk mengetahui nilai lebih besar, jika
+//lebih besar, maka hasilnya satu, jika lebih kecil nilainya 0. $besar
+std::vector<int> pac_besar(std::vector<int> m, int s)
+{
+ std::vector<int> hasil(m.size());
+ for(int i=0;i<m.size();i++)
+  {
+   int sementara;
+    if(m[i]>s/2) sementara=1;
+      else sementara=0;
+   hasil[i]=m[i]-(sementara)*s;
+  }
+ return hasil;
+ hasil.clear(); m.clear();
+}
+
+//c-%pac_Diag Package untuk merubah vektor ke matriks Diagonal. $Diag
+vector_vector pac_Diag(vector_int m)
+{
+ vector_vector hasil;
+ vector_int sementara(m.size());
+ for (int i=0;i<m.size();i++)
+  {
+   for (int j=0;j<m.size();j++)
+    {
+      if (i==j) sementara[j]=m[j]; else sementara[j]=0;
+    }
+   hasil.push_back(sementara);
+  }
+  return hasil;
+  hasil.clear(); m.clear(); sementara.clear();
+}
+
+//c- %pac_diag Matrix to Vector $diag
+vector_int pac_diag(vector_vector M)
+{
+ vector_int hasil(M.size());
+ for (int i=0;i<3;i++)
+  {
+   hasil[i]=M[i][i];
+  }
+ return hasil;
+ hasil.clear(); M.clear();	
+}
+\end{verbatim}
+
+\section*{setup.h}
+\scriptsize
+\begin{verbatim}
+ /*
+#include <vector>
+#include <iostream>
+#include <stdlib.h>
+#include <math.h>
+#include "package.h"
+#include "out.h"
+#include "opmat.h"
+#include "OpenBlas/include/cblas.h"
+#include <string>
+//#include <fstream.h>
+*/
+
+#define PI 3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679
+
+void set_setup(std::vector<int> S, std::vector<int> Latice, double *rout,double *g2out,double *gout);
+
+//c-%set_slice() paket untuk menampilkan hasil slice
+std::vector<std::vector<double> > set_slice(std::vector<double> dat, std::vector<int> S,int l,int k,int *ba,int *ko);
+
+//c-%set_dplot: untuk membuat data yang bisa di plot.
+void set_dplot(std::vector<double> dat,std::vector<int> S);
+\end{verbatim}
+\normalsize
+
+\section*{setup.cpp}
+\scriptsize
+\begin{verbatim}
+ //Memasukkan include paket
+
+#include "edft.h"
+#include "package.h"
+#include "out.h"
+#include "opmat.h"
+
+#include "setup.h"
+
+//c-Memasukkan definisi
+#define PI 3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679
+
+//c-%set_setup
+void set_setup(std::vector<int> S, std::vector<int> Latice, double *rout, double *g2out,double *gout)
+{
+ //c-Cara cepat untuk mendefinisikan vektor dan matrik 
+ typedef std::vector<int> vector_int; 
+ typedef std::vector<double> vector_double;
+ typedef std::vector<vector_int> vector_vector;
+ typedef std::vector<vector_double> vector_vector_double;
+
+ int batas=pac_prod(S); //c-definisi %batas integer
+ vector_int ms(batas), m1(batas), m2(batas), m3(batas); //c- %ms, %m1, %m2, %m3 vektor integer
+
+ for (int i=0;i<batas;i++) //c-%ms(batas) o-ms=[0:prod(s)-1]
+  { 
+   ms[i]=i;
+  }
+
+ for (int i=0;i<batas;i++)
+  {
+   m1[i]=pac_rem(ms[i],S[0]); //o-rem(ms,S(1))
+   m2[i]=pac_rem(floor(ms[i]/S[0]),S[1]); //o-m2=rem()
+   m3[i]=pac_rem(floor(ms[i]/(S[0]*S[1])),S[2]);
+  }  
+// KeluarVector(m2);
+
+ //c-Membuat vector M menjadi sebuah matriks. //o-M=[m1,m2,m3]
+ vector_vector Mi; //c- %Mi matrix integer
+ Mi.push_back(m1); //c- memasukkan vektor m1 kedalam M
+ Mi.push_back(m2); //c-memasukkan vektor m2 kedalam M
+ Mi.push_back(m3); //c-memasukkan vektor m3 kedalam M
+// KeluarMatrixDouble(opmat_intodoub(Mi,Mi.size(),m1.size()),Mi.size(),m1.size());
+
+ vector_vector_double M; //c-deklarasi matriks %M double
+ M=opmat_transpose_double(opmat_intodoub(Mi,Mi.size(),m1.size()),Mi.size(),m1.size());
+// KeluarMatrixDouble(M,M.size(),Mi.size()); std::cout<<"\n \n";
+ 
+ //c-deklarasi vector baru
+ vector_int n1(batas),n2(batas),n3(batas); //c-%n1, %n2, %3 vektor integer.
+
+ n1=pac_besar(m1,S[0]);
+ n2=pac_besar(m2,S[1]);
+ n3=pac_besar(m3,S[2]);
+
+ //o-N=[n1,n2,n3]
+ vector_vector Ni; //c-%Ni matrix integer
+ Ni.push_back(n1); 
+ Ni.push_back(n2);
+ Ni.push_back(n3);
+// KeluarMatrix(Ni,Ni.size(),n1.size());
+
+ vector_vector_double N; //c-%N matriks double
+ N=opmat_transpose_double(opmat_intodoub(Ni,Ni.size(),n1.size()),Ni.size(),n1.size());  
+// KeluarMatrixDouble(N,N.size(),Ni.size());
+
+ vector_vector R; //c-%R matriks integer
+ R=pac_Diag(Latice);  //c-vektor %Lattice dimasukkan dalam matriks R 
+// KeluarMatrix(R,R.size(),R.size()); 
+
+
+//c-Memasukkan sampling poin R dan G 
+ vector_vector_double diS;
+ diS=opmat_inverse(pac_Diag(S)); //c-%diS matriks integer dari Diag(S)yang di inverse
+// KeluarMatrixDouble(diS,diS.size(),diS.size()); std::cout<<"\n \n"; 
+
+//c-perkalian matriks M dengan diS %MdiS
+ vector_vector_double MdiS;
+// MdiS=opmat_kali(M,M.size(),Mi.size(),diS,diS.size(),diS.size());
+// KeluarMatrixDouble(MdiS,M.size(),diS.size()); std::cout<<"\n \n";
+
+//c-Perkalian matriks M dengan dis versi Blas
+//c-Mengubah M dan Mdis kedalam vektor.
+ vector_double Mv(Mi.size()*M.size());
+ vector_double diSv(diS.size()*diS.size());
+ vector_double MdiSv(M.size()*diS.size());
+ Mv=opmat_mtv(M,M.size(),Mi.size());
+ diSv=opmat_mtv(diS,diS.size(),diS.size()); 
+// KeluarVectorDouble(Mv); std::cout<<"\n";KeluarVectorDouble(diSv);
+//c-perkalian matriks M dg diS dengan cblas
+ cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,M.size(),diS.size(),diS.size(),1.0,&Mv[0],Mi.size(),&diSv[0],diS.size(),1.0,&MdiSv[0],diS.size());
+// KeluarVectorDouble(MdiSv); std::cout<<"\n";
+// KeluarMatrixDouble(opmat_vtm(MdiSv,M.size(),Mi.size()),M.size(),Mi.size());
+ 
+ vector_vector_double r; //c-%r matrix double perkalian antara M dan S 
+ vector_vector_double Rd; //c-%Rd deklarasi matriks R double
+ Rd=opmat_transpose_double(opmat_intodoub(R,R.size(),R.size()),R.size(),R.size());
+// KeluarMatrixDouble(Rd,R.size(),R.size());
+
+//c- mencari real space, menyiapkan Rd bentuk vektor
+ vector_double Rdv(Rd.size(),Rd.size());
+ Rdv=opmat_mtv(Rd,Rd.size(),Rd.size());
+ vector_double rv(M.size()*Mi.size()); //c-%rv deklarasi vektor rv, r dalam bentuk vektor
+ cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,M.size(),Rd.size(),Rd.size(),1.0,&MdiSv[0],Mi.size(),&Rdv[0],Rd.size(),1.0,&rv[0],Rd.size());
+
+// KeluarMatrixDouble(opmat_vtm(rv,M.size(),Mi.size()),M.size(),Mi.size());
+ 
+ //c-operasi mencari matriks r (real space sample point) //o-r=M(Diag(S))^{-1}R'
+ r=opmat_vtm(rv,M.size(),Mi.size());
+// KeluarMatrixDouble(r,M.size(),Rd.size());
+
+ vector_vector_double Rinv; //c-Membuat matriks interger invers dari R
+ Rinv=opmat_inverse(R);
+
+ vector_vector_double Gi; //c-%Gi matriks latice sementara N*Rinv
+ vector_vector_double G; //c-%G matriks lattice vector
+ vector_double Nv(N.size()*Ni.size()); //c-%Nv matriks N dalam bentuk vector
+ Nv=opmat_mtv(N,N.size(),Ni.size()); //c-konversi dari matriks->vector N
+ vector_double Giv(N.size()*Ni.size()); //c-%Giv Gi dalam bentuk vector
+ vector_double Gv(N.size()*Ni.size()); //c-%Gv G dalam bentuk Vector
+ vector_double Rinvv(R.size()*R.size()); //c-%Rinvv Rinv dalam bentuk vektor.
+ Rinvv=opmat_mtv(Rinv,R.size(),R.size()); 
+ //c- menghitung Giv=N*Rinv
+ cblas_dgemm(CblasRowMajor,CblasNoTrans,CblasNoTrans,N.size(),R.size(),R.size(),1.0,&Nv[0],Ni.size(),&Rinvv[0],Rinv.size(),1.0,&Giv[0],Rinv.size());
+// KeluarMatrixDouble(opmat_vtm(Giv,N.size(),Ni.size()),N.size(),Ni.size());
+//c-menghitung matriks G
+ cblas_daxpy(N.size()*Ni.size(),2*PI,&Giv[0],1,&Gv[0],1);
+// out_dm(opmat_vtm(Gv,N.size(),Ni.size()),N.size(),Ni.size()); std::cout<<"\n";
+ G=opmat_vtm(Gv,N.size(),Ni.size());
+// KeluarMatrixDouble(G,N.size(),Rinv.size());
+ 
+ //c-cek kuadrat
+ vector_vector_double G2;
+// G2=opmat_kuadrat(G,N.size(),Rinv.size()); 
+// KeluarMatrixDouble(G2,N.size(),Rinv.size());
+ vector_double G2v(Gv.size());
+
+ //c-versi vector.
+// cblas_dgemv(CblasRowMajor,CblasNoTrans,1,1,1.0,&Gv[0],1,&Gv[0],1,1.0,&G2v[0],N.size());
+ G2v=opmat_vkuadrat(Gv);
+ G2=opmat_vtm(G2v,M.size(),Mi.size()); 
+//KeluarVectorDouble(G2v);
+// KeluarMatrixDouble(opmat_vtm(G2v,N.size(),Ni.size()),N.size(),Ni.size());
+
+ //c-sum matriks to vector
+ vector_double g2;
+ g2=opmat_sumd(G2,N.size(),Rinv.size());
+// out_dv(g2);
+// std::cout<<"\n"<<rv.size();
+
+ for (int i=0;i<rv.size();i++)
+   {
+     rout[i]=rv[i];
+   }
+ 
+ for (int i=0;i<g2.size();i++)
+   {
+     g2out[i]=g2[i]; 
+   }
+
+ vector_double gv;
+ gv=opmat_mtv(G,N.size(),3);
+ 
+ for (int i=0;i<rv.size();i++)
+   {
+    gout[i]=gv[i];
+   }
+
+ //c-Membersihkan memori yang telah selesai di gunakan.
+ ms.clear(); Mi.clear(); M.clear(); n1.clear(); Ni.clear();
+ N.clear(); R.clear(); diS.clear(); MdiS.clear();
+ Mv.clear(); diSv.clear(); MdiSv.clear(); r.clear();
+ Rd.clear(); Rdv.clear(); Rinv.clear(); Gi.clear();
+ G.clear(); Nv.clear(); Giv.clear(); Gv.clear(); Rinvv.clear();  
+ rv.clear(); g2.clear();
+}
+
+//c-%set_slice() paket untuk menampilkan hasil slice
+std::vector<std::vector<double> > set_slice(std::vector<double> dat, std::vector<int> S, int l, int k, int *ba, int *ko)
+{
+ std::vector<std::vector<std::vector<double> > > T;
+ T=opmat_vtt(dat,S[0],S[1],S[2]);
+ std::vector<double> V(S[0]*S[1]*S[2]);
+ std::vector<std::vector<double> > hasil;
+
+ int x,y,z; 
+ x=S[0]; y=S[1]; z=S[2];
+ 
+ if(k==1)
+   {
+    for(int i=0;i<y;i++)
+      {
+       for(int j=0;j<z;j++)
+         {
+          V[j]=T[j][i][l];
+         }
+      hasil.push_back(V);
+      }
+   ba[0]=y; ko[0]=z;
+   } else
+ if(k==2)
+   { 
+    for(int i=0;i<x;i++)
+     {
+       for(int j=0;j<z;j++)
+         {
+          V[j]=T[j][l][i]; 
+         }
+       hasil.push_back(V);
+     }
+   ba[0]=x; ko[0]=z;
+   } else
+ if(k==3)
+   {
+    for(int i=0;i<x;i++)
+      {
+       for(int j=0;j<y;j++)
+         {
+          V[j]=T[l][j][i];
+         }
+        hasil.push_back(V);
+      }
+    ba[0]=x; ko[0]=y;
+   }
+
+ return hasil;
+ hasil.clear(); V.clear(); T.clear(); dat.clear(); S.clear();
+}
+
+//c-%set_dplot: untuk membuat data yang bisa di plot.
+void set_dplot(std::vector<double> dat,std::vector<int> S)
+{ 
+  int batas;
+  std::vector<std::vector<double> > M,sementara,hasil;
+  int b,k;
+  for(int mat=1;mat<=3;mat++)
+    {
+     std::cout<<"iter ke"<<mat<<"\n"; 
+    
+     M=set_slice(dat,S,0,mat,&b,&k);
+     batas=b*k;   
+     std::vector<double> V(batas),V2(batas),V3(batas);
+      
+     for(int i=0;i<b;i++)
+       {
+        for(int j=0;j<k;j++)
+          {
+           V[i*k+j]=i*1.0;
+           V2[i*k+j]=j*1.0;
+           V3[i*k+j]=M[i][j];
+          }
+       } 
+ 
+     sementara.push_back(V);
+     sementara.push_back(V2);
+     sementara.push_back(V3);
+  
+     hasil=opmat_transpose_double(sementara,3,batas);
+    // out_dm(hasil,batas,3);
+     std::string q="view_";
+     fout_dm(hasil,q,mat,batas,3);  
+     
+     hasil.clear(); V.clear(); V2.clear(); V3.clear(); M.clear(); sementara.clear();
+   }
+  dat.clear();S.clear();
+}
+\end{verbatim}
+
+
+\section*{poisson.h}
+\scriptsize
+\begin{verbatim}
+#ifndef POISSON_H
+#define POISSON_H
+
+void poisson(std::vector<double> r, std::vector<int> S, std::vector<std::vector<int> > R,std::vector<double> G2);
+
+void pois_dplot(std::vector<std::vector<double> > M,int b, int k, int ii,std::string q);
+
+//c-%pois_fftw3() paket untuk menghitung nilai transformasi forier
+fftw_complex *pois_fftw3(fftw_complex *dat,std::vector<int> N, int s);
+
+//c-%cJ() Paket untuk menghitung hasil transformasi dibagi dengan Total matrix
+fftw_complex *pois_cJ(std::vector<double> n,std::vector<int> S);
+
+//c-%O() menghitung nilai transformasi/total matrix di kali dengan determinan matriks R.
+fftw_complex *pois_O(fftw_complex *n,std::vector<int>S,std::vector<std::vector<int> > R);
+
+//c-%pois_Linv()
+fftw_complex *pois_Linv(fftw_complex *n,std::vector<std::vector<int> > R,std::vector<double> g2);
+
+//c-pois_cI()
+std::vector<double> pois_cI(fftw_complex *n,std::vector<int> S);
+
+//c-%pois_real_kali() adalah mengalikan nilai dua imaginer dengan hasil real.
+double pois_real_kali(fftw_complex *n,fftw_complex *m,int batas);
+#endif
+\end{verbatim}
+\normalsize
+\section*{poisson.cpp}
+\scriptsize
+\begin{verbatim}
+ /*
+==============================================================================================================
+Nama package:
+Fungsi Package:
+Pembuat :
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+*/
+
+#include "edft.h"
+#include "setup.h"
+#include "opmat.h"
+#include "package.h"
+#include "out.h"
+#include "poisson.h"
+
+void poisson(std::vector<double> r, std::vector<int> S, std::vector<std::vector<int> > R, std::vector<double> G2)
+{
+ std::cout<<"menghitung poisson \n";
+ //c-ps=prod(s)
+ int ps=pac_prod(S);
+// std::cout<<ps; 
+ 
+ //c-one:membuat matriks satu. //o-ones(prod(S),1)
+ std::vector<double> one; 
+ one=opmat_ones(ps,1);// out_dm(one,one.size(),1);
+// std::vector<double> onev;
+// onev=opmat_mtv(one,one.size(),1);
+// out_dv(onev);
+
+ //o-sum(R,2)'
+ std::vector<double> sR;
+ sR=opmat_vkali_titik(opmat_sumd(opmat_intodoub(R,3,3),3,3),0.5); //c-sR, sum R
+// out_dv(sR); 
+
+ //c-A adalah versi vektor dari perkalian sR*onev. 
+ //o- ones(prod(S),1)*sum(R,2)' 
+ std::vector<double> A(ps*3);
+ cblas_dger(CblasRowMajor,ps,sR.size(),1.0,&one[0],1,&sR[0],1,&A[0],3);
+ std::vector<std::vector<double> >mA;
+// out_dv(A); 
+ mA=opmat_vtm(A,ps,3);
+// out_dm(mA,ps,3);
+ 
+ //c-rminA= r dikurang A
+ //o-r-(ones....)
+ std::vector<std::vector<double> > rminA;
+ rminA=opmat_mmin(opmat_vtm(r,ps,3),mA,ps,3);
+// out_dm(rminA,ps,3);
+ 
+ //c-rminA2 matriks rminA di kuadratkan
+ //o-().^2
+ std::vector<std::vector<double> > rminA2;
+ rminA2=opmat_vtm(opmat_vkuadrat(opmat_mtv(rminA,ps,3)),ps,3);
+// out_dm(rminA2,ps,3);
+
+ //c-eminA2s vektor dari matriks rminA2
+ //o-sum(,2)
+ std::vector<double> rminA2s;
+ rminA2s=opmat_sumd(rminA2,ps,3);
+// out_dv(rminA2s);
+
+ //c- nilai jarak dr.
+ //o-dr=sqrt(...)...
+ std::vector<double> dr(ps);
+ dr=opmat_sqrt(rminA2s); //c-menghitung jarak dr ke titik pusat
+// out_dv(dr);
+
+ //c-deklarasi nilai sigma.
+ double sigma1,sigma2;
+ sigma1=0.75; sigma2=0.50;
+ 
+ //c-menghitung -dr.^2
+ std::vector<double> mindr2(ps);
+ mindr2=opmat_vkali_titik(opmat_vkuadrat(dr),-1.);
+//out_dv(mindr2);
+
+ //c-matrix atas1, atas2. bagian atas dari g1
+ double pengali1,pengali2;
+ std::vector<double> atas1(ps),atas2(ps);
+ pengali1=1/(2*sigma1*sigma1); //std::cout<<pengali1<<"\n"; 
+ pengali2=1/(2*sigma2*sigma2);// std::cout<<pengali2<<"\n";
+ atas1=opmat_vexp(opmat_vkali_titik(mindr2,pengali1)); // out_dv(atas1);
+ atas2=opmat_vexp(opmat_vkali_titik(mindr2,pengali2)); // out_dv(atas2);
+
+ //c-elemen bawah pengali.
+ double bawah1,bawah2;
+ bawah1=pow(sqrt(2*PI*sigma1*sigma1),3); //std::cout<<bawah1<<"\n";
+ bawah2=pow(sqrt(2*PI*sigma2*sigma2),3); //std::cout<<bawah2<<"\n";
+ 
+ //c-g1 dan g2: menghitung nilai normalisasi gaussian (0.5 dan 0.75)
+ std::vector<double> g1(ps),g2(ps);
+ g1=opmat_vkali_titik(atas1,1/bawah1); //out_dv(g1);
+ g2=opmat_vkali_titik(atas2,1/bawah2); //out_dv(g2);
+
+ //c-membuat nilai n //o-n=g2-g1; //c-mendefinisikan rapat muatan.
+ std::vector<double> n;
+ n=opmat_vmin(g2,g1); //out_dv(n);
+ 
+ //c-menghitung norm dan integral harus mendekati 1 dan 0.
+ double normg1,normg2,detR,tcharge;
+ detR=opmat_det3(opmat_intodoub(R,3,3));
+ normg1=opmat_sum(g1)*detR/ps;
+ normg2=opmat_sum(g2)*detR/ps;
+ tcharge=opmat_sum(n)*detR/ps;
+ std::cout<<"Check nilai normalisasi g1 = "<<normg1<<"\n";
+ std::cout<<"Check nilai normalisasi g2 = "<<normg2<<"\n";
+ std::cout<<"Cek muatan total : "<<tcharge<<"\n";
+
+ //c-plot data yang sudah di normalisasi dengan gaussian
+ std::vector<std::vector<double> >sl; //c-%sl adalah slice yang akan di plot
+ std::string q="gaussian_";
+ for (int i=0;i<3;i++)
+   {
+    int b,k;
+    sl=set_slice(n,S,S[i]/2-1,i+1,&b,&k); 
+   // out_dm(sl,b,k);
+    pois_dplot(sl,b,k,i,q);
+    sl.clear();
+   }
+
+ //c-mengeluarkan nilai setelah di transform
+ std::vector<double> phi(ps);
+// fourier=pois_fftw3(n,S,1); //out_dv(fourier);
+
+ //c-%phi adalah nilai solusi dari poisson.
+ phi=pois_cI(pois_Linv(pois_O(pois_cJ(n,S),S,R),R,G2),S); 
+// out_dv(phi);
+
+ //c-plot data yang dihasilkan dari solusi poisson
+ std::vector<std::vector<double> > plotphi; //c-%plotphi adalah nilai phi yang dipersiapkan untuk diplot
+ q="phi_";
+ for (int i=0;i<3;i++)
+   {
+    int b,k;
+    plotphi=set_slice(phi,S,S[i]/2-1,i+1,&b,&k); 
+   // out_dm(sl,b,k);
+    pois_dplot(plotphi,b,k,i,q);
+    plotphi.clear();
+   }
+   
+//c- Check energi total Coulomb
+double Unum,Uanal; //c-%unum adalah energi total coulomb numerik, Uanal=analitik
+Unum=0.5*pois_real_kali(pois_cJ(phi,S),pois_O(pois_cJ(n,S),S,R),ps);
+std::cout<<"Nilai energi total Coulomb numerik = "<<Unum<<"\n";
+Uanal=((1/sigma1+1/sigma2)/2-sqrt(2)/sqrt(sigma1*sigma1+sigma2*sigma2))/sqrt(PI);
+std::cout<<"Nilai energi total Coulomb analitik = "<<Uanal<<"\n";
+
+
+
+ //c- menghapus sampah....
+ r.clear(); S.clear(); R.clear(); one.clear(); sR.clear(); A.clear(); mA.clear(); rminA.clear(); rminA2.clear(); dr.clear(); mindr2.clear(); atas1.clear(); atas2.clear(); g1.clear(); g2.clear(); n.clear(); sl.clear(); phi.clear(); plotphi.clear();
+}
+
+//=====================================================================
+//c- %pois_dplot untuk membuat data plot poisson.
+void pois_dplot(std::vector<std::vector<double> > M,int b, int k, int ii,std::string q)
+{
+ std::vector<double> v1(b*k), v2(b*k), v3(b*k);
+ std::vector<std::vector<double> > hasil,plot;
+ for(int i=0;i<b;i++)
+       {
+        for(int j=0;j<k;j++)
+          {
+           v1[i*k+j]=i*1.0;
+           v2[i*k+j]=j*1.0;
+           v3[i*k+j]=M[i][j];
+          }
+       } 
+  hasil.push_back(v1);
+  hasil.push_back(v2);
+  hasil.push_back(v3);
+  
+  plot=opmat_transpose_double(hasil,3,b*k);
+//  std::string q="gaussian_";
+  fout_dm(plot,q,ii,b*k,3);
+ 
+  M.clear(); v1.clear(); v2.clear(); v3.clear(); hasil.clear(); plot.clear();
+}
+
+//=====================================================================
+//c-%pois_fftw3() paket untuk menghitung nilai transformasi forier
+fftw_complex *pois_fftw3(fftw_complex* dat,std::vector<int> N, int s)
+{
+  int x,y,z;
+  x=N[0]; y=N[1]; z=N[2];
+  int batas=x*y*z;
+ 
+  //c-mendefinisikan nilai input output.
+  fftw_complex *in, *out;
+  fftw_plan my_plan;
+  in=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+  out=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+
+  if (s==1)
+   {
+   // std::cout<<"belum didefinisikan";
+     my_plan=fftw_plan_dft_3d(z,y,x,dat,out,FFTW_BACKWARD,FFTW_ESTIMATE);
+      fftw_execute(my_plan);
+   }
+
+  else
+   {
+     my_plan=fftw_plan_dft_3d(z,y,x,dat,out,FFTW_FORWARD,FFTW_ESTIMATE); 
+      fftw_execute(my_plan);
+    }
+  return out;
+
+ //c- Bersih bersih
+ fftw_destroy_plan(my_plan); fftw_free(in); fftw_free(out); fftw_free(dat); N.clear();
+}
+
+//=====================================================================
+//c-%pois_cJ() Paket untuk menghitung hasil transformasi dibagi dengan Total matrix
+//o-%cJ(in)
+fftw_complex *pois_cJ(std::vector<double> n,std::vector<int> S)
+{
+ int batas=S[0]*S[1]*S[2]; 
+ fftw_complex *hasil,*sementara,*bagi,*in;
+
+ hasil=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ sementara=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ in=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ bagi=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*1);
+
+ for(int i=0;i<batas;i++)
+ in[i]=(fftw_complex) n[i];
+  
+ sementara=pois_fftw3(in,S,-1);
+
+ bagi[0]=(fftw_complex) batas;
+ 
+ for(int i=0;i<batas;i++)
+ hasil[i]=sementara[i]/bagi[0];
+
+ return hasil;
+ //c-bersih bersih....
+ fftw_free(hasil); fftw_free(sementara); n.clear();S.clear();
+}
+
+//=====================================================================
+//c-%O() menghitung nilai transformasi/total matrix di kali dengan determinan matriks R.
+fftw_complex *pois_O(fftw_complex *n,std::vector<int>S,std::vector<std::vector<int> > R)
+{
+ int batas=S[0]*S[1]*S[2];
+ double determinan=opmat_det3(opmat_intodoub(R,3,3));
+
+ fftw_complex *hasil,*sementara,*kali;
+
+ hasil=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ sementara=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ kali=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*1); 
+ 
+ kali[0]=(fftw_complex) determinan;
+
+ for(int i=0;i<batas;i++)
+ hasil[i]=n[i]*kali[0];
+
+ return hasil;
+ //c-bersih bersih
+ fftw_free(hasil); fftw_free(sementara); fftw_free(kali); S.clear(); R.clear();
+}
+
+//======================================================================
+//c-pois_Linv()
+fftw_complex *pois_Linv(fftw_complex *n,std::vector<std::vector<int> > R,std::vector<double> g2)
+{
+ int batas=g2.size();
+ double pengali=-4*PI;
+ double det=opmat_det3(opmat_intodoub(R,3,3));
+ std::vector<double> bagi;
+ 
+ bagi=opmat_vkali_titik(g2,-1.*det); 
+
+ fftw_complex *hasil,*sementara,*cbagi,*cpengali;
+
+ cpengali=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*1);
+ cbagi=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ hasil=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ sementara=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ 
+ cpengali[0]=(fftw_complex) pengali;
+ 
+ for (int i=0;i<batas;i++)
+ cbagi[i]=(fftw_complex) bagi[i];
+
+ for (int i=0;i<batas;i++)
+ hasil[i]=cpengali[0]*n[i]/cbagi[i];
+ hasil[0]=(fftw_complex) 0;
+
+ return hasil;
+ //c-bersih bersih
+ fftw_free(n);fftw_free(cbagi);fftw_free(hasil);fftw_free(sementara);fftw_free(cpengali); bagi.clear(); g2.clear(); R.clear();
+}
+
+//======================================================================
+//c-%pois_cI()
+std::vector<double> pois_cI(fftw_complex *n,std::vector<int> S)
+{
+ int batas=S[0]*S[1]*S[2]; 
+ fftw_complex *sementara,*bagi;
+ std::vector<double> hasil(batas);
+
+ sementara=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*batas);
+ bagi=(fftw_complex*) fftw_malloc(sizeof(fftw_complex)*1);
+ 
+ sementara=pois_fftw3(n,S,1);
+
+ bagi[0]=(fftw_complex) batas;
+ 
+ for(int i=0;i<batas;i++)
+ hasil[i]=creal(sementara[i]);
+
+ return hasil;
+ //c-bersih bersih....
+ hasil.clear(); fftw_free(sementara); fftw_free(n);S.clear();
+}
+
+//=====================================================================
+//c-%pois_real_kali() adalah mengalikan nilai dua imaginer dengan hasil real.
+double pois_real_kali(fftw_complex *n,fftw_complex *m,int batas)
+{
+ fftw_complex sementara=(fftw_complex) 0;
+ double hasil;
+
+ for(int i=0;i<batas;i++)
+   {
+    sementara+=n[i]*m[i];
+   }
+ hasil=creal(sementara);
+ return hasil;
+}
+\end{verbatim}
+

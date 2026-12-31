@@ -1,0 +1,35 @@
+\chapter{LAMPIRAN E: Kode Program C++}
+
+\section{Bagian Utama}
+\lstinputlisting{listing/main.cpp}
+\vspace{0.5cm}
+
+\section{Prosedur Inisialisasi Parameter}
+\lstinputlisting{listing/init.h}
+\vspace{0.5cm}
+
+\section{Prosedur Inisialisasi Atribut Partikel SPH}
+\lstinputlisting{listing/Particle.h}
+\vspace{0.5cm}
+
+\section{Prosedur Fungsi Kernel}
+\lstinputlisting{listing/kernel.h}
+\vspace{0.5cm}
+
+\section{Prosedur Inisialisasi Kisi}
+\lstinputlisting{listing/grid.h}
+\vspace{0.5cm}
+
+\section{Prosedur SPH}
+\lstinputlisting{listing/sph.h}
+\vspace{0.5cm}
+
+\section{Prosedur Penampilan Gambar Hasil Simulasi}
+\lstinputlisting{listing/glmethod.h}
+\vspace{0.5cm}
+
+\lstinputlisting{listing/renderFunctions.h}
+\vspace{0.5cm}
+
+\lstinputlisting{listing/display.h}
+\vspace{0.5cm}

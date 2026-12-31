@@ -1,0 +1,161 @@
+\chapter{LAMPIRAN} 
+\inputAtt{penurunan-DLM}{Penurunan matematis \textit{direct Lyapunov method}}
+\begin{enumerate}[leftmargin=*]
+	\item Transformasi Kinematika ke Koordinat Polar \\
+	Diketahui model kinematika dasar CLMR sebagai:
+	\begin{equation*}
+		\begin{cases} % Ganti cases* jadi cases agar lebih aman
+			\dot{x} = v \cos \theta \\
+			\dot{y} = v \sin \theta \\
+			\dot{\theta} = \omega = \frac{v}{L} \tan{\delta} % HAPUS tanda $ di sini
+		\end{cases}
+	\end{equation*}
+	Diketahui juga model kesalahan dalam koordinat Kartesius yang ditransformasi ke koordinat polar sebagai:
+	\begin{equation*}
+		\begin{cases}
+			\rho = \sqrt{(x_g - x)^2 + (y_g - y)^2} \\
+			\phi = \text{atan2}(y_g - y, x_g - x) \\
+			\alpha = \phi - \theta \\
+			\beta = \theta_g - \theta - \alpha
+		\end{cases}
+	\end{equation*}
+	Lalu diasumsikan target parkir berada pada titik pusat $(0,0)$ dengan orientasi $0$ sehingga didapatkan:
+	\begin{align*}
+		\rho &= \sqrt{x^2 + y^2} \\
+		\phi &= \text{atan2}(-y, -x) = \text{atan2}(y, x) + \pi \\
+		\alpha &= \phi - \theta \\
+		\beta &= -\theta - \alpha
+	\end{align*}
+	
+	\begin{enumerate} [label=\alph*., leftmargin=*]
+		\item Penurunan Laju Perubahan Jarak ($\dot{\rho}$) \\
+		Dimulai dengan mengkuadratkan kedua ruas pada persamaan jarak $\rho = \sqrt{x^2 + y^2}$, lalu turunkan terhadap $t$:
+		\begin{align*}
+			\rho^2 &= x^2 + y^2 \\
+			2\rho \dot{\rho} &= 2x \dot{x} + 2y \dot{y}
+		\end{align*}
+		Bagi kedua ruas dengan $2\rho$:
+		\begin{equation*}
+			\dot{\rho} = \frac{x \dot{x} + y \dot{y}}{\rho}
+		\end{equation*}
+		Substitusikan $\dot{x}$ dan $\dot{y}$, serta hubungan polar $x = -\rho \cos \phi$ dan $y = -\rho \sin \phi$:
+		\begin{align*}
+			\dot{\rho} &= \frac{x(v \cos \theta) + y(v \sin \theta)}{\rho}\\
+			\dot{\rho} &= \frac{v}{\rho} (x \cos \theta + y \sin \theta)\\
+			\dot{\rho} &= \frac{v}{\rho} (-\rho \cos \phi \cos \theta - \rho \sin \phi \sin \theta) % TAMBAHKAN backslash pada frac
+		\end{align*}
+		Hilangkan $\rho$:
+		\begin{equation*}
+			\dot{\rho} = -v (\cos \phi \cos \theta + \sin \phi \sin \theta)
+		\end{equation*}
+		Menggunakan identitas trigonometri $\cos(A-B)$, diperoleh:
+		\begin{equation*} \label{eq:rho_dot_final}
+			\boxed{\dot{\rho} = -v \cos \alpha}
+		\end{equation*}
+		
+		\item Penurunan Laju Perubahan Sudut Pandang ($\dot{\alpha}$) \\
+		Dari definisi $\alpha = \phi - \theta$, turunannya adalah $\dot{\alpha} = \dot{\phi} - \omega$. Cari $\dot{\phi}$ terlebih dahulu menggunakan turunan $\arctan(\frac{y}{x})$:
+		\begin{equation*}
+			\dot{\phi} = \frac{x\dot{y} - y\dot{x}}{x^2 + y^2}
+		\end{equation*}
+		Karena $x^2 + y^2 = \rho^2$, maka:
+		\begin{equation*}
+			\dot{\phi} = \frac{x\dot{y} - y\dot{x}}{\rho^2}
+		\end{equation*}
+		Substitusikan $\dot{x}$ dan $\dot{y}$, serta hubungan polar $x = -\rho \cos \phi$ dan $y = -\rho \sin \phi$:
+		\begin{align*}
+			\dot{\phi} &= \frac{v}{\rho^2} (x \sin \theta - y \cos \theta)\\
+			\dot{\phi} &= \frac{v}{\rho^2} (-\rho \cos \phi \sin \theta + \rho \sin \phi \cos \theta)\\
+			\dot{\phi} &= \frac{v}{\rho^2} (\rho \sin \phi \cos \theta - \rho \cos \phi \sin \theta)\\
+			\dot{\phi} &= \frac{v}{\rho^2} \rho (\sin \phi \cos \theta - \cos \phi \sin \theta)\\
+			\dot{\phi} &= \frac{v}{\rho} (\sin \phi \cos \theta - \cos \phi \sin \theta)
+		\end{align*}
+		Berlakukan identitas trigonometri $\sin(A-B)$, diperoleh:
+		\begin{equation*}
+			\dot{\phi} = \frac{v}{\rho} \sin(\phi - \theta)
+		\end{equation*}
+		Substitusikan $\dot{\phi}$ yang telah diketahui ke persamaan awal $\dot{\alpha} = \dot{\phi} - \omega$:
+		\begin{equation*}
+			\boxed{\dot{\alpha} = \frac{v \sin \alpha}{\rho} - \omega}
+		\end{equation*}
+		
+		\item Penurunan Laju Perubahan Orientasi Akhir ($\dot{\beta}$)\\
+		Dari definisi $\beta = -\theta - \alpha$, turunannya adalah:
+		\begin{equation*}
+			\dot{\beta} = -\dot{\theta} - \dot{\alpha} = -\omega - \left( \frac{v \sin \alpha}{\rho} - \omega \right)
+		\end{equation*}
+		Variabel $\omega$ saling menghilangkan, sehingga diperoleh:
+		\begin{equation*}
+			\boxed{\dot{\beta} = -\frac{v \sin \alpha}{\rho}}
+		\end{equation*}
+	\end{enumerate}
+	
+	
+	\item Perancangan Hukum Kontrol Lyapunov\\
+	Dipilih fungsi kandidat Lyapunov positif definit dengan bobot konstanta $k_\beta$ untuk variabel orientasi:
+	\begin{equation*}
+		V = \frac{1}{2}\rho^2 + \frac{1}{2}\alpha^2 + \frac{k_\beta}{2}\beta^2
+	\end{equation*}
+	Turunkan $V$ terhadap waktu ($t$) menjadi $\dot{V}$ dan substitusikan persamaan dinamika polar yang telah diperoleh sebelumnya:
+	\begin{align*}
+		\dot{V} &= \rho \dot{\rho} + \alpha \dot{\alpha} + k_\beta \beta \dot{\beta} \nonumber \\
+		\dot{V} &= \rho (-v \cos \alpha) + \alpha \left( \frac{v \sin \alpha}{\rho} - \omega \right) + k_\beta \beta \left( -\frac{v \sin \alpha}{\rho} \right)
+	\end{align*}
+	Kelompokkan suku berdasarkan variabel kontrol $v$ dan $\omega$:
+	\begin{align*}
+		\dot{V} &= -v \rho \cos \alpha + \frac {v \alpha \sin \alpha}{\rho} - \alpha \omega + \frac{v k_\beta \beta \sin \alpha}{\rho}\\
+		\dot{V} &= v \left(- \rho \cos \alpha + \frac {\alpha \sin \alpha}{\rho} - \frac{k_\beta \beta \sin \alpha}{\rho} \right) - \alpha \omega \\
+		\dot{V} &= v \left ( -\rho \cos \alpha + \frac{\sin \alpha}{\rho}(\alpha - k_\beta \beta) \right) - \alpha \omega
+	\end{align*}
+	
+	\item Sintesis Hukum Kontrol ($v$ dan $\omega$) \\
+	Agar sistem stabil ($\dot{V} \le 0$), hukum kontrol dirancang sebagai berikut:
+	\begin{enumerate} [label=\alph*., leftmargin=*]
+		\item Menentukan Kecepatan Linear ($v$) \\
+		Pilih $v$ agar suku pertama menjadi negatif:
+		\begin{equation*}
+			v = k_\rho \rho \cos \alpha \quad (k_\rho > 0)
+		\end{equation*}
+		Substitusi kembali nilai $v$ ke $\dot{V}$:
+		\begin{align*}
+			\dot{V} &= (k_\rho \rho \cos \alpha) + (-\rho \cos \alpha + \frac{\sin \alpha}{\rho}(\alpha - k_\beta \beta)) - \alpha \omega \\
+			\dot{V} &= k_\rho \rho^2 \cos^2 \alpha + k_\rho \cos \alpha \frac{\sin \alpha}{\rho}\rho(\alpha - k_\beta \beta)) - \alpha \omega \\
+			\dot{V} &= -k_\rho \rho^2 \cos^2 \alpha + k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - \alpha \omega
+		\end{align*}
+		
+		\item Menentukan Kecepatan Sudut ($\omega$) \\
+		Pilih $\omega$ untuk menghilangkan sisa suku (\textit{cross-terms}) dan menjadikannya definit negatif $-k_\alpha \alpha^2$:
+		\begin{align*}
+			k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - \alpha \omega = -k_\alpha \alpha^2 \\
+			\alpha \omega = k_\alpha \alpha^2 + k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta)
+		\end{align*}
+		Bagi kedua ruas dengan $\alpha$. Maka diperoleh rumus $\omega$:
+		\begin{equation*}
+			\omega = k_\alpha \alpha + k_\rho \frac{\sin \alpha \cos \alpha}{\alpha} (\alpha - k_\beta \beta)
+		\end{equation*}
+	\end{enumerate}
+	
+	\item Hasil Akhir Kestabilan \\
+	Untuk membuktikan kestabilan sistem, substitusikan kembali hukum kontrol $\omega$ yang telah dirancang ke dalam persamaan turunan Lyapunov terakhir:
+	\begin{equation*}
+		\dot{V} = -k_\rho \rho^2 \cos^2 \alpha + k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - \alpha \omega
+	\end{equation*}
+	Masukkan rumus $\omega$:
+	\begin{align*}
+		\dot{V} &= -k_\rho \rho^2 \cos^2 \alpha + k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta) \\ &\quad - \alpha \left[ k_\alpha \alpha + k_\rho \frac{\sin \alpha \cos \alpha}{\alpha} (\alpha - k_\beta \beta) \right]
+	\end{align*}
+	Uraikan perkalian suku $-\alpha$ ke dalam kurung siku:
+	\begin{align*}
+		\dot{V} &= -k_\rho \rho^2 \cos^2 \alpha + k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - k_\alpha \alpha^2 \\ &\quad- \alpha \left( k_\rho \frac{\sin \alpha \cos \alpha}{\alpha} (\alpha - k_\beta \beta) \right)
+	\end{align*}
+	Variabel $\alpha$ pada pembilang dan penyebut suku terakhir saling menghilangkan, sehingga:
+	\begin{align*}
+		\dot{V} &= -k_\rho \rho^2 \cos^2 \alpha - k_\alpha \alpha^2 \\
+		&\quad + \underbracket{k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta)}_{\text{Positif}} - \underbracket{k_\rho \cos \alpha \sin \alpha (\alpha - k_\beta \beta)}_{\text{Negatif}}
+	\end{align*}
+	Suku silang (\textit{cross-terms}) saling meniadakan (bernilai nol), menyisakan bentuk kuadratik negatif yang memenuhi syrat kestabilan:
+	\begin{equation*}
+		\boxed{\dot{V} = -k_\rho \rho^2 \cos^2 \alpha - k_\alpha \alpha^2 \le 0}
+	\end{equation*}
+\end{enumerate}
+

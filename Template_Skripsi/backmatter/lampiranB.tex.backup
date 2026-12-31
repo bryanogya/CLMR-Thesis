@@ -1,0 +1,45 @@
+\chapter{LAMPIRAN : B Quantum Espresso}
+
+\section*{Input file}
+\begin{verbatim}
+  &control
+    prefix='silicon',
+    pseudo_dir='/home/paulus/espresso-4.3.1/pseudo'
+    outdir = '/home/paulus/band/out',
+ /
+ &system
+    ibrav=  2, celldm(1) =10.2, nat=  2, ntyp= 1,
+    ecutwfc = 12.0,
+ /
+ &electrons
+ /
+ATOMIC_SPECIES
+ Si  28.086  Si.pz-vbc.UPF
+ATOMIC_POSITIONS
+ Si 0.00 0.00 0.00
+ Si 0.25 0.25 0.25
+K_POINTS
+   2
+   0.25 0.25 0.75 3.0
+   0.25 0.25 0.25 1.0
+\end{verbatim}
+
+
+\section*{SCF energy}
+\begin{verbatim}
+     total energy              =     -15.79104024 Ry
+     Harris-Foulkes estimate   =     -15.81239598 Ry
+     estimated scf accuracy    <       0.06375734 Ry
+     total energy              =     -15.79409556 Ry
+     Harris-Foulkes estimate   =     -15.79442258 Ry
+     estimated scf accuracy    <       0.00230263 Ry
+     total energy              =     -15.79447805 Ry
+     Harris-Foulkes estimate   =     -15.79450076 Ry
+     estimated scf accuracy    <       0.00006345 Ry
+     total energy              =     -15.79449509 Ry
+     Harris-Foulkes estimate   =     -15.79449681 Ry
+     estimated scf accuracy    <       0.00000455 Ry
+!    total energy              =     -15.79449593 Ry
+     Harris-Foulkes estimate   =     -15.79449595 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+\end{verbatim}

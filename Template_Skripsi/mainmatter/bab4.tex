@@ -1,0 +1,257 @@
+\externaldocument{Bab3}
+\chapter{HASIL DAN PEMBAHASAN}
+\label{Bab4}
+\section{Implementasi dan Konfigurasi Sistem}
+\subsection{Implementasi Perangkat Keras}
+\subsection{Implementasi Perangkat Lunak}
+\subsection{Integrasi Sistem}
+\subsection{Konfigurasi Sistem Pengujian}
+
+\section{Hasil Simulasi}
+\subsection{Konfigurasi Simulasi}
+
+Simulasi dilakukan untuk mengevaluasi kinerja DLM dalam mengendalikan CLMR menuju pose parkir yang telah ditentukan. Simulasi dijalankan menggunakan \textit{physics simulator} PyBullet dengan model robot dan arena yang direpresentasikan dalam format \textit{Unified Robot Description Format} (URDF). Model simulasi mempertimbangkan karakteristik fisik robot, sistem kemudi Ackermann, dinamika roda, serta interaksi antara roda dan permukaan arena.
+
+Parameter fisik robot yang digunakan dalam simulasi ditunjukkan pada Tabel \ref{tab:parameter_fisik_dlm}.
+
+\begin{table}[H]
+	\centering
+	\caption{Parameter fisik robot pada simulasi}
+	\label{tab:parameter_fisik_dlm}
+	\begin{tabular}{l c c}
+		\hline
+		Parameter & Nilai & Satuan \\
+		\hline
+		Panjang robot & 0,450 & m \\
+		Lebar robot & 0,240 & m \\
+		\textit{Wheelbase} & 0,270 & m \\
+		Radius roda & 0,034 & m \\
+		Jarak antar roda depan & 0,139 & m \\
+		Batas sudut kemudi & 26,6864 & $^\circ$ \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Batas sudut kemudi pada tabel merupakan batas sudut kemudi ekuivalen pada model \textit{bicycle}. Pada mekanisme Ackermann, batas maksimum sudut roda bagian dalam ditetapkan sebesar $30^\circ$. Dengan mempertimbangkan panjang \textit{wheelbase} $L=0{,}270$ m dan jarak antar roda depan $W=0{,}139$ m, batas tersebut dikonversi menjadi batas sudut kemudi model \textit{bicycle} sebesar $26{,}6864^\circ$. Setelah dikonversi menggunakan geometri Ackermann, nilai tersebut menghasilkan sudut roda bagian dalam sekitar $30^\circ$ dan sudut roda bagian luar sekitar $23{,}99^\circ$. Oleh karena itu, nilai $26{,}6864^\circ$ digunakan sebagai batas saturasi sudut kemudi pada hukum kontrol agar sudut roda bagian dalam tidak melampaui batas mekanis yang ditentukan.
+
+Simulasi menggunakan periode pembaruan kontrol sebesar $0{,}1$ s. Pada setiap periode tersebut, pose robot dibaca dari simulator dan digunakan untuk menghitung \textit{error} terhadap target aktif. Sinyal kontrol yang dihasilkan berupa kecepatan linear $v$ dan sudut kemudi $\delta$. Kecepatan linear robot dibatasi pada nilai maksimum sebesar $0{,}25$ m/s.
+
+Hukum kontrol yang digunakan adalah DLM dengan parameter \textit{gain} $k_\rho=0{,}615$, $k_\alpha=1{,}35$, dan $k_\beta=-2{,}9$. Parameter $k_\rho$ mengatur respons robot terhadap \textit{error} jarak, sedangkan $k_\alpha$ dan $k_\beta$ mengatur respons orientasi robot terhadap target. Parameter kontrol lengkap terdapat pada Tabel \ref{tab:parameter_kontrol_dlm}.
+
+\begin{table}[H]
+	\centering
+	\caption{Parameter kontrol DLM}
+	\label{tab:parameter_kontrol_dlm}
+	\begin{tabular}{l c c}
+		\hline
+		Parameter & Nilai & Satuan \\
+		\hline
+		$k_\rho$ & 0,615 & -- \\
+		$k_\alpha$ & 1,35 & -- \\
+		$k_\beta$ & 2,9 & -- \\
+		Periode kontrol ($T_s$) & 0,1 & s \\
+		Kecepatan maksimum & 0,25 & m/s \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Sebagai pembanding terhadap kinerja DLM, metode BSC memiliki konfigurasi parameter \textit{gain} $k_\rho=0{,}615$, $k_\beta=1{,}1$, dan $k_z=0{,}675$. Sebagai pembanding terhadap kinerja DLM, metode BSC memiliki konfigurasi parameter \textit{gain} $k_\rho=0{,}615$, $k_\beta=1{,}1$, dan $k_z=0{,}675$. Parameter $k_\rho$ digunakan untuk mengatur kecepatan translasi robot berdasarkan jarak terhadap target, sedangkan $k_\beta$ mengatur respons orientasi dan $k_z$ mengatur konvergensi error \textit{backstepping} $z$. Konfigurasi parameter tersebut digunakan pada seluruh pengujian simulasi BSC agar kondisi perbandingan dengan DLM tetap konsisten.
+
+Pengendalian robot dilakukan menggunakan dua target secara berurutan, yaitu \textit{Goal} 1 dan \textit{Goal} 2. \textit{Goal} 1 berfungsi sebagai titik bantu untuk menyelaraskan robot sebelum menuju titik parkir akhir. Setelah robot memasuki wilayah toleransi \textit{Goal} 1, target kontrol dialihkan ke \textit{Goal} 2. \textit{Goal} 2 merupakan target akhir yang digunakan untuk menentukan keberhasilan proses parkir. Koordinat kedua target pada kerangka koordinat arena ditunjukkan pada Tabel \ref{tab:target_simulasi_dlm}.
+
+\begin{table}[H]
+	\centering
+	\caption{Konfigurasi target simulasi}
+	\label{tab:target_simulasi_dlm}
+	\begin{tabular}{l c c c}
+		\hline
+		Target & $x$ (m) & $y$ (m) & $\theta$ \\
+		\hline
+		Goal 1 & 1,25 & 0,75 & $90^\circ$ \\
+		Goal 2 & 1,25 & 1,10 & $90^\circ$ \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Robot ditempatkan pada posisi awal $(x_0,y_0)=(0{,}25,0{,}15)$ m dengan orientasi awal sebesar $90^\circ$ pada simulator. Orientasi tersebut dikoreksi menggunakan \textit{offset} sebesar $90^\circ$ dalam sistem koordinat kontrol, sehingga orientasi awal robot direpresentasikan sebagai $0^\circ$. Kedua target memiliki orientasi sebesar $90^\circ$.
+
+Perpindahan target aktif dari \textit{Goal} 1 ke \textit{Goal} 2 dilakukan apabila \textit{error} jarak terhadap target aktif memenuhi kondisi
+\begin{equation}
+	\rho < \epsilon_{\mathrm{trans}},
+\end{equation}
+dengan $\epsilon_{\mathrm{trans}}=0{,}15$ m atau 15 cm. Parameter $\epsilon_{\mathrm{trans}}$ hanya digunakan sebagai batas transisi untuk mengalihkan target kontrol dari \textit{Goal} 1 menuju \textit{Goal} 2. Dengan demikian, nilai tersebut bukan merupakan batas \textit{error} posisi akhir dan tidak digunakan untuk menentukan keberhasilan pose parkir.
+
+Setelah target aktif berpindah ke \textit{Goal} 2, simulasi dilanjutkan hingga robot memenuhi toleransi penghentian internal. Simulasi dinyatakan selesai apabila \textit{error} posisi terhadap \textit{Goal} 2 tidak melebihi $0{,}01$ m atau 1 cm dan \textit{error} orientasi tidak melebihi $5^\circ$. Toleransi posisi yang lebih ketat ini digunakan untuk menguji kemampuan pengendali dalam mencapai pose akhir secara presisi pada kondisi simulasi yang deterministik. Nilai tersebut berbeda dari batas toleransi $10$ cm yang digunakan sebagai acuan keberhasilan pada pengujian robot nyata, sehingga tingkat keberhasilan simulasi dan eksperimen perlu diinterpretasikan sesuai dengan kriteria masing-masing.
+
+\subsection{Hasil Simulasi \textit{Direct Lyapunov Method}}
+\subsubsection{Simulasi Skenario Manuver Parkir Ideal}
+
+Pengujian skenario manuver parkir ideal dilakukan untuk mengevaluasi kemampuan DLM dalam mengendalikan CLMR pada kondisi awal tanpa \textit{offset} orientasi. Pengujian dilakukan dari dua arah, yaitu konfigurasi sisi kiri dan konfigurasi sisi kanan arena. Pada masing-masing konfigurasi dilakukan 10 kali percobaan, sehingga jumlah keseluruhan percobaan pada skenario ini adalah 20 percobaan. Robot diarahkan menuju \textit{Goal} 1 sebagai titik bantu penyelarasan, kemudian target kontrol dialihkan menuju \textit{Goal} 2 sebagai titik parkir akhir.
+
+Berdasarkan hasil pengujian, seluruh percobaan pada konfigurasi sisi kiri dan sisi kanan berhasil mencapai \textit{Goal} 2. Dengan demikian, tingkat keberhasilan yang diperoleh pada kedua konfigurasi adalah 100\%. Pada konfigurasi sisi kiri, robot mencapai kondisi akhir dengan waktu rata-rata sebesar 12,1 s, \textit{error} posisi akhir sebesar 0,9576 cm, dan \textit{error} orientasi akhir sebesar $0,9406^\circ$. Sementara itu, pada konfigurasi sisi kanan, waktu rata-rata yang diperoleh adalah 12,1 s, dengan \textit{error} posisi akhir sebesar 0,9461 cm dan \textit{error} orientasi akhir sebesar $0,9288^\circ$.
+
+\begin{table}[H]
+	\centering
+	\caption{Hasil simulasi manuver parkir ideal menggunakan \textit{Direct Lyapunov Method}}
+	\label{tab:hasil_manuver_ideal_dlm}
+	\begin{tabular}{l c c c c c}
+		\hline
+		Konfigurasi & Jumlah Percobaan & Keberhasilan & Waktu & $e_p$ & $e_\theta$ \\
+		& & (\%) & (s) & (cm) & ($^\circ$) \\
+		\hline
+		Sisi kiri  & 10 & 100 & 12,1 & 0,9576 & 0,9406 \\
+		Sisi kanan & 10 & 100 & 12,1 & 0,9461 & 0,9288 \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Nilai \textit{error} posisi dan \textit{error} orientasi pada kedua konfigurasi berada di bawah batas keberhasilan yang telah ditentukan. Hasil pengulangan pada setiap konfigurasi memiliki nilai identik karena kondisi awal, parameter kontrol, model robot, dan parameter simulasi yang digunakan sama. Oleh karena itu, hasil ini menunjukkan konsistensi simulasi pada kondisi deterministik, tetapi belum menggambarkan variabilitas sistem terhadap gangguan atau ketidakpastian.
+
+\subsubsection{Simulasi Skenario Manuver dengan \textit{Offset}}
+
+Pengujian dengan variasi \textit{offset} sudut awal dilakukan untuk mengevaluasi kemampuan DLM dalam menghadapi \textit{offset} orientasi awal CLMR terhadap kondisi ideal. Variasi \textit{offset} yang digunakan adalah $10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$. Setiap variasi diuji dari dua arah, yaitu konfigurasi sisi kiri dan konfigurasi sisi kanan arena. Masing-masing kombinasi konfigurasi dan sudut \textit{offset} diuji sebanyak 10 kali percobaan.
+
+\begin{table}[H]
+	\centering
+	\caption{Hasil simulasi DLM pada variasi \textit{offset} sudut awal}
+	\label{tab:hasil_offset_dlm}
+	\begin{tabular}{c l c c c c}
+		\hline
+		\textit{Offset} & Konfigurasi & Keberhasilan & Waktu & $e_p$ & $e_\theta$ \\
+		& & (\%) & (s) & (cm) & ($^\circ$) \\
+		\hline
+		$10^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9461 & 0,9204 \\
+		$10^\circ$ & Sisi kanan & 100 & 12,1 & 0,9519 & 0,9080 \\
+		$15^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9550 & 0,8948 \\
+		$15^\circ$ & Sisi kanan & 100 & 12,1 & 0,9491 & 0,8896 \\
+		$30^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9494 & 0,5764 \\
+		$30^\circ$ & Sisi kanan & 100 & 12,0 & 0,9666 & 0,5739 \\
+		$45^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9751 & 1,3035 \\
+		$45^\circ$ & Sisi kanan & 100 & 12,0 & 0,9628 & 1,2973 \\
+		$60^\circ$ & Sisi kiri  & 0   & 30,0 & 1,7076 & 13,5259 \\
+		$60^\circ$ & Sisi kanan & 0   & 30,0 & 1,5895 & 13,3805 \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Berdasarkan Tabel \ref{tab:hasil_offset_dlm}, \textit{Direct Lyapunov Method} berhasil menyelesaikan seluruh percobaan pada variasi \textit{offset} $10^\circ$, $15^\circ$, $30^\circ$, dan $45^\circ$ dari kedua arah. Waktu konvergensi berada pada rentang 12,0--12,1 s, sedangkan \textit{error} posisi dan orientasi akhir masih memenuhi toleransi yang ditentukan.
+
+Pada variasi \textit{offset} sebesar $60^\circ$, tidak ada percobaan yang berhasil mencapai kriteria pose akhir. Seluruh percobaan berhenti pada batas waktu simulasi sebesar 30 s. Nilai tersebut menunjukkan bahwa pada konfigurasi dan batas aktuator yang digunakan, \textit{offset} $60^\circ$ belum dapat diselesaikan oleh pengendali dalam waktu yang tersedia. 
+
+\subsection{Hasil Simulasi \textit{Backstepping Control}}
+\subsubsection{Simulasi Skenario Manuver Parkir Ideal}
+
+Pengujian skenario manuver parkir ideal dilakukan untuk mengevaluasi kemampuan
+\textit{Backstepping Control} dalam mengendalikan CLMR pada kondisi awal tanpa
+penyimpangan orientasi (\textit{offset}). Pengujian dilakukan dari dua arah,
+yaitu konfigurasi sisi kiri dan konfigurasi sisi kanan arena. Pada masing-masing
+konfigurasi dilakukan 10 kali percobaan. Robot diarahkan menuju \textit{Goal} 1
+sebagai titik bantu penyelarasan, kemudian target kontrol dialihkan menuju
+\textit{Goal} 2 sebagai titik parkir akhir.
+
+Berdasarkan hasil pengujian, seluruh percobaan pada konfigurasi sisi kiri dan
+sisi kanan berhasil mencapai \textit{Goal} 2. Dengan demikian, tingkat
+keberhasilan pada kedua konfigurasi adalah 100\%. Pada konfigurasi sisi kiri,
+waktu rata-rata yang diperoleh adalah 12,1 s, dengan \textit{error} posisi akhir
+sebesar 0,9614 cm dan \textit{error} orientasi akhir sebesar $1,3422^\circ$.
+Pada konfigurasi sisi kanan, waktu rata-rata yang diperoleh adalah 12,1 s,
+dengan \textit{error} posisi akhir sebesar 0,9456 cm dan \textit{error}
+orientasi akhir sebesar $1,3186^\circ$.
+
+\begin{table}[H]
+\centering
+\caption{Hasil simulasi manuver parkir ideal menggunakan \textit{Backstepping Control}}
+\label{tab:hasil_manuver_ideal_bsc}
+\begin{tabular}{l c c c c c}
+\hline
+Konfigurasi & Jumlah Percobaan & Keberhasilan & Waktu & $e_p$ & $e_\theta$ \\
+& & (\%) & (s) & (cm) & ($^\circ$) \\
+\hline
+Sisi kiri  & 10 & 100 & 12,1 & 0,9614 & 1,3422 \\
+Sisi kanan & 10 & 100 & 12,1 & 0,9456 & 1,3186 \\
+\hline
+\end{tabular}
+\end{table}
+
+Nilai \textit{error} posisi dan \textit{error} orientasi pada kedua konfigurasi
+berada di bawah batas keberhasilan yang telah ditentukan. Hasil pengulangan
+pada setiap konfigurasi memiliki nilai identik karena kondisi awal, parameter
+kontrol, model robot, dan parameter simulasi yang digunakan sama. Oleh karena
+itu, hasil ini menunjukkan konsistensi simulasi pada kondisi deterministik,
+tetapi belum menggambarkan variabilitas sistem terhadap gangguan atau
+ketidakpastian.
+\subsubsection{Simulasi Skenario Manuver dengan \textit{Offset}}
+
+Pengujian dengan variasi \textit{offset} sudut awal dilakukan untuk mengevaluasi
+kemampuan \textit{Backstepping Control} dalam menghadapi penyimpangan orientasi
+awal CLMR terhadap kondisi ideal. Variasi \textit{offset} yang digunakan adalah
+$10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$. Setiap variasi
+diuji dari sisi kiri dan sisi kanan arena, dengan 10 kali percobaan pada setiap
+kombinasi konfigurasi dan sudut \textit{offset}.
+
+\begin{table}[H]
+\centering
+\caption{Hasil simulasi BSC pada variasi \textit{offset} sudut awal}
+\label{tab:hasil_offset_bsc}
+\begin{tabular}{c l c c c c}
+\hline
+\textit{Offset} & Konfigurasi & Keberhasilan & Waktu & $e_p$ & $e_\theta$ \\
+& & (\%) & (s) & (cm) & ($^\circ$) \\
+\hline
+$10^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9513 & 1,3271 \\
+$10^\circ$ & Sisi kanan & 100 & 12,1 & 0,9436 & 1,3068 \\
+$15^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9477 & 1,3227 \\
+$15^\circ$ & Sisi kanan & 100 & 12,0 & 0,9910 & 1,3071 \\
+$30^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9532 & 1,1456 \\
+$30^\circ$ & Sisi kanan & 100 & 12,0 & 0,9509 & 1,1151 \\
+$45^\circ$ & Sisi kiri  & 100 & 12,1 & 0,9900 & 1,9863 \\
+$45^\circ$ & Sisi kanan & 100 & 12,0 & 0,9838 & 1,9490 \\
+$60^\circ$ & Sisi kiri  & 0   & 30,0 & 3,4699 & 13,5829 \\
+$60^\circ$ & Sisi kanan & 0   & 30,0 & 3,2765 & 13,5353 \\
+\hline
+\end{tabular}
+\end{table}
+
+Berdasarkan Tabel \ref{tab:hasil_offset_bsc}, \textit{Backstepping Control}
+berhasil menyelesaikan seluruh percobaan pada variasi \textit{offset}
+$10^\circ$, $15^\circ$, $30^\circ$, dan $45^\circ$ dari kedua arah. Waktu
+konvergensi berada pada rentang 12,0--12,1 s, sedangkan \textit{error} posisi
+akhir berada pada rentang 0,9436--0,9910 cm. \textit{Error} orientasi akhir
+berada pada rentang $1,1151^\circ$--$1,9863^\circ$, sehingga seluruh hasil
+tersebut masih memenuhi batas toleransi simulasi.
+
+Pada variasi \textit{offset} sebesar $60^\circ$, tidak ada percobaan yang
+berhasil mencapai kriteria pose akhir. Seluruh percobaan berhenti pada batas
+waktu simulasi sebesar 30 s. Pada konfigurasi sisi kiri, diperoleh
+\textit{error} posisi akhir sebesar 3,4699 cm dan \textit{error} orientasi akhir
+sebesar $13,5829^\circ$. Sementara itu, konfigurasi sisi kanan menghasilkan
+\textit{error} posisi akhir sebesar 3,2765 cm dan \textit{error} orientasi akhir
+sebesar $13,5353^\circ$. Karena simulator belum memiliki klasifikasi kegagalan
+terpisah, kondisi ini dilaporkan sebagai kegagalan mencapai kriteria pose dan
+bukan sebagai jatuh yang telah terkonfirmasi.
+
+\subsection{Perbandingan Hasil Simulasi}
+
+\subsection{Analisis Hasil Simulasi}
+
+\section{Hasil Kalibrasi dan Validasi Sistem Lokalisasi}
+\subsection{Hasil Kalibrasi Kamera}
+\subsection{Validasi Akurasi Sistem Lokalisasi}
+\subsection{Hasil Kalibrasi Sistem Kemudi}
+\subsection{Analisis Hasil Kalibrasi}
+
+\section{Hasil Pengujian Eksperimental}
+\subsection{Skenario Manuver Parkir Ideal}
+\subsection{Skenario Manuver dengan \textit{Offset}}
+\subsection{Rekapitulasi Hasil Pengujian}
+
+\section{Validasi Hasil Simulasi terhadap Hasil Eksperimental}
+\subsection{Perbandingan Trajektori}
+\subsection{Perbandingan Akurasi Pose}
+\subsection{Perbandingan Waktu Konvergensi}
+\subsection{Analisis Perbedaan Hasil}
+
+\section{Analisis Kinerja Sistem}
+\subsection{Pencapaian Tujuan Penelitian}
+\subsection{Kelebihan Sistem}
+\subsection{Keterbatasan Sistem}
