@@ -1,0 +1,10 @@
+object_class,object_count,identifier_prefix,source_scope,coverage_definition
+section_or_subsection,32,CH2-SC,mainmatter/bab2.tex,all section/subsection headings
+substantive_prose_and_list_units,123,CH2-P,mainmatter/bab2.tex,display-separated prose units plus substantive definition list items
+substantive_list_items,24,CH2-P,mainmatter/bab2.tex,all nonstructural item definitions
+displayed_math_environments,53,CH2-E,mainmatter/bab2.tex,equation/align/subequations environments
+equation_labels,53,CH2-E,mainmatter/bab2.tex,labels associated with displayed math where present
+literature_citation_occurrences,78,CH2-R,mainmatter/bab2.tex,each parencite/textcite occurrence
+figure_environments,11,CH2-F,mainmatter/bab2.tex,each figure environment
+table_or_longtable,1,CH2-T,mainmatter/bab2.tex,longtable environment
+local_labels,76,CH2-L,mainmatter/bab2.tex,each label occurrence

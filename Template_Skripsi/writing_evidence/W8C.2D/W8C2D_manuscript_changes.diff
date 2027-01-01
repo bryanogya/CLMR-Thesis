@@ -1,0 +1,74 @@
+diff --git a/Template_Skripsi/writing_evidence/W8C.2D/W8C2D_original_chapter4_backup.md b/Template_Skripsi/mainmatter/bab4.md
+index 9824907..d91f5a6 100644
+--- a/Template_Skripsi/writing_evidence/W8C.2D/W8C2D_original_chapter4_backup.md
++++ b/Template_Skripsi/mainmatter/bab4.md
+@@ -90,7 +90,7 @@ Nilai `force` untuk joint rotasi dinyatakan sebagai batas torsi kendali dalam sa
+ 
+ Pada setiap interval, keadaan robot dibaca pada titik tengah gandar belakang, kesalahan pose terhadap target aktif dihitung, dan pengendali menghasilkan kecepatan longitudinal serta kemudi virtual. Kemudi virtual dipetakan menjadi sudut roda kiri dan kanan, kecepatan roda belakang dihitung, kemudian perintah aktuator diterapkan. Setelah langkah fisika selesai, keadaan aktual, perintah, saturasi, dan informasi kontak dicatat. DLM dan BSC menggunakan model simulasi, antarmuka keadaan, pemetaan aktuator, dan format evaluasi yang sama.
+ 
+-State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera dan marker ArUco. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, ketidakpastian lokalisasi, atau kehilangan marker pada sistem fisik. Pada naskah final, uraian mengenai PyBullet perlu dilengkapi rujukan platform; kunci bibliografi yang terverifikasi belum ditemukan pada berkas bibliografi proyek yang diaudit.
++State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera dan marker ArUco. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, ketidakpastian lokalisasi, atau kehilangan marker pada sistem fisik. Rujukan platform PyBullet masih perlu ditambahkan setelah kunci bibliografi terverifikasi tersedia; tidak ada kunci yang dapat diverifikasi pada berkas bibliografi proyek yang diaudit.
+ 
+ #### Validasi Model Simulasi
+ 
+@@ -158,7 +158,7 @@ Pencarian numerik dilakukan dari coarse ke fine. Ruang Cartesian coarse memiliki
+ 
+ Angka tersebut membedakan kandidat, catatan evaluasi kandidat-skenario, dan simulasi baru. Tahap extended menambahkan offset nominal $10^\circ$, $15^\circ$, dan $45^\circ$ pada sisi kiri dan kanan. Penyaring gain positif adalah penyaring ruang pencarian, bukan bukti kestabilan sistem terbatas.
+ 
+-Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, deviasi lateral maksimum, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot. Nama field historis pada evaluator dipertahankan hanya untuk traceability dan tidak mengubah interpretasi metrik sebagai deviasi geometris.
++Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, deviasi lateral maksimum, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot. Nama field historis pada evaluator dipertahankan hanya untuk pelacakan sumber dan tidak mengubah interpretasi metrik sebagai deviasi geometris.
+ 
+ \begin{equation}
+ J_{\mathrm{pose}}=\frac{1}{n}\sum_{i=1}^{n}\left(\frac{e_{p,i}}{\varepsilon_{p,\mathrm{tuning}}}+\frac{|e_{\theta,i}|}{\varepsilon_{\theta,\mathrm{tuning}}}\right),
+@@ -365,7 +365,7 @@ dengan $e_{p,\mathrm{batas}}=0{,}10$ m untuk S1--S3 dan $e_{p,\mathrm{batas}}=0{
+ 
+ ##### Implementasi strategi akhir
+ 
+-Accounting tersebut dibedakan menjadi bukti offline dan eksekusi dinamik. Penyaringan strategi mencatat 36 peluncuran untuk 24 catatan unik, sedangkan satu batch validasi infrastruktur gagal sebelum menghasilkan lintasan dan tidak diklasifikasikan sebagai kegagalan pengendali. Pemulihan menghasilkan 24 catatan nominal akhir; pengulangan historis tidak dianggap sebagai kondisi awal baru.
++Pemisahan tersebut membedakan bukti analisis offline dari eksekusi dinamik. Penyaringan strategi mencatat 36 peluncuran untuk 24 catatan unik, sedangkan satu batch validasi infrastruktur gagal sebelum menghasilkan lintasan dan tidak diklasifikasikan sebagai kegagalan pengendali. Validasi nominal akhir menghasilkan 24 catatan; pengulangan yang tercatat tidak dianggap sebagai kondisi awal baru.
+ 
+ Secara formal, untuk sampel ke-$k$ pada fase Goal 2 digunakan
+ 
+@@ -525,7 +525,7 @@ Konfigurasi fisika, robot, arena, target, periode controller, batas kecepatan, b
+ 
+ ##### Verifikasi dataset dan lintasan
+ 
+-Dataset DLM berisi 120 eksekusi, yaitu sepuluh catatan pada masing-masing dari 12 kelompok skenario. Seluruh catatan memiliki integrasi valid, penerimaan pose akhir, dan penerimaan berkelanjutan selama hold. Penerimaan pose DLM adalah 120/120. Hasil tersebut adalah penerimaan pose berdasarkan toleransi tesis, bukan bukti bahwa seluruh footprint selalu berada di dalam slot atau bahwa lintasan bebas dari overlap geometris planar pada setiap saat.
++Dataset DLM berisi 120 eksekusi, yaitu sepuluh catatan pada masing-masing dari 12 kelompok skenario. Seluruh catatan memiliki integrasi valid, penerimaan pose akhir, dan penerimaan berkelanjutan selama periode penahanan terminal. Penerimaan pose DLM adalah 120/120. Hasil tersebut adalah penerimaan pose berdasarkan toleransi tesis, bukan bukti bahwa seluruh footprint selalu berada di dalam slot atau bahwa lintasan bebas dari overlap geometris planar pada setiap saat.
+ 
+ Lintasan DLM bergerak menuju Goal 1, berpindah ke Goal 2 berdasarkan jarak, lalu menjalani konfirmasi dan hold. Variasi lintasan dalam kelompok berasal dari variasi pose awal yang diterima. Pada kelompok offset besar, variasi posisi dan orientasi awal tetap berada dalam batas proposal yang ditetapkan, tetapi kesimpulan W5 dibatasi pada domain tersebut dan tidak digeneralisasi ke kondisi awal arbitrer.
+ 
+@@ -555,7 +555,7 @@ Ringkasan per kelompok menunjukkan bahwa setiap kelompok memiliki sepuluh catata
+ 
+ ##### Verifikasi dataset dan lintasan
+ 
+-Dataset BSC juga berisi 120 eksekusi dan berpasangan lengkap dengan dataset DLM. Seluruh eksekusi BSC memiliki integrasi valid, hold lengkap, penerimaan pose akhir, dan penerimaan berkelanjutan. Penerimaan pose BSC adalah 120/120. Penggunaan skala dan kelompok skenario yang sama penting agar visualisasi BSC tidak memperoleh perlakuan yang lebih menguntungkan daripada DLM.
++Dataset BSC juga berisi 120 eksekusi dan berpasangan lengkap dengan dataset DLM. Seluruh eksekusi BSC memiliki integrasi valid, hold lengkap, penerimaan pose akhir, dan penerimaan berkelanjutan. Penerimaan pose BSC adalah 120/120. Penggunaan skala dan kelompok skenario yang sama penting agar perbandingan BSC tidak memperoleh perlakuan yang lebih menguntungkan daripada DLM.
+ 
+ Lintasan BSC mengikuti urutan target dan aturan transisi yang sama. Perbedaan lintasan yang teramati merupakan keluaran dari struktur pengendali BSC pada konfigurasi gain yang telah ditetapkan, bukan akibat penggunaan kondisi awal, arena, atau kriteria evaluasi yang berbeda. W5 hanya melaporkan statistik deskriptif; penilaian komparatif formal ditunda ke subseksi berikutnya.
+ 
+@@ -585,7 +585,7 @@ Pada tingkat kelompok, seluruh kelompok BSC memiliki sepuluh penerimaan pose. Ke
+ | DLM | 120/120 | 120/120 | 120/120 | 112/120 | 8 |
+ | BSC | 120/120 | 120/120 | 120/120 | 115/120 | 5 |
+ 
+-Tiga belas eksekusi memiliki overlap planar positif dalam evaluasi geometris, seluruhnya bukan bukti langsung adanya tabrakan fisik. Catatan collision simulator historis menunjukkan nol unexpected physical collision event. Perbedaan antara pose acceptance, containment footprint, sampled obstacle avoidance, dan collision simulator dipertahankan karena masing-masing menggunakan objek evaluasi yang berbeda. Analisis statistik dan interpretasi komparatif atas metrik tersebut tidak dilakukan dalam W5.
++Tiga belas eksekusi memiliki overlap planar positif dalam evaluasi geometris, seluruhnya bukan bukti langsung adanya tabrakan fisik. Catatan simulator menunjukkan nol unexpected physical collision event. Perbedaan antara pose acceptance, containment footprint, sampled obstacle avoidance, dan collision simulator dipertahankan karena masing-masing menggunakan objek evaluasi yang berbeda; analisis statistik dan interpretasi komparatifnya disajikan pada subbagian berikutnya.
+ 
+ > **Placeholder Gambar 4.15.** Overlay lintasan BSC menurut kelompok offset dengan skala spasial yang identik dengan Gambar 4.13. `\label{fig:lintasan_bsc_monte_carlo}`. Sumber: catatan lintasan Monte Carlo; gambar turunan data aktual dan belum ditempel.
+ 
+@@ -773,7 +773,7 @@ Domain eksperimen terbatas pada satu konfigurasi robot, satu arena, satu slot, s
+ 
+ Keterbatasan statistik meliputi ukuran sampel terbatas, komposisi strata tetap, sensitivitas galat posisi terhadap estimator pooled dan berstrata, serta tidak adanya margin equivalence dan minimum practically important difference yang ditentukan sebelumnya. Temuan nonsignificant tidak dibaca sebagai bukti kesamaan. Sebaliknya, temuan signifikan juga tidak otomatis berarti penting secara rekayasa.
+ 
+-Metrik settling time posisi-only dengan toleransi presisi $0{,}01$ m tidak terdefinisi pada seluruh 240 eksekusi. Metrik tambahan menggunakan toleransi penerimaan tesis, observasi diskret 0,1 s, dan holding period terbatas. Karena itu, hasil tersebut tidak memberikan jaminan persistence kontinu atau settling time pada horizon tak hingga. Perbedaan antara definisi Bab 2 dan metrik tambahan perlu direkonsiliasi pada tahap penyempurnaan metodologi.
++Metrik settling time posisi-only dengan toleransi presisi $0{,}01$ m tidak terdefinisi pada seluruh 240 eksekusi. Metrik tambahan menggunakan toleransi penerimaan tesis, observasi diskret 0,1 s, dan holding period terbatas. Karena itu, hasil tersebut tidak memberikan jaminan persistence kontinu atau settling time pada horizon tak hingga. Perbedaan antara definisi Bab 2 dan metrik tambahan merupakan keterbatasan metodologis yang perlu dipertahankan dalam interpretasi.
+ 
+ Evaluasi geometri harus dibedakan dari pose acceptance. Final footprint containment dan sustained hold containment, sampled planar obstacle avoidance, minimum clearance, serta physical collision event simulator bukan metrik yang sama. Tiga belas eksekusi dengan overlap planar positif merupakan temuan berbasis sampel dan proyeksi dua dimensi; temuan tersebut tidak diklasifikasikan sebagai 13 tabrakan fisik. Demikian pula, nol event collision simulator tidak membuktikan gerak bebas collision secara kontinu.
+ 
+@@ -789,5 +789,5 @@ Terakhir, analisis ini tidak memperluas bukti stabilitas ideal menjadi klaim glo
+ 
+ > **Placeholder Gambar 4.24.** Contoh overlap planar positif pada kelompok nominal $60^\circ$ dengan batas region dan footprint yang terverifikasi. `\label{fig:overlap_planar_w7}`. Sumber: geometric per-sample evidence; bukan bukti collision fisik.
+ 
+-Pembahasan ini mendukung kesimpulan terbatas bahwa kedua hukum kontrol dapat dibandingkan pada plant dan strategi parkir yang sama, serta menghasilkan perbedaan karakteristik yang terukur pada domain kondisi awal feasible. Pembahasan ini belum menyelesaikan validasi localization, validasi robot fisik, atau generalisasi terhadap pose awal di luar domain pengujian. Kesimpulan tersebut menjadi batas interpretasi hasil simulasi dan bukan kesimpulan akhir penelitian.
++Pembahasan ini mendukung kesimpulan terbatas bahwa kedua hukum kontrol dapat dibandingkan pada plant dan strategi parkir yang sama, serta menghasilkan perbedaan karakteristik yang terukur pada domain kondisi awal feasible. Pembahasan ini belum menyelesaikan validasi lokalisasi, validasi robot fisik, atau generalisasi terhadap pose awal di luar domain pengujian. Kesimpulan tersebut menjadi batas interpretasi hasil simulasi dan bukan kesimpulan akhir penelitian.
+ 

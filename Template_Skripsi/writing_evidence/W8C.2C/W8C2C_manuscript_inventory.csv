@@ -1,0 +1,11 @@
+object_class,object_count,identifier_prefix,source_scope,coverage_basis
+sections_subsections,28,CH3-SC,mainmatter/bab3.tex,all section/subsection headings
+prose_line_and_list_units,236,CH3-P,mainmatter/bab3.tex,all substantive prose/list source lines under the documented line-based inventory rule
+displayed_math_environments,15,CH3-E,mainmatter/bab3.tex,equation environments
+tables,1,CH3-T,mainmatter/bab3.tex,table environment
+figures_diagrams_flowcharts,10,CH3-F/CH3-D,mainmatter/bab3.tex,figure environments including TikZ diagrams and flowcharts
+methodological_procedures,15,CH3-M,mainmatter/bab3.tex,distinct implementation/evaluation procedures listed in traceability register
+quantitative_parameters,31,CH3-Q,mainmatter/bab3.tex,individual configuration values and ranges listed in parameter register
+literature_dependent_claims,0,CH3-C,mainmatter/bab3.tex,no citation commands found in current Chapter III
+citation_occurrences,0,CH3-R,mainmatter/bab3.tex,no citation commands found in current Chapter III
+local_labels,49,CH3-L,mainmatter/bab3.tex,label occurrences

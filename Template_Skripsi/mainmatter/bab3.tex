@@ -2,7 +2,7 @@
 \chapter{METODOLOGI PENELITIAN}
 \label{Bab3}
 \section{Waktu dan tempat penelitian}
-Penelitian akan dilakukan selama sepuluh bulan yang dimulai pada September 2025 hingga Juni 2026 dan bertempat di Laboratorium Teknik Robotika dan Kecerdasan Buatan, Fakultas Teknologi Maju dan Multidisiplin, Universitas Airlangga.
+Penelitian dimulai pada September 2025 dan bertempat di Laboratorium Teknik Robotika dan Kecerdasan Buatan, Fakultas Teknologi Maju dan Multidisiplin, Universitas Airlangga. Jadwal kerja awal disusun untuk periode September 2025 hingga Juni 2026; tanggal penyelesaian aktual penelitian belum ditetapkan.
 
 \section{Alat dan Bahan Penelitian}
 \vspace{-\baselineskip}
@@ -224,7 +224,7 @@ Model diskrit ini digunakan dalam implementasi algoritma kontrol pada mikrokontr
 Sistem lokalisasi bertugas menyediakan data \textit{feedback} berupa posisi $(x, y)$ dan orientasi $(\theta)$ robot secara \textit{real-time}. Pada penelitian ini, informasi posisi dan orientasi robot diperoleh menggunakan sistem lokalisasi visual berbasis kamera global yang memantau pergerakan robot dari sudut pandang atas. Pendekatan ini memungkinkan pengukuran posisi absolut robot secara langsung terhadap kerangka koordinat lingkungan sehingga data posisi yang diperoleh dapat digunakan sebagai masukan bagi sistem kontrol.
 
 \subsubsection{Penempatan Kamera}
-Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tegak lurus pada ketinggian $H_{cam}$ untuk mencakup seluruh area manuver robot. Penempatan marker ArUco pada bagian atas robot dikonfigurasi agar segaris secara vertikal dengan titik tengah poros roda belakang, sehingga posisi terdeteksi $(x_{cam}, y_{cam})$ dapat langsung merepresentasikan pusat kinematik robot tanpa memerlukan kompensasi offset geometri tambahan. Ilustrasi konfigurasi ruang kerja dan penempatan kamera ini ditunjukkan pada Gambar \ref{fig:setup_3d_iso}.
+Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tegak lurus pada ketinggian $H_{cam}$ untuk mencakup seluruh area manuver robot. Marker ArUco ditempatkan pada bagian atas robot dengan posisi relatif terhadap titik tengah poros roda belakang yang telah ditentukan. Pose marker kemudian dikonversikan ke pose titik acuan kendali melalui transformasi geometris; titik deteksi kamera tidak secara otomatis dianggap berimpit dengan titik tengah poros belakang. Ilustrasi konfigurasi ruang kerja dan penempatan kamera ini ditunjukkan pada Gambar \ref{fig:setup_3d_iso}.
 \begin{figure}[H]
 	\centering
 	% Menambahkan resizebox untuk mengatur ukuran seluruh diagram
@@ -312,7 +312,7 @@ Sistem visi global memanfaatkan kamera \textit{overhead} untuk mendeteksi \texti
 	\item Akuisisi Data \\Sebanyak 15-20 citra papan catur (pola $9 \times 6$ kotak) diambil dari berbagai sudut kemiringan (\textit{skew}), jarak, dan rotasi yang berbeda. Langkah ini bertujuan untuk memenuhi seluruh area \textit{Field of View} (FOV) kamera dengan sampel data.
 	\item Deteksi Titik Sudut \\Algoritma pengolahan citra secara otomatis mendeteksi koordinat piksel dari titik sudut internal (\textit{inner corners}) pertemuan kotak hitam dan putih pada setiap citra sampel. Titik sudut yang tersimpan akan disimpan dalam bentuk matriks untuk mendapatkan nilai koefisien seperti pada Persamaan \ref{eq:koef-dist} dan berguna untuk mengoreksi distorsi pada lensa kamera.
 	\item Optimasi Parameter \\Sistem melakukan proses optimasi untuk mengestimasi nilai parameter intrinsik matriks kamera ($K$) sesuai dengan model matematis pada Persamaan \ref{eq:matriks_k} dan koefisien distorsi ($D$) pada Persamaan \ref{eq:koef-dist}.
-	\item Evaluasi Akurasi \\Kualitas kalibrasi divalidasi menggunakan nilai MRE. Kalibrasi dianggap berhasil jika nilai MRE bernilai rendah, yang mengindikasikan bahwa model kamera mampu memprediksi posisi titik 3D ke 2D dengan presisi tinggi.
+	\item Evaluasi Akurasi \\Kualitas kalibrasi dievaluasi menggunakan MRE sebagai rata-rata galat Euclidean pointwise berbobot seluruh titik, serta RMSE sebagai metrik pelengkap. Kedua metrik dihitung dari residual dua dimensi antara titik sudut terdeteksi dan titik hasil proyeksi ulang dalam satuan piksel. Keluaran RMS dari OpenCV dapat dicatat terpisah untuk pembandingan, tetapi tidak menggantikan MRE dan RMSE tersebut. Nilai reproyeksi yang rendah menunjukkan konsistensi proyeksi citra; hal ini bukan validasi akurasi fisik lokalisasi dalam koordinat dunia.
 \end{enumerate}
 
 Parameter $K$ dan $D$ yang dihasilkan kemudian disimpan untuk dimuat oleh program utama saat inisialisasi sistem.
@@ -399,7 +399,7 @@ Setelah kamera terkalibrasi, proses estimasi pose dilakukan menggunakan \textit{
 
 Secara rinci, algoritma bekerja melalui langkah-langkah berikut:
 \begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*]
-	\item Pra-pemrosesan \\Frame citra diambil dari kamera global dalam format RGB. Kemduian citra dikonversi menjadi \textit{grayscale} untuk mengurangi kompleksitas komputasi. Setelah itu diterapkan \textit{adaptive thresholding} untuk menghasilkan citra biner sehingga area dengan kontras tinggi, yang berpotensi sebagai \textit{marker}, dapat dipisahkan dari latar belakang.
+	\item Pra-pemrosesan \\Frame citra diambil dari kamera global dalam format RGB. Kemudian citra dikonversi menjadi \textit{grayscale} untuk mengurangi kompleksitas komputasi. Setelah itu diterapkan \textit{adaptive thresholding} untuk menghasilkan citra biner sehingga area dengan kontras tinggi, yang berpotensi sebagai \textit{marker}, dapat dipisahkan dari latar belakang.
 	\item Ekstraksi Kontur \\Pada citra biner, sistem melakukan pencarian kontur menggunakan algoritma deteksi kontur. Setiap kontur yang ditemukan dianalisis bentuknya, kemudian dipilih kontur yang memiliki empat titik sudut sehingga membentuk kandidat \textit{quadrilateral}.
 	\item Identifikasi ID \\Setiap kandidat \textit{marker} kemudian diproyeksikan ke bentuk persegi dan pola bit di dalamnya dibaca. Pola biner tersebut dibandingkan dengan \textit{dictionary} ArUco yang telah ditentukan untuk memvalidasi ID \textit{marker} sekaligus menentukan orientasi awal \textit{marker}.
 	\item Estimasi Pose 3D \\Setelah marker teridentifikasi, sistem menghitung hubungan geometris antara kamera dan marker menggunakan fungsi \texttt{solvePnP}. Proses ini menghasilkan vektor rotasi ($\mathbf{r}_{vec}$) dan vektor translasi ($\mathbf{t}_{vec}$) yang merepresentasikan posisi serta orientasi marker terhadap sistem koordinat kamera.
@@ -444,7 +444,7 @@ Definisi $\beta$ di sini diambil agar konsisten dengan prinsip geometri $\theta 
 
 Untuk menyederhanakan proses penurunan matematis tanpa mengurangi keumuman, kerangka koordinat referensi diasumsikan telah ditransformasikan sehingga target berada pada titik $(0,0)$ dengan orientasi nol. Dengan asumsi target bersifat statis ($\dot{x}_g = 0, \dot{y}_g = 0$), dapat menurunkan persamaan \textit{Error Dynamics}.
 
-Dengan menurunkan variabelk \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \ref{eq:transformasi_polar} terhadap waktu ($t$) dan mensubstitusikan model kinematika robot ($\dot{x} = v\cos\theta, \dot{y} = v\sin\theta, \dot{\theta} = \omega$), diperoleh:
+Dengan menurunkan variabel \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \ref{eq:transformasi_polar} terhadap waktu ($t$) dan mensubstitusikan model kinematika robot ($\dot{x} = v\cos\theta, \dot{y} = v\sin\theta, \dot{\theta} = \omega$), diperoleh:
 
 \begin{equation} \label{eq:error_dynamics}
 	\begin{bmatrix} 
@@ -642,7 +642,7 @@ besaran yang berbeda.
 		\delta_{target}, & \text{lainnya}
 	\end{cases}
 \end{equation}
-di mana $\delta_{cmd}$ adalah sudut kemudi yang benar benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
+di mana $\delta_{cmd}$ adalah sudut kemudi yang benar-benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
 
 \subsubsection{Kalibrasi Sudut Kemudi}
 Pada simulasi, pemetaan sudut kemudi tidak digantikan oleh persamaan Ackermann ideal. Antarmuka menggunakan titik akhir sudut yang diturunkan dari geometri CAD, melakukan inversi numerik terhadap kelengkungan efektif roda, kemudian menerapkan batas virtual dan batas sendi URDF. Kalibrasi sudut kemudi terhadap aktuator fisik merupakan pekerjaan validasi eksperimental tersendiri dan belum dianggap selesai dalam penelitian ini.
@@ -689,7 +689,7 @@ Pada tahap implementasi sistem, seluruh komponen kontrol diintegrasikan dalam be
 	\label{fig:blok-sistem}
 \end{figure}
 
-Diagram blok di atas menunjukkan alur implementasi sistem kontrol pada robot CLMR. Sistem menerima masukan berupa pose referensi yang terdiri dari posisi dan orientasi tujuan robot. Pose referensi ini kemudian dibandingkan dengan pose aktual robot yang diperoleh dari sistem lokalisasi untuk menghitung error pose.
+Diagram blok di atas menunjukkan alur implementasi sistem kontrol pada robot CLMR. Sistem menerima masukan berupa pose referensi yang terdiri dari posisi dan orientasi tujuan robot. Pose referensi kemudian dibandingkan dengan pose robot dari sumber keadaan sesuai moda pengujian, yaitu simulator pada evaluasi simulasi atau estimasi ArUco pada rencana eksperimen fisik, untuk menghitung galat pose.
 
 Blok perhitungan error pose digunakan untuk menentukan selisih antara pose referensi dan pose aktual robot. Error ini dinyatakan dalam koordinat polar relatif terhadap robot, yaitu $\rho$, $\alpha$, dan $\beta$. Nilai error tersebut digunakan sebagai masukan bagi hukum kontrol yang dirancang menggunakan metode Lyapunov.
 
@@ -699,7 +699,7 @@ Sudut kemudi yang dihasilkan selanjutnya dikoreksi pada blok kalibrasi kemudi un
 
 Blok robot CLMR merepresentasikan sistem fisik kendaraan yang menerima masukan berupa kecepatan linear dan sudut kemudi. Pergerakan robot menghasilkan perubahan posisi dan orientasi kendaraan di lingkungan.
 
-Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, misalnya melalui pembacaan sensor ArUco \textit{marker}, untuk digunakan sebagai \textit{feedback} ke blok perhitungan \textit{error} pose. Dengan adanya sistem \textit{feedback} \textit{closed-loop} ini, sistem kontrol dapat secara terus-menerus memperbarui sinyal kontrol sehingga robot bergerak stabil menuju pose referensi yang diinginkan.
+Pada eksperimen fisik yang direncanakan, pose robot diamati melalui ArUco \textit{marker} dan digunakan sebagai \textit{feedback} ke blok perhitungan galat pose. Pada evaluasi simulasi, \textit{feedback} berasal dari keadaan yang disediakan simulator. Kedua sumber tersebut tidak dipertukarkan dalam interpretasi hasil, dan keberhasilan simulasi tidak dianggap sebagai validasi akurasi lokalisasi fisik.
 
 \subsubsection{Arsitektur Perangkat Lunak}
 % --- AWAL KODE DIAGRAM ---
@@ -796,7 +796,7 @@ Pose robot aktual yang dihasilkan kemudian diestimasi oleh sistem lokalisasi, mi
 	\caption{Diagram blok arsitektur perangkat lunak dan aliran data sistem}
 	\label{fig:software_architecture}
 \end{figure}
-Sistem pada penelitian ini menggunakan arsitektur kontrol terdistribusi, seperti yang ditunjukkan pada Gambar \ref{fig:software_architecture}, yang membagi proses komputasi ke dalam dua lapisan utama, yaitu lapisan persepsi visual (\textit{High-Level Layer}) dan lapisan kontrol robot (\textit{Low-Level Layer}). Pembagian ini bertujuan untuk memisahkan proses pemrosesan citra yang membutuhkan komputasi tinggi dengan proses kontrol gerak yang berjalan secara \textit{real-time} pada robot.
+Arsitektur fisik yang direncanakan, seperti yang ditunjukkan pada Gambar \ref{fig:software_architecture}, membagi proses ke dalam lapisan persepsi visual dan lapisan kontrol robot. Pembagian ini memisahkan pemrosesan citra dari perhitungan kendali. Diagram tersebut menjelaskan rancangan integrasi fisik; evaluasi simulasi menggunakan keadaan simulator dan tidak mengklaim bahwa latensi komunikasi atau kinerja perangkat keras telah tervalidasi.
 
 Pada \textit{High-Level Layer}, kamera \textit{overhead} digunakan untuk menangkap citra area operasi robot. Citra yang diperoleh kemudian diproses pada komputer menggunakan pustaka pengolahan citra OpenCV dengan metode deteksi \textit{marker} ArUco. Proses ini menghasilkan estimasi pose robot yang terdiri dari koordinat posisi dan orientasi robot dalam bentuk $(x, y, \theta)$. Data pose tersebut kemudian dikirimkan ke robot melalui komunikasi jaringan Wi-Fi menggunakan protokol UDP.
 
@@ -871,7 +871,7 @@ Algoritma parkir otomatis dirancang menggunakan pendekatan mesin keadaan terbata
 Secara garis besar, alur logika program terdiri dari langkah-langkah berikut:
 \begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*, labelsep=1em]
 	\item Inisialisasi \\Mengaktifkan sensor, driver motor, dan koneksi Wi-Fi. Menetapkan koordinat Goal 1 (titik lurus depan slot) sebagai target aktif awal $(x_{ref}, y_{ref}, \theta_{ref}) \leftarrow (x_{g1}, y_{g1}, \theta_{g1})$.
-	\item Estimasi Pose \\Membaca data posisi terkini $(x, y, \theta)$ dengan data dari kamera.
+	\item Estimasi Pose \\Membaca pose terkini $(x, y, \theta)$ dari sumber keadaan yang sesuai, yaitu simulator pada evaluasi simulasi atau ArUco pada rencana pengujian fisik.
 	\item Perhitungan \textit{error} \\Menghitung parameter \textit{error} polar $(\rho, \alpha, \beta)$ antara posisi aktual robot dengan target aktif saat ini sesuai Persamaan \ref{eq:transformasi_polar}.
 	\item Evaluasi Target
 	\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
@@ -890,7 +890,7 @@ Proses ini berjalan secara berulang (\textit{looping}). Transisi target dari \te
 \subsection{Pengujian Sistem}
 Tahap pengujian dilakukan secara bertahap mulai dari verifikasi pembacaan sensor hingga evaluasi kinerja sistem kontrol secara keseluruhan. Pengujian ini bertujuan untuk memastikan bahwa data masukan valid dan algoritma kontrol mampu bekerja sesuai spesifikasi rancangan.
 \subsubsection{Pengujian Sistem Lokalisasi}
-Pengujian sistem lokalisasi dengan kamera bertujuan untuk memvalidasi akurasi transformasi koordinat dari ruang piksel ke ruang nyata (\textit{world coordinate}) dengan menempatkan robot yang telah dipasangi ArUco \textit{marker} pada variasi titik koordinat $(x, y)$ dan orientasi sudut $(\theta)$ yang tersebar di seluruh area kerja. Nilai estimasi posisi dan orientasi yang terbaca oleh sistem kamera kemudian dibandingkan dengan posisi aktual yang diukur secara manual menggunakan meteran dan busur derajat. Persentase \textit{error} dihitung secara terpisah untuk masing-masing komponen $(x, y, \theta)$ menggunakan Persamaan \ref{eq:error_posisi} dan \ref{eq:error_orientas}.
+Pengujian sistem lokalisasi dengan kamera dirancang untuk memvalidasi akurasi transformasi koordinat dari ruang piksel ke ruang nyata (\textit{world coordinate}). Robot yang telah dipasangi ArUco \textit{marker} ditempatkan pada variasi titik koordinat $(x,y)$ dan orientasi sudut $(\theta)$ di area kerja. Nilai estimasi posisi dan orientasi dari kamera direncanakan dibandingkan dengan acuan pengukuran manual menggunakan meteran dan busur derajat. Persentase galat dihitung secara terpisah untuk komponen $(x,y,\theta)$ menggunakan Persamaan \ref{eq:error_posisi} dan \ref{eq:error_orientas}. Prosedur ini merupakan rancangan validasi fisik; hasil simulasi tidak digunakan sebagai pengganti pengukuran tersebut.
 \begin{equation}
 	Error_{posisi} = \sqrt{(x_{est} - x_{act})^2 + (y_{est} - y_{act})^2}
 	\label{eq:error_posisi}

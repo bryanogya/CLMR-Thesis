@@ -1,0 +1,16 @@
+{
+  "status": "W8C2B_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w8c",
+  "baseline_commit": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "baseline_backup_sha256": "275F3ECAA2D636093FFF174FA7D955AB5FFED67EB2E90D1CF6534D3F4233094D",
+  "final_bab2_sha256": "139F7096CCB8A3C440B414F54A13CE7F4D22CE4696621CD549DBAB914513D9B0",
+  "inventory": {"sections_subsections": 32, "prose_and_list_units": 123, "list_items": 24, "displayed_math_environments": 53, "equation_labels": 53, "citation_occurrences": 78, "figures": 11, "tables": 1, "local_labels": 76},
+  "coverage": {"paragraph_review_entries": 123, "paragraph_review_percent": 100.0, "equation_review_entries": 53, "equation_review_percent": 100.0, "notation_entries": 33, "notation_classification_percent": 100.0, "citation_mappings": 78, "citation_mapping_percent": 100.0, "table_figure_reviews": 12, "table_figure_review_percent": 100.0, "terminology_entries": 22, "terminology_classification_percent": 100.0},
+  "mathematical_preservation": {"expressions_preserved": 53, "expressions_changed": 0, "labels_changed": 0, "verification_source": "W8B.1-R and surrounding manuscript definitions"},
+  "external_literature_verification": {"full_text_verified_occurrences": 0, "metadata_only_occurrences": 78, "coverage_percent": 0.0, "status": "W9.1_REQUIRED"},
+  "manuscript_changes": ["Corrected two summary-table wording issues.", "Corrected konfigurasi spelling.", "Qualified unsupported computational-superiority interpretation.", "Qualified PID wording in the nonholonomic context."],
+  "integrity": {"backup_hash_match": true, "diff_against_backup": true, "protected_files_unchanged": true, "json_valid": true, "csv_valid": true, "git_diff_check": true},
+  "operations": {"new_simulations": 0, "new_pybullet_clients": 0, "new_statistical_tests": 0, "controller_retuning": 0, "automated_latex_compilations": 0},
+  "remaining_dependencies": ["W9.1 full-text literature verification", "W8C.2E cross-chapter terminology consolidation", "manual LaTeX compilation"],
+  "w8c2c_ready_for_user_approval": true
+}

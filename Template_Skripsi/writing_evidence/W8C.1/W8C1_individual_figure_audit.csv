@@ -1,0 +1,50 @@
+figure_id,chapter,source_location,title_or_caption,class,coverage,source_status,recommended_action
+F01,Bab II,bab2.tex:75,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F02,Bab II,bab2.tex:87,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F03,Bab II,bab2.tex:137,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F04,Bab II,bab2.tex:205,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F05,Bab II,bab2.tex:214,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F06,Bab II,bab2.tex:253,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F07,Bab II,bab2.tex:360,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F08,Bab II,bab2.tex:587,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F09,Bab II,bab2.tex:610,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F10,Bab II,bab2.tex:668,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F11,Bab II,bab2.tex:714,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F12,Bab II,bab2.tex:743,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F13,Bab III,bab3.tex:79,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F14,Bab III,bab3.tex:99,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F15,Bab III,bab3.tex:109,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F16,Bab III,bab3.tex:114,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F17,Bab III,bab3.tex:160,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F18,Bab III,bab3.tex:303,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F19,Bab III,bab3.tex:396,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F20,Bab III,bab3.tex:428,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F21,Bab III,bab3.tex:688,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F22,Bab III,bab3.tex:796,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F23,Bab III,bab3.tex:868,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F24,Bab III,bab3.tex:995,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F25,Bab III,bab3.tex:1066,figure environment,existing image/TikZ,caption and source reviewed,W9 reuse or refinement
+F26,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F27,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F28,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F29,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F30,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F31,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F32,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F33,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F34,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F35,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F36,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F37,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F38,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F39,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F40,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F41,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F42,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F43,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F44,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F45,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F46,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F47,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F48,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse
+F49,Bab IV,bab4.md:,Placeholder Gambar ,placeholder,source and purpose reviewed,W9 offline production or reuse

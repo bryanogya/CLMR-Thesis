@@ -1,0 +1,8 @@
+claim_area,existing_citation,status,action
+CLMR and nonholonomic motion,Tamakloe2025;Shen2024,retained and qualified,no bibliography edit
+Ackermann geometry,Kang2025;Ma2019;Zhang2024,retained,scope limited to geometry
+point stabilization,Wu2025;Amangeldi2023,retained,computational superiority claim removed
+Lyapunov and BSC,existing Chapter II keys,retained,no equation changes
+ArUco overhead localization,Wiech2019,retained as methodological reference,not treated as local calibration
+PyBullet,existing bibliography,not independently re-audited,verify during W9 if citation insertion is required
+statistical methods,existing evidence citations,not changed,no new inference

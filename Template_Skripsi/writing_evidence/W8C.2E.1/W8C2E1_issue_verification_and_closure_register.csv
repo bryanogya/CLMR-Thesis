@@ -1,0 +1,9 @@
+issue_id,affected_artifact,inspection, finding,action,status,evidence
+E1-01,W8C2E numerical claims,read existing W8C2E register,claim rows were grouped and source fields were generic,corrected registers created,PARTIALLY_RESOLVED,W8C2E1 numerical register
+E1-02,W8C2E table-cell register,read existing W8C2E register,one row per table rather than one row per numeric cell,expanded replacement register,PARTIALLY_RESOLVED,remaining cells with unavailable field mappings are explicit
+E1-03,W8C2E identifiers,read existing register and bab4.md,20 tables and 24 figure placeholders confirmed,individual object audit created,RESOLVED,W8C2E1 table-figure register
+E1-04,Chapter III inventory,read W8C2C/C2E registers,236 units were physical lines,semantic inventory performed,RESOLVED,W8C2E1 chapter3 inventory
+E1-05,MRE formula,camera_calibration.py lines 65-73,manual metric is per-image normalized L2 mean,corrected Chapters II-III,RESOLVED,implementation audit
+E1-06,research schedule,bab3.tex:5,June 2026 was written as an actual interval,qualified as initial plan,RESOLVED,bab3.tex and schedule decision
+E1-07,diagrams,TikZ hash comparison,diagrams unchanged,none required,RESOLVED,diagram preservation report
+E1-08,statistical interpretation,bab4.md and final closure outputs,interpretations remain qualified,retained and source-linked,RESOLVED,statistical register

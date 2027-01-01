@@ -1,0 +1,1103 @@
+\externaldocument{Bab2}
+\chapter{METODOLOGI PENELITIAN}
+\label{Bab3}
+\section{Waktu dan tempat penelitian}
+Penelitian akan dilakukan selama sepuluh bulan yang dimulai pada September 2025 hingga Juni 2026 dan bertempat di Laboratorium Teknik Robotika dan Kecerdasan Buatan, Fakultas Teknologi Maju dan Multidisiplin, Universitas Airlangga.
+
+\section{Alat dan Bahan Penelitian}
+\vspace{-\baselineskip}
+\subsection{Alat}
+\begin{enumerate} [label=\alph*., left=0pt, labelsep=0.33cm, itemsep=0pt, topsep=0pt, partopsep=0pt, parsep=0pt]
+	\item 3D \textit{printer}
+	\item Laptop \textit{processor} AMD Ryzen 3 5300U / \textit{Integrated} AMD Radeon GPU / RAM 12 GB
+	\item Mesin \textit{laser cut}
+	\item Solder dan \textit{toolkit}
+	\item Webcam 1080P 30FPS
+\end{enumerate}
+\subsection{Bahan}
+\begin{enumerate} [label=\alph*., left=0pt, labelsep=0.33cm, itemsep=0pt, topsep=0pt, partopsep=0pt, parsep=0pt]
+	\item Akrilik
+	\item Baterai lipo 3S 11.1v 2200mAh 25-50C
+	\item DC-DC \textit{buck converter} XL4015
+	\item Filamen 3D \textit{printer}
+	\item Kabel dan konektor
+	\item Mikrokontroler ESP32-S3
+	\item Motor DC JGB37-520
+	\item Motor \textit{driver} BTN7970 
+	\item Mur dan baut
+	\item PCB 
+	\item Servo MG996
+\end{enumerate}
+
+\section{Prosedur penelitian}
+% Mulai Kode Flowchart
+\begin{figure}[H]
+	\centering
+	\begin{tikzpicture}[node distance=1.35cm]
+		
+		% Definisi Gaya (Style)
+		\tikzstyle{startstop} = [ellipse, minimum width=2.5cm, minimum height=0.8cm, text centered, draw=black, thick, font=\footnotesize]
+		\tikzstyle{process} = [rectangle, minimum width=4cm, minimum height=1cm, text centered, text width=4cm, draw=black, thick, font=\footnotesize]
+		\tikzstyle{decision} = [diamond, minimum width=2.5cm, minimum height=0.8cm, text centered, draw=black, thick, aspect=2, font=\footnotesize]
+		\tikzstyle{arrow} = [thick,->,>=stealth]
+		
+		% 1. Node (Kotak-kotak)
+		\node (start) [startstop] {Mulai};
+		\node (lit) [process, below of=start] {Studi Literatur};
+		\node (hardware) [process, below of=lit] {Perancangan\\Perangkat Keras};
+		\node (kinematics) [process, below of=hardware] {Pemodelan\\Kinematika Sistem};
+		\node (localization) [process, below of=kinematics] {Perancangan Sistem Lokalisasi \& Estimasi Pose};
+		
+		% Target balikan revisi (Feedback loop target)
+		\node (control) [process, below of=localization] {Perancangan Sistem kontrol};
+		
+		\node (integration) [process, below of=control] {Integrasi Sistem};
+		\node (testing) [process, below of=integration] {Pengujian dan Evaluasi};
+		
+		\node (decide) [decision, below of=testing, yshift=-0.2cm] {Hasil Optimal?};
+		\node (analysis) [process, below of=decide, yshift=-0.3cm] {Analisis dan Pembahasan};
+		\node (end) [startstop, below of=analysis] {Selesai};
+		
+		% 2. Garis Penghubung
+		\draw [arrow] (start) -- (lit);
+		\draw [arrow] (lit) -- (hardware);
+		\draw [arrow] (hardware) -- (kinematics);
+		\draw [arrow] (kinematics) -- (localization);
+		\draw [arrow] (localization) -- (control);
+		\draw [arrow] (control) -- (integration);
+		\draw [arrow] (integration) -- (testing);
+		\draw [arrow] (testing) -- (decide);
+		\draw [arrow] (decide) -- node[anchor=west, font=\scriptsize] {Ya} (analysis);
+		\draw [arrow] (analysis) -- (end);
+		
+		% 3. Loop Feedback (Revisi: Kembali ke kontrol / CONTROL)
+		\draw [arrow] (decide.west) -- ++(-2.2,0) coordinate (sudut_bawah) 
+		-- node[midway, fill=white, rotate=90, font=\scriptsize] {Tidak} (sudut_bawah |- control.west) 
+		-- (control.west);
+		
+	\end{tikzpicture}
+	\caption{Diagram alir prosedur penelitian}
+	\label{fig:flowchart_penelitian}
+\end{figure}
+Diagram alir prosedur penelitian pada Gambar \ref{fig:flowchart_penelitian} disusun secara berurutan untuk membangun dan menguji sistem parkir otomatis berbasis \textit{point stabilization control}. Kegiatan dimulai dengan identifikasi masalah dan studi literatur guna menentukan kebutuhan sistem serta landasan teori. Tahapan berikutnya mencakup perancangan prototipe kendaraan dan rangkaian elektronik, dilanjutkan dengan proses perakitan dan integrasi komponen seperti mikrokontroler, motor, dan kamera untuk mendeteksi \textit{marker}. Sistem kemudian diimplementasikan melalui pengembangan perangkat lunak untuk membaca data posisi dan orientasi serta menghasilkan kontrol gerak menuju titik parkir. Selanjutnya dilakukan pengujian di lingkungan laboratorium untuk skenario parkir tegak lurus dan pengambilan data performa. Hasil pengujian dievaluasi untuk menilai akurasi pose, kestabilan sistem, dan kualitas gerak.
+
+\subsection{Studi Literatur}
+Tahap studi literatur dilakukan untuk membangun landasan teoritis yang kokoh bagi penelitian melalui pengkajian berbagai referensi ilmiah yang relevan. Fokus utama kajian meliputi analisis karakteristik \textit{bicycle kinematic model} pada mekanisme \textit{steering} Ackermann, prinsip  penentuan pose absolut menggunakan \textit{ArUco marker}, dan perancangan hukum kontrol nonlinear berbasis teori Lyapunov, yakni DLM, untuk penyelesaian masalah \textit{point stabilization}. Selain itu, tinjauan juga mencakup studi mengenai metode BSC yang akan digunakan sebagai metode pembanding kinerja sistem. Hasil pengkajian ini menjadi acuan dasar dalam penentuan spesifikasi komponen perangkat keras serta perumusan algoritma kontrol yang efektif untuk manuver parkir otomatis.
+
+\subsection{Perancangan Perangkat Keras}
+Perancangan perangkat keras dalam penelitian ini dilaksanakan melalui dua tahapan utama, yaitu pengembangan desain robot dan konfigurasi sistem sensor untuk keperluan lokalisasi. Pada tahap pertama, desain robot difokuskan pada rancang bangun CLMR yang mengadopsi mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang (\textit{rear-wheel drive}). Tahap selanjutnya pemasangan ArUco \textit{marker} yang diposisikan secara presisi relatif terhadap titik pusat as roda belakang untuk meminimalkan kesalahan geometri saat manuver.
+\subsubsection{Desain Robot}
+Tahap perancangan mekanikal bertujuan untuk membangun struktur fisik robot yang merepresentasikan karakteristik kinematika CLMR. Desain robot dirancang menggunakan \textit{software} Autodesk Inventor 2026 dengan mengintegrasikan mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang. Proses fabrikasi sasis utama direncanakan menggunakan metode \textit{laser cutting} pada material akrilik, sedangkan komponen mekanis kompleks seperti \textit{mounting} servo dan sistem kemudi direncanakan dicetak menggunakan 3D \textit{printing}.
+
+Secara nominal, robot memiliki panjang 45 cm, lebar 24 cm, dan tinggi 13 cm, dengan \textit{wheelbase} sekitar 27 cm sebagaimana ditunjukkan pada Gambar \ref{fig:robot_umum}. Nilai nominal tersebut dibedakan dari parameter CAD dan parameter URDF yang digunakan pada simulasi. Untuk kebutuhan lokalisasi fisik, ArUco \textit{marker} berukuran 15 cm $\times$ 15 cm ditempatkan pada bagian atas robot. Hubungan antara pusat marker dan titik referensi kendali tetap harus ditentukan melalui transformasi geometris, sehingga marker tidak otomatis dianggap berimpit dengan titik tengah poros roda belakang.
+\begin{figure}[H]
+	\centering
+	% --- Gambar Pertama (Atas) ---
+	\begin{subfigure}[b]{0.8\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{images/iso-dim-nobg.png} % Ganti dengan nama file Anda
+		\caption{Tampak isometrik}
+		\label{fig:tampak_iso}
+	\end{subfigure}
+	
+	\vspace{1em}
+	
+	% --- Gambar Kedua (Bawah) ---
+	\begin{subfigure}[b]{0.8\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{images/samping-dim-nobg.png} % Ganti dengan nama file Anda
+		\caption{Tampak samping}
+		\label{fig:tampak_samping}
+	\end{subfigure}
+	
+	% --- Caption Utama ---
+	\caption{Desain robot (a) Tampak isometrik (b) Tampak samping}
+	\label{fig:robot_umum}
+\end{figure}
+
+
+\subsection{Permodelan Kinematika Sistem}
+Perancangan sistem kontrol diawali dengan pemodelan kinematika untuk merepresentasikan perilaku gerak robot secara matematis. Robot dimodelkan menggunakan pendekatan \textit{bicycle kinematic} dengan asumsi bahwa gerak robot terbatas pada bidang datar 2D, bodi robot bersifat kaku, dan tidak terjadi slip pada roda. 
+
+Dalam model ini, titik referensi posisi robot $(x, y)$ ditetapkan berada pada titik tengah as roda belakang, sedangkan orientasi $\theta$ adalah sudut hadap bodi robot terhadap sumbu positif $X$ global.
+
+\subsubsection{Identifikasi Parameter Fisik}
+Parameter kinematika untuk perancangan kontrol ditentukan dari spesifikasi nominal dan geometri CAD, kemudian parameter numerik yang digunakan pada simulasi diambil dari konfigurasi URDF yang telah diverifikasi. Nilai tersebut bukan pengukuran eksperimental terhadap robot fisik. Spesifikasi dimensi dan batasan fisik nominal disajikan pada Tabel \ref{tab:param_kinematika}, sedangkan perbedaan antara nilai nominal dan parameter CAD/URDF dicatat dalam evaluasi model simulasi.
+
+\begin{table}[H]
+	\centering
+	\caption{Parameter kinematika dan batasan fisik robot}
+	\label{tab:param_kinematika}
+	\begin{tabularx}{\textwidth}{|l|c|c|X|} % Gunakan tabularx dengan lebar \textwidth
+		\hline
+		\textbf{Parameter} & \textbf{Simbol} & \textbf{Nilai} & \textbf{Keterangan} \\
+		\hline
+		Jarak Sumbu Roda & $L$ & 0,27 m & \textit{Fixed wheelbase} \\
+		\hline
+		Batas sudut kemudi & $\delta_{max}$ & $\pm 30^\circ$ & Limit mekanis servo \\
+		\hline
+		Radius Roda & $r$ & 0,034 m & Diameter 68 mm \\
+		\hline
+		Waktu Cuplik & $T_s$ & 0,1 s & Frekuensi kontrol 10 Hz \\
+		\hline
+	\end{tabularx}
+\end{table}
+Nilai pada Tabel \ref{tab:param_kinematika} merupakan spesifikasi nominal. Pada konfigurasi simulasi, nilai yang digunakan adalah $L=0{,}2699910138$ m, lebar jejak roda depan $0{,}2139211486$ m, lebar jejak roda belakang $0{,}2038489394$ m, jarak kingpin $0{,}1794219978$ m, dan radius roda $0{,}034$ m. Batas sudut virtual yang digunakan pada antarmuka simulasi adalah $26{,}6864^\circ$, sedangkan batas aman sendi kemudi pada URDF adalah $\pm30^\circ$. Keduanya tidak boleh diperlakukan sebagai parameter yang sama. Titik akhir geometri CAD yang digunakan dalam pemetaan roda adalah sekitar $30{,}0134^\circ$ untuk roda dalam dan $23{,}2425^\circ$ untuk roda luar; nilai tersebut berbeda dari batas sendi URDF.
+
+\subsubsection{Persamaan Kinematika dan Kendala Nonholonomik}
+Berdasarkan asumsi \textit{bicycle kinematic model} pada Gambar \ref{fig:kinematic model}, hubungan antara kecepatan linear ($v$) dan kecepatan sudut ($\omega$) terhadap perubahan pose robot dinyatakan dalam \eqref{eq:posisi_x} dan \ref{eq:posisi_y} untuk perubahan posisi, serta \eqref{eq:laju_orientasi} untuk perubahan orientasi. 
+\begin{subequations}
+	\label{eq:kinematika_kontinyu}
+	\begin{align}
+		\dot{x}      &= v \cos{\theta} \label{eq:posisi_x} \\
+		\dot{y}      &= v \sin{\theta} \label{eq:posisi_y} \\
+		\dot{\theta} &= \omega         \label{eq:laju_orientasi}
+	\end{align}
+\end{subequations}
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.6\textwidth]{images/diagram-pcs1.png}
+	\caption{Ilustrasi \textit{bicycle kinematic model} pada \textit{car-like mobile robot}}
+	\label{fig:kinematic model}
+\end{figure}
+dengan $v$ adalah kecepatan linear, $\theta$ adalah orientasi robot, $L$ adalah \textit{wheelbase} robot, $\omega$ adalah kecepatan sudut, $\delta$ adalah sudut kemudi, dan ($x,y$) adalah titik tengah roda belakang pada sumbu $X$ dan $Y$.
+
+Karena menggunakan Ackermann, maka perlu memetakan kecepatan sudut $\omega$ sebagai sudut kemudi $\delta$ dengan Persamaan \ref{eq:tan_delta_subst} sehingga didapatkan Persamaan \ref{eq:omega_conv}.
+\begin{equation}
+	\omega = \frac{v}{L} \tan{\delta}
+	\label{eq:omega_conv}
+\end{equation}
+lalu substitusikan $\omega$ ke Persamaan \ref{eq:kinematika_kontinyu} dan model kinematika akhir seperti pada Persamaan \ref{eq:kinematika_akhir}.
+\begin{equation}
+	\begin{aligned}
+		\dot{x} &= v \cos{\theta}, \\
+		\dot{y} &= v \sin{\theta}, \\
+		\dot{\theta} &= \frac{v}{L} \tan{\delta},
+	\end{aligned}
+	\label{eq:kinematika_akhir}
+\end{equation}
+
+Sistem ini memiliki kendala nonholonomik yang membatasi gerak robot agar tidak dapat bergerak lateral secara instan, yang dinyatakan dengan \eqref{eq:nonholonomic2}.
+
+\begin{equation} 
+	\label{eq:nonholonomic2}
+	\dot{y} \cos \theta - \dot{x} \sin \theta = 0
+\end{equation}
+\eqref{eq:nonholonomic2} merepresentasikan kendala yang menuntut penggunaan algoritma \textit{Lyapunov-based point stabilization control} dalam manuver parkir. Kendala ini muncul karena robot tidak dapat bergerak langsung ke arah lateral tanpa melibatkan pergerakan longitudinal pada sumbu $x$.
+
+\subsubsection{Diskritisasi Model Kinematika}
+Agar dapat dieksekusi oleh mikrokontroler yang bekerja pada domain waktu diskrit, model kontinyu pada Persamaan \ref{eq:kinematika_kontinyu} didiskritisasi menggunakan metode pendekatan \textit{Euler Forward}. Model ini memprediksi posisi robot pada langkah waktu selanjutnya ($k+1$) berdasarkan data saat ini ($k$) dengan periode sampling $T_s$.
+
+Persamaan kinematika diskrit yang diimplementasikan ke dalam program ditunjukkan pada Persamaan \ref{eq:diskrit_detail}.
+\begin{equation} \label{eq:diskrit_detail}
+	\begin{bmatrix} 
+		x_{k+1} \\ 
+		y_{k+1} \\ 
+		\theta_{k+1} 
+	\end{bmatrix} 
+	= 
+	\begin{bmatrix} 
+		x_k \\ 
+		y_k \\ 
+		\theta_k 
+	\end{bmatrix} 
+	+ 
+	\begin{bmatrix} 
+		v_k \cos(\theta_k) \\ 
+		v_k \sin(\theta_k) \\ 
+		\frac{v_k}{L} \tan(\delta_k) 
+	\end{bmatrix} 
+	\cdot T_s
+\end{equation}
+di mana:
+\begin{enumerate} [itemsep=0pt,label=\alph*.]
+	\item $x_k, y_k, \theta_k$: posisi dan orientasi robot pada langkah waktu ke-$k$.
+	\item $v_k$: kecepatan linear input pada saat $k$ (m/s).
+	\item $\delta_k$: sudut kemudi input pada saat $k$ (radian).
+	\item $T_s$: periode \textit{sampling} sistem kontrol.
+\end{enumerate}
+
+Model diskrit ini digunakan dalam implementasi algoritma kontrol pada mikrokontroler untuk memperbarui keadaan sistem pada setiap langkah waktu diskrit. Dengan formulasi ini, perhitungan kontrol dapat dilakukan secara periodik sesuai dengan periode sampling yang ditetapkan oleh sistem.
+
+
+\subsection{Perancangan Sistem Lokalisasi dan Estimasi Pose}
+Sistem lokalisasi bertugas menyediakan data \textit{feedback} berupa posisi $(x, y)$ dan orientasi $(\theta)$ robot secara \textit{real-time}. Pada penelitian ini, informasi posisi dan orientasi robot diperoleh menggunakan sistem lokalisasi visual berbasis kamera global yang memantau pergerakan robot dari sudut pandang atas. Pendekatan ini memungkinkan pengukuran posisi absolut robot secara langsung terhadap kerangka koordinat lingkungan sehingga data posisi yang diperoleh dapat digunakan sebagai masukan bagi sistem kontrol.
+
+\subsubsection{Penempatan Kamera}
+Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tegak lurus pada ketinggian $H_{cam}$ untuk mencakup seluruh area manuver robot. Marker ArUco ditempatkan pada bagian atas robot dengan posisi relatif terhadap titik tengah poros roda belakang yang telah ditentukan. Pose marker kemudian dikonversikan ke pose titik acuan kendali melalui transformasi geometris; titik deteksi kamera tidak secara otomatis dianggap berimpit dengan titik tengah poros belakang. Ilustrasi konfigurasi ruang kerja dan penempatan kamera ini ditunjukkan pada Gambar \ref{fig:setup_3d_iso}.
+\begin{figure}[H]
+	\centering
+	% Menambahkan resizebox untuk mengatur ukuran seluruh diagram
+	\resizebox{0.8\textwidth}{!}{ 
+		\begin{tikzpicture}[x={(0.866cm,-0.5cm)}, y={(0.866cm,0.5cm)}, z={(0cm,1cm)}, scale=1.2]
+			
+			% --- 1. LANTAI & GRID (Floor) ---
+			\draw[gray!30] (0,0,0) -- (5,0,0) -- (5,5,0) -- (0,5,0) -- cycle; 
+			\foreach \i in {1,...,4} \draw[gray!20] (\i,0,0) -- (\i,5,0); 
+			\foreach \j in {1,...,4} \draw[gray!20] (0,\j,0) -- (5,\j,0); 
+			
+			\node[gray, scale=0.8, rotate=30] at (4, 4.5, 0) {Lantai ($Z=0$)};
+			
+			% --- 2. KOORDINAT DUNIA {W} ---
+			\draw[thick, ->, red] (0,0,0) -- (1,0,0) node[anchor=north east] {$X_W$};
+			\draw[thick, ->, red] (0,0,0) -- (0,1,0) node[anchor=north west] {$Y_W$};
+			\draw[thick, ->, red] (0,0,0) -- (0,0,1) node[anchor=south] {$Z_W$};
+			\node[red, anchor=east] at (0,0,0) {$\{W\}$};
+			
+			% --- 3. ROBOT (3D BOX) ---
+			\coordinate (R1) at (2, 2, 0);
+			\coordinate (R2) at (3.5, 2, 0);
+			\coordinate (R3) at (3.5, 3, 0);
+			\coordinate (R4) at (2, 3, 0);
+			
+			\coordinate (R1t) at (2, 2, 0.5);
+			\coordinate (R2t) at (3.5, 2, 0.5);
+			\coordinate (R3t) at (3.5, 3, 0.5);
+			\coordinate (R4t) at (2, 3, 0.5);
+			
+			\fill[white] (R1) -- (R2) -- (R3) -- (R4) -- cycle; 
+			\draw[fill=gray!20] (R2) -- (R3) -- (R3t) -- (R2t) -- cycle; 
+			\draw[fill=gray!40] (R1) -- (R2) -- (R2t) -- (R1t) -- cycle; 
+			\draw[fill=white] (R1t) -- (R2t) -- (R3t) -- (R4t) -- cycle; 
+			
+			\draw[fill=black] (2.2, 2, 0.1) circle (0.12); 
+			\draw[fill=black] (3.3, 2, 0.1) circle (0.12); 
+			
+			% --- 4. ARUCO MARKER (3D) ---
+			\coordinate (M1) at (2.5, 2.4, 0.5);
+			\coordinate (M2) at (3.0, 2.4, 0.5);
+			\coordinate (M3) at (3.0, 2.8, 0.5);
+			\coordinate (M4) at (2.5, 2.8, 0.5);
+			
+			\draw[fill=black] (M1) -- (M2) -- (M3) -- (M4) -- cycle;
+			\draw[fill=white] (2.65, 2.5, 0.5) rectangle (2.85, 2.7, 0.5);
+			
+			\draw[<-] (3.0, 2.8, 0.5) -- (3.5, 3.5, 1.5) node[anchor=south] {ArUco Marker};
+			
+			% --- 5. KAMERA & FOV ---
+			\coordinate (Cam) at (2.75, 2.5, 4);
+			
+			\coordinate (F1) at (0.5, 0.5, 0);
+			\coordinate (F2) at (5, 0.5, 0);
+			\coordinate (F3) at (5, 4.5, 0);
+			\coordinate (F4) at (0.5, 4.5, 0);
+			
+			\fill[blue!20, opacity=0.3] (Cam) -- (F1) -- (F2) -- cycle;
+			\fill[blue!10, opacity=0.3] (Cam) -- (F2) -- (F3) -- cycle;
+			\draw[blue, dashed, thin] (Cam) -- (F1);
+			\draw[blue, dashed, thin] (Cam) -- (F2);
+			\draw[blue, dashed, thin] (Cam) -- (F3);
+			\draw[blue, dashed, thin] (Cam) -- (F4);
+			\draw[blue, dashed, thin] (F1) -- (F2) -- (F3) -- (F4) -- cycle; 
+			
+			\draw[fill=black!80] (2.5, 2.25, 4) -- (3, 2.25, 4) -- (3, 2.75, 4) -- (2.5, 2.75, 4) -- cycle; 
+			\draw[fill=black] (2.5, 2.25, 4) -- (2.5, 2.25, 4.3) -- (2.5, 2.75, 4.3) -- (2.5, 2.75, 4) -- cycle; 
+			\draw[fill=black] (2.5, 2.75, 4) -- (3, 2.75, 4) -- (3, 2.75, 4.3) -- (2.5, 2.75, 4.3) -- cycle; 
+			
+			\node[above] at (2.75, 2.5, 4.4) {Kamera \textit{Overhead}};
+			\draw[<->, black] (5.2, 2.5, 0) -- (5.2, 2.5, 4) node[midway, right] {$H_{cam}$};
+			\draw[dashed, gray] (2.75, 2.5, 4) -- (5.2, 2.5, 4); 
+			
+		\end{tikzpicture}
+	} % Penutup resizebox
+	\caption{Ilustrasi pengaturan kamera dan area kerja robot}
+	\label{fig:setup_3d_iso}
+\end{figure}
+Pada konfigurasi ini, kamera bertindak sebagai referensi kerangka global $\{W\}$ (\textit{World Frame}). Citra yang ditangkap diproses untuk mengekstraksi pose robot $(x, y, \theta)$ dan, pada rencana implementasi fisik, hasilnya dikirimkan ke mikrokontroler. Validasi Monte Carlo pada penelitian ini tidak menggunakan kamera, melainkan menggunakan pose yang disediakan simulator sebagai keadaan terukur. Robot fisik tidak menggunakan encoder roda, odometri roda, atau fusi sensor berbasis odometri.
+
+\subsubsection{Kalibrasi Kamera dan Estimasi Pose ArUco}
+Sistem visi global memanfaatkan kamera \textit{overhead} untuk mendeteksi \textit{marker} ArUco yang ditempatkan di atas robot. Agar pembacaan posisi akurat, kamera wajib dikalibrasi untuk menghilangkan efek distorsi lensa. Proses kalibrasi dilakukan menggunakan metode \textit{chessboard calibration} dengan tahapan sebagai berikut:
+
+\begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*]
+	\item Akuisisi Data \\Sebanyak 15-20 citra papan catur (pola $9 \times 6$ kotak) diambil dari berbagai sudut kemiringan (\textit{skew}), jarak, dan rotasi yang berbeda. Langkah ini bertujuan untuk memenuhi seluruh area \textit{Field of View} (FOV) kamera dengan sampel data.
+	\item Deteksi Titik Sudut \\Algoritma pengolahan citra secara otomatis mendeteksi koordinat piksel dari titik sudut internal (\textit{inner corners}) pertemuan kotak hitam dan putih pada setiap citra sampel. Titik sudut yang tersimpan akan disimpan dalam bentuk matriks untuk mendapatkan nilai koefisien seperti pada Persamaan \ref{eq:koef-dist} dan berguna untuk mengoreksi distorsi pada lensa kamera.
+	\item Optimasi Parameter \\Sistem melakukan proses optimasi untuk mengestimasi nilai parameter intrinsik matriks kamera ($K$) sesuai dengan model matematis pada Persamaan \ref{eq:matriks_k} dan koefisien distorsi ($D$) pada Persamaan \ref{eq:koef-dist}.
+	\item Evaluasi Akurasi \\Kualitas kalibrasi divalidasi menggunakan nilai MRE. Kalibrasi dianggap berhasil jika nilai MRE bernilai rendah, yang mengindikasikan bahwa model kamera mampu memprediksi posisi titik 3D ke 2D dengan presisi tinggi.
+\end{enumerate}
+
+Parameter $K$ dan $D$ yang dihasilkan kemudian disimpan untuk dimuat oleh program utama saat inisialisasi sistem.
+
+Setelah kamera terkalibrasi, proses estimasi pose dilakukan menggunakan \textit{library} OpenCV dengan algoritma deteksi ArUco. \textit{Dictionary} yang digunakan adalah \texttt{DICT\_4X4\_50} untuk mempercepat komputasi dengan tingkat kesalahan deteksi (\textit{false positive}) yang rendah. Tahapan pemrosesan citra dari akuisisi hingga estimasi pose dirangkum dalam Gambar \ref{fig:alur_aruco}.
+\begin{figure}[H]
+	\centering
+	\resizebox{0.9\textwidth}{!}{
+	\begin{tikzpicture}[
+		node distance=1.6cm,
+		auto,
+		>=stealth,
+		font=\small,
+		thick, 
+		% --- DEFINISI STYLE ---
+		base/.style={draw=black, align=center, minimum height=0.8cm, fill=white},
+		startstop/.style={base, rectangle, rounded corners, minimum width=3cm},
+		process/.style={base, rectangle, minimum width=3.5cm},
+		decision/.style={base, diamond, aspect=2.5, minimum width=3cm, inner sep=1pt},
+		io/.style={base, trapezium, trapezium left angle=70, trapezium right angle=110, minimum width=3cm},
+		data/.style={base, cylinder, shape border rotate=90, aspect=0.25, minimum width=1.5cm, minimum height=1cm, font=\footnotesize}
+		]
+		
+		% --- NODES ---
+		\node (start) [startstop] {Mulai (Frame Baru)};
+		
+		\node (gray) [process, below of=start] {Konversi RGB ke \textit{Grayscale}};
+		\node (thresh) [process, below of=gray] {\textit{Adaptive Thresholding}};
+		
+		\node (contours) [process, below of=thresh] {Ekstraksi Kontur\\(Kandidat Segi Empat)};
+		
+		\node (decide) [decision, below of=contours, yshift=-0.5cm] {Validasi ID ArUco?};
+		
+		% Data Referensi (Kamus di kiri)
+		\node (dict) [data, left=1.0cm of decide] {Kamus\\(DICT\_4X4\_50)};
+		
+		% PROSES ESTIMASI POSE
+		\node (pose) [process, below of=decide, yshift=-1.5cm] {Estimasi Pose 3D (\texttt{solvePnP})\\Output: $r_{vec}, t_{vec}$};
+		
+		% POSISI DATA KALIBRASI (Di kanan Pose)
+		\node (calib) [data, right=1.0cm of pose] {Matriks Kamera ($K$)\\Distorsi ($D$)\\Ukuran Marker};
+		
+		\node (trans) [process, below of=pose] {Transformasi Koordinat\\$(u,v) \to (x_w, y_w, \theta_{yaw})$};
+		
+		\node (out) [io, below of=trans] {Kirim Data $(x, y, \theta)$ via Wi-Fi};
+		
+		\node (stop) [startstop, below of=out] {Selesai / Frame Berikutnya};
+		
+		% --- JALUR ---
+		\draw [->] (start) -- (gray);
+		\draw [->] (gray) -- (thresh);
+		\draw [->] (thresh) -- (contours);
+		\draw [->] (contours) -- (decide);
+		
+		\draw [dashed, ->] (dict) -- (decide);
+		\draw [dashed, ->] (calib) -- (pose);
+		
+		% --- JALUR PERCABANGAN (PERBAIKAN LOGIKA) ---
+		
+		% 1. Jalur YA (Turun ke bawah)
+		\draw [->] (decide) -- node[anchor=east, font=\footnotesize] {Ya} (pose);
+		
+		% 2. Jalur TIDAK / NOISE (SOLUSI AMAN TANPA 'LET')
+		% Langkah A: Definisikan titik bantu di sebelah kanan calib (Jarak 1.0cm)
+		% Menggunakan syntax calc ($...$) yang lebih stabil
+		\path ($(calib.east)+(1.0,0)$) coordinate (titik_aman);
+		
+		% Langkah B: Gambar garis siku menggunakan titik bantu tersebut
+		% (titik_aman |- decide.east) artinya: Ambil X dari titik_aman, Ambil Y dari decide
+		\draw [->] (decide.east) -- (titik_aman |- decide.east) 
+		-- node[midway, above, rotate=-90, font=\footnotesize, yshift=0.15cm] {Tidak (Noise)}
+		(titik_aman |- stop.east) 
+		-- (stop.east);
+		
+		\draw [->] (pose) -- (trans);
+		\draw [->] (trans) -- (out);
+		\draw [->] (out) -- (stop);
+		
+	\end{tikzpicture}
+	}
+	\caption{Diagram alir pemrosesan citra untuk deteksi pose robot}
+	\label{fig:alur_aruco}
+\end{figure} 
+
+Secara rinci, algoritma bekerja melalui langkah-langkah berikut:
+\begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*]
+	\item Pra-pemrosesan \\Frame citra diambil dari kamera global dalam format RGB. Kemduian citra dikonversi menjadi \textit{grayscale} untuk mengurangi kompleksitas komputasi. Setelah itu diterapkan \textit{adaptive thresholding} untuk menghasilkan citra biner sehingga area dengan kontras tinggi, yang berpotensi sebagai \textit{marker}, dapat dipisahkan dari latar belakang.
+	\item Ekstraksi Kontur \\Pada citra biner, sistem melakukan pencarian kontur menggunakan algoritma deteksi kontur. Setiap kontur yang ditemukan dianalisis bentuknya, kemudian dipilih kontur yang memiliki empat titik sudut sehingga membentuk kandidat \textit{quadrilateral}.
+	\item Identifikasi ID \\Setiap kandidat \textit{marker} kemudian diproyeksikan ke bentuk persegi dan pola bit di dalamnya dibaca. Pola biner tersebut dibandingkan dengan \textit{dictionary} ArUco yang telah ditentukan untuk memvalidasi ID \textit{marker} sekaligus menentukan orientasi awal \textit{marker}.
+	\item Estimasi Pose 3D \\Setelah marker teridentifikasi, sistem menghitung hubungan geometris antara kamera dan marker menggunakan fungsi \texttt{solvePnP}. Proses ini menghasilkan vektor rotasi ($\mathbf{r}_{vec}$) dan vektor translasi ($\mathbf{t}_{vec}$) yang merepresentasikan posisi serta orientasi marker terhadap sistem koordinat kamera.
+	\item Transformasi Koordinat \\Nilai translasi yang diperoleh kemudian digunakan untuk mengekstraksi posisi robot pada bidang kerja. Orientasi robot dihitung dengan mengonversi vektor rotasi menjadi sudut \textit{Euler}, di mana komponen \textit{yaw} digunakan sebagai arah hadap robot.
+	\item Kirim Data \\Koordinat posisi dan orientasi robot dalam bentuk $(x, y, \theta)$ kemudian dikirim ke mikrokontroler melalui koneksi Wi-Fi untuk digunakan sebagai \textit{feedback} pada sistem kontrol.
+\end{enumerate}
+
+
+\subsection{Perancangan Sistem kontrol}
+Perancangan sistem kontrol bertujuan untuk menghasilkan sinyal kontrol berupa kecepatan linear ($v$) dan sudut kemudi ($\delta$) yang mampu memindahkan robot dari posisi awal sembarang $(x, y, \theta)$ menuju posisi target $(x_g, y_g, \theta_g)$ secara otonom. Metode kontrol yang digunakan adalah DLM untuk menyelesaikan masalah \textit{point stabilization} pada robot nonholonomik. Penurunan matematis secara detail dapat dilihat pada \attref{penurunan-DLM}.
+
+\subsubsection{\textit{Error Model}}
+Langkah pertama dalam perancangan kontrol adalah mendefinisikan seberapa jauh penyimpangan posisi robot terhadap target. Pada robot tipe \textit{car-like}, \textit{error} posisi tidak dapat dikoreksi secara langsung pada sumbu Kartesian $(x, y)$ karena batasan gerak nonholonomik. Oleh karena itu, representasi \textit{error} harus ditransformasikan ke dalam koordinat polar relatif terhadap kerangka robot.
+
+Asumsikan pose aktual robot saat ini dinyatakan sebagai $P(x, y, \theta)$, sedangkan pose target direpresentasikan oleh $G(x_g, y_g, \theta_g)$. Maka transformasi koordinat \textit{error} didefinisikan dalam tiga variabel polar $(\rho, \alpha, \beta)$ sebagai berikut:
+\begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*]
+	\item $\rho$ : Jarak Euclidean antara pusat poros belakang robot dengan titik target.
+	\item $\alpha$ : Sudut selisih antara arah hadap robot ($\theta$) dengan garis pandang ke target ($\phi$).
+	\item $\beta$ : Sudut selisih antara arah orientasi target ($\theta_g$) dengan garis pandang.
+\end{enumerate}
+Visualisasi representasi \textit{error} polar ini diilustrasikan pada Gambar \ref{fig:error_model}.
+
+\begin{figure}[H]
+	\centering 
+	\includegraphics[width=1\textwidth]{images/diagram-pcs.png}
+	\caption{Ilustrasi \textit{error model} posisi robot dalam koordinat polar $(\rho, \alpha, \beta)$}
+	\label{fig:error_model}
+\end{figure}
+
+Dari Gambar \ref{fig:error_model} di atas. Sumbu $X$ dan $Y$ menunjukkan kerangka referensi global, sedangkan robot berada pada posisi awal tertentu dan target berada pada posisi tujuan yang ditentukan oleh koordinat $(x_g, y_g)$. Garis putus berwarna merah menunjukkan jarak langsung antara robot dan target yang direpresentasikan sebagai $\rho$, yaitu jarak dari posisi robot menuju titik tujuan. Arah garis tersebut terhadap sumbu $X$ global dinyatakan oleh sudut $\phi$, yang menggambarkan arah geometris target dari posisi robot. Robot sendiri memiliki orientasi badan yang ditunjukkan oleh sudut $\theta$, yaitu arah hadap robot terhadap sumbu $X$ global. Perbedaan antara arah menuju target dan orientasi robot menghasilkan sudut $\alpha$, yang merepresentasikan \textit{error} orientasi robot terhadap arah target. Di sisi target terdapat sudut $\beta$, yang menggambarkan perbedaan antara arah menuju target dan orientasi akhir yang diinginkan pada titik tujuan. Selain itu, pada model robot juga ditunjukkan parameter mekanik kendaraan seperti \textit{wheelbase} ($L$), sudut kemudi roda depan $\delta$, serta kecepatan gerak robot yang memengaruhi perubahan posisi dan orientasi robot.
+
+Secara matematis, hubungan transformasi dari koordinat global Kartesian ke koordinat polar lokal dinyatakan dalam Persamaan \ref{eq:transformasi_polar}.
+\begin{subequations}
+	\label{eq:transformasi_polar}
+	\begin{align}
+		\rho   &= \sqrt{(x_g - x)^2 + (y_g - y)^2} \label{eq:rho_def} \\
+		\alpha &= \operatorname{atan2}(y_g - y, x_g - x) - \theta \label{eq:alpha_def} \\
+		\beta  &= \theta_g - \theta - \alpha \label{eq:beta_def}
+	\end{align}
+\end{subequations}
+Definisi $\beta$ di sini diambil agar konsisten dengan prinsip geometri $\theta + \alpha + \beta = 0$. Rentang nilai sudut $\alpha$ dan $\beta$ dinormalisasi agar selalu berada dalam interval $(-\pi, \pi)$ untuk mencegah diskontinuitas saat robot berputar penuh.
+
+Untuk menyederhanakan proses penurunan matematis tanpa mengurangi keumuman, kerangka koordinat referensi diasumsikan telah ditransformasikan sehingga target berada pada titik $(0,0)$ dengan orientasi nol. Dengan asumsi target bersifat statis ($\dot{x}_g = 0, \dot{y}_g = 0$), dapat menurunkan persamaan \textit{Error Dynamics}.
+
+Dengan menurunkan variabelk \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \ref{eq:transformasi_polar} terhadap waktu ($t$) dan mensubstitusikan model kinematika robot ($\dot{x} = v\cos\theta, \dot{y} = v\sin\theta, \dot{\theta} = \omega$), diperoleh:
+
+\begin{equation} \label{eq:error_dynamics}
+	\begin{bmatrix} 
+		\dot{\rho} \\ 
+		\dot{\alpha} \\ 
+		\dot{\beta} 
+	\end{bmatrix} 
+	= 
+	\begin{bmatrix} 
+		-v \cos \alpha \\ 
+		-\omega + \frac{v}{\rho} \sin \alpha \\ 
+		-\frac{v}{\rho} \sin \alpha 
+	\end{bmatrix}
+\end{equation}
+Persamaan \ref{eq:error_dynamics} menunjukkan hubungan antara input kontrol ($v, \omega$) dengan laju perubahan \textit{error} posisi. Dapat diperhatikan bahwa $\dot{\beta}$ bergantung pada kecepatan linear $v$, bukan $\omega$, yang merupakan koreksi penting dari asumsi awal.
+
+\subsubsection{Sintesis Hukum Kontrol}
+Tantangan utama dalam mengendalikan robot mobil (\textit{nonholonomic system}) adalah adanya kendala kinematik yang membatasi arah gerak robot. Robot tidak dapat bergerak secara langsung ke semua arah pada bidang dua dimensi, sehingga pengendalian posisi dan orientasi harus mempertimbangkan keterbatasan tersebut. Pendekatan kontrol linear sederhana pada koordinat Kartesian umumnya tidak mampu menjamin konvergensi robot menuju titik target secara stabil. Oleh karena itu, diperlukan pendekatan kontrol nonlinear berbasis analisis kestabilan Lyapunov untuk merancang hukum kontrol yang mampu menjamin konvergensi sistem menuju titik kesetimbangan.
+
+Tujuan perancangan ini adalah menurunkan hukum kontrol $(v, \omega)$ yang menjamin \textit{error} posisi $(\rho, \alpha, \beta)$ konvergen menuju nol $(\rho \to 0, \alpha \to 0, \beta \to 0)$ seiring berjalannya waktu. Penurunan dilakukan melalui langkah-langkah berikut:
+\begin{enumerate}[label=\alph*., itemsep=0pt, labelsep=1em]
+	\item {Definisi Fungsi Lyapunov} \\
+	Langkah pertama adalah menentukan kandidat fungsi Lyapunov skalar $V(\mathbf{e})$ yang merepresentasikan total "energi" \textit{error} sistem. Fungsi ini harus bersifat positif definit ($V > 0$ untuk $\mathbf{e} \neq 0$ dan $V = 0$ jika $\mathbf{e} = 0$). Dipilih fungsi kuadratik dengan bobot penguatan $k_\beta$ untuk orientasi seperti pada Persamaan \ref{eq:lyapunov_func}.
+	
+	\begin{equation} \label{eq:lyapunov_func}
+		V = \frac{1}{2}\rho^2 + \frac{1}{2}\alpha^2 + \frac{k_\beta}{2}\beta^2
+	\end{equation}
+	
+	Agar sistem stabil secara asimtotik, turunan pertama fungsi Lyapunov terhadap waktu ($\dot{V}$) harus bernilai negatif definit ($\dot{V} < 0$) sepanjang lintasan sistem untuk memastikan energi \textit{error} terus berkurang.
+	
+	\item {Analisis Turunan Waktu ($\dot{V}$)} \\
+	Dengan menurunkan Persamaan \ref{eq:lyapunov_func} terhadap waktu, diperoleh:
+	\begin{equation}
+		\dot{V} = \rho \dot{\rho} + \alpha \dot{\alpha} + k_\beta \beta \dot{\beta}
+		\label{eq:vdot}
+	\end{equation}
+	
+	Substitusikan persamaan \textit{error dynamics} dari Persamaan \ref{eq:error_dynamics} ke dalam Persamaan \ref{eq:vdot} sehingga didapatkan Persamaan \ref{eq:vdot_awal}
+	
+	\begin{equation}
+		\dot{V} = \rho (-v \cos \alpha) + \alpha \left( \frac{v \sin \alpha}{\rho} - \omega \right) + k_\beta \beta \left( -\frac{v \sin \alpha}{\rho} \right)
+		\label{eq:vdot_awal}
+	\end{equation}
+	
+	Lakukan pengelompokan suku berdasarkan variabel input kontrol $v$ dan $\omega$. Suku yang mengandung $v$ difaktorkan keluar sehingga menghasilkan Persamaan \ref{eq:V_grouped}.
+	
+	\begin{equation} \label{eq:V_grouped}
+		\dot{V} = v \left[ -\rho \cos \alpha + \frac{\sin \alpha}{\rho}(\alpha - k_\beta \beta) \right] - \alpha \omega
+	\end{equation}
+	
+	\item {Desain Sinyal Kontrol} \\
+	Proses penentuan input kontrol dilakukan dalam dua tahap untuk memastikan setiap suku pada $\dot{V}$ bernilai negatif:
+	\begin{enumerate} [label=\roman*., itemsep=0pt, leftmargin=*]
+		\item {Penentuan Kecepatan Linear ($v$)} \\
+		Agar sistem bergerak menuju target dan meminimalkan \textit{error} jarak $\rho$, dipilih hukum kontrol $v$ seperti pada Persamaan \ref{eq:control_v}.
+		\begin{equation} \label{eq:control_v}
+			v = k_\rho \rho \cos\alpha,\quad k_\rho > 0
+		\end{equation}
+		Di mana $k_{\rho} > 0$ adalah konstanta \textit{gain}. Penggunaan komponen $\cos \alpha$ memastikan robot bergerak maju saat target berada di depan ($|\alpha| < \pi/2$) dan mundur jika target di belakang.
+		
+		Substitusikan nilai $v$ kembali ke Persamaan \ref{eq:V_grouped}, sehingga didapatkan Persamaan \ref{eq:dotV-after-v}.
+		\begin{equation}
+			\dot{V} = -k_{\rho} \rho^2 \cos^2 \alpha + k_{\rho} \rho \cos \alpha \left[ \frac{\sin \alpha}{\rho}(\alpha - k_\beta \beta) \right] - \alpha \omega
+			\label{eq:dotV-after-v}
+		\end{equation}
+		Sederhanakan ($\rho$ saling menghilangkan):
+		\begin{equation}
+			\dot{V} = -k_{\rho} \rho^2 \cos^2 \alpha + k_{\rho} \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - \alpha \omega
+			\label{eq:dotV-before-omega}
+		\end{equation}
+		
+		\item {Penentuan Kecepatan Sudut ($\omega$)} \\
+		Dari Persamaan \ref{eq:dotV-before-omega} tersisa dua suku terakhir yang belum tentu negatif. Untuk membuat $\dot{V}$ menjadi definit negatif penuh, di pilih $\omega$ sedemikian rupa sehingga semua sisa suku tersebut menjadi $-k_\alpha \alpha^2$. Sehingga didapatan Persamaan \ref{eq:dotV-after-omega}.
+		\begin{equation}
+			k_{\rho} \cos \alpha \sin \alpha (\alpha - k_\beta \beta) - \alpha \omega = -k_\alpha \alpha^2
+			\label{eq:dotV-after-omega}
+		\end{equation}
+		Dengan memindahkan ruas dan membagi dengan $\alpha$, diperoleh hukum kontrol kecepatan sudut akhir pada Persamaan \ref{eq:control_omega_final}.
+		\begin{equation} \label{eq:control_omega_final}			
+			\omega = k_\alpha \alpha + k_\rho \frac{\sin\alpha \cos\alpha}{\alpha}(\alpha - k_\beta \beta)
+		\end{equation}
+	\end{enumerate}
+	
+	\item {Analisis Singularitas dan Kestabilan Akhir} \\
+	Persamaan \eqref{eq:control_omega_final} memiliki suku pembagi $\alpha$ yang berpotensi menimbulkan masalah singularitas saat nilai $\alpha$ mendekati nol ($\alpha \to 0$). Untuk mengatasi kendala tersebut, digunakan pendekatan fungsi \textit{sinc} sebagaimana didefinisikan pada Persamaan \eqref{eq:sinc-alpha}.
+	\begin{equation}
+		\text{sinc}(\alpha) = \frac{\sin \alpha}{\alpha}
+		\label{eq:sinc-alpha}
+	\end{equation}
+	
+	Berdasarkan sifat limit fungsi tersebut berlaku Persamaan \ref{eq:sinc-1}.
+	\begin{equation}
+		\lim_{\alpha \to 0} \frac{\sin \alpha}{\alpha} = 1
+		\label{eq:sinc-1}
+	\end{equation}
+	
+	Dengan demikian, ekspresi kontrol tetap terdefinisi dengan baik di sekitar $\alpha = 0$ dan tidak menimbulkan singularitas pada sistem.
+	
+	Selanjutnya dengan mensubstitusikan hukum kontrol $v$ dan $\omega$ ke dalam turunan fungsi Lyapunov pada Persamaan \ref{eq:vdot}, diperoleh
+	\begin{equation}
+		\dot{V} = -k_{\rho} \rho^2 \cos^2 \alpha - k_{\alpha} \alpha^2 \leq 0
+	\end{equation}
+	
+	Karena $\dot{V}$ bersifat negatif semi-definit, maka kestabilan sistem dianalisis menggunakan \textit{LaSalle's Invariance Principle}. Berdasarkan prinsip tersebut, trajektori sistem akan menuju himpunan invarian terbesar yang memenuhi kondisi $\dot{V}=0$. Dari Persamaan turunan fungsi Lyapunov diperoleh bahwa kondisi $\dot{V}=0$ terjadi ketika $\rho = 0, \alpha = 0$. Pada kondisi tersebut robot telah berada pada posisi target sehingga \textit{error} posisi bernilai nol. Selain itu, \textit{error} orientasi juga akan menuju nol seiring dengan konvergensi variabel \textit{error} sistem. Dengan demikian, himpunan invarian terbesar hanya terdiri dari titik keseimbangan sistem sehingga trajektori sistem akan konvergen secara asimtotik menuju keadaan $\rho = 0, \alpha = 0, \beta = 0$.
+\end{enumerate}
+
+\subsubsection{Perancangan \textit{Backstepping Control}}
+Sebagai metode pembanding, penelitian ini juga mengimplementasikan pendekatan BSC. Metode ini merupakan teknik perancangan kontrol nonlinear yang dilakukan secara bertahap dengan membangun fungsi kandidat Lyapunov pada setiap tahap desain hingga diperoleh hukum kontrol akhir yang menstabilkan sistem. Pendekatan ini banyak digunakan pada sistem robot nonholonomik karena mampu menangani struktur sistem yang bersifat berantai. Penurunan matematis secara lebih rinci disajikan pada \attref{penurunan-BSC}.
+
+Perancangan kontrol dilakukan berdasarkan model kinematika \textit{unicycle} yang telah didefinisikan pada Persamaan \ref{eq:unicycle_model}. Karena penelitian ini membahas \textit{point stabilization}, \textit{error} pose ditransformasikan ke koordinat polar relatif terhadap target. Transformasi ini memisahkan jarak terhadap target, arah target relatif terhadap robot, dan orientasi akhir yang harus dicapai.
+\begin{subequations}
+	\label{eq:error_bsc}
+	\begin{align}
+		\rho &= \sqrt{(x_d-x)^2+(y_d-y)^2} \label{eq:error_bsc_rho} \\
+		\alpha &= \operatorname{wrap}_{[-\pi,\pi]}
+		\left(\operatorname{atan2}(y_d-y,x_d-x)-\theta\right)
+		\label{eq:error_bsc_alpha} \\
+		\beta &= \operatorname{wrap}_{[-\pi,\pi]}
+		\left(\theta_d-\theta-\alpha\right)
+		\label{eq:error_bsc_beta}
+	\end{align}
+\end{subequations}
+di mana $(x,y,\theta)$ merupakan pose robot saat ini dan
+$(x_d,y_d,\theta_d)$ merupakan pose target. Fungsi
+$\operatorname{wrap}_{[-\pi,\pi]}(\cdot)$ digunakan untuk memilih representasi
+error sudut terkecil.
+
+Pada prosedur \textit{backstepping}, jarak dan arah target digunakan sebagai
+variabel virtual untuk membentuk perintah kecepatan. Hukum kontrol kecepatan
+linear dipilih sebagai:
+\begin{equation}
+	v = k_\rho \rho\cos\alpha,\qquad k_\rho>0
+	\label{eq:v1_bsc}
+\end{equation}
+
+Kecepatan sudut dirancang dari error arah target dan error orientasi relatif:
+\begin{equation}
+	\omega = (1+k_\beta)k_\rho\sin\alpha\cos\alpha
+	+k_z(\alpha-k_\beta\beta)
+	-k_\rho g(\alpha)\beta,
+	\qquad k_\rho,k_\beta,k_z>0
+	\label{eq:omega_bsc_akhir}
+\end{equation}
+
+Pada Persamaan \ref{eq:v1_bsc} dan Persamaan \ref{eq:omega_bsc_akhir},
+$k_\rho$ mengatur respons terhadap jarak target, $k_\beta$ menentukan
+kontrol virtual orientasi, dan $k_z$ mengatur konvergensi error
+\textit{backstepping} $z=\alpha-k_\beta\beta$. Fungsi
+$g(\alpha)=\sin\alpha\cos\alpha/\alpha$ digunakan dengan $g(0)=1$.
+Bentuk ini menggunakan koordinat polar, tetapi tetap berbeda dari hukum
+DLM karena dirancang melalui variabel virtual $\alpha$ dan error
+\textit{backstepping} $z$.
+
+Pada konfigurasi akhir simulasi, digunakan nilai $k_\rho=0{,}350$,
+$k_\beta=0{,}6036928768687413$, dan
+$k_z=3{,}1887074930959405$. Nilai tersebut diperoleh melalui pencocokan
+kutub lokal terhadap pengendali DLM, bukan melalui penalaan independen BSC.
+Solusi positif lain yang memenuhi persamaan pencocokan tetap didokumentasikan
+sebagai hasil analitis, sedangkan satu solusi dipilih berdasarkan kriteria
+praktis yang telah ditetapkan sebelum validasi akhir. Kedua pengendali kemudian
+menggunakan antarmuka simulasi, batas aktuator, dan skenario yang sama.
+
+Untuk kontrol posisi statis, hukum tersebut merupakan formulasi praktis
+berbasis error polar. Kestabilan sistem keseluruhan tetap dipengaruhi oleh
+saturasi kecepatan, batas sudut kemudi, diskritisasi, dan dinamika aktuator,
+sehingga performanya divalidasi melalui simulasi dan pengujian eksperimen.
+
+
+\subsubsection{Konversi Ackermann}
+Karena robot menggunakan mekanisme \textit{steering} Ackermann, input kontrol kecepatan sudut ($\omega$) dari Persamaan \ref{eq:omega_bsc_akhir} tidak dapat diterapkan secara langsung, melainkan harus dikonversi menjadi sudut kemudi roda depan ($\delta$).
+
+Mengacu pada model kinematika, hubungan antara kecepatan sudut $\omega$ dan sudut kemudi $\delta$ adalah:
+\begin{equation}
+	\omega = \frac{v}{L}\tan(\delta)
+\end{equation}
+
+Dengan melakukan inversi terhadap persamaan tersebut, diperoleh rumus konversi untuk mendapatkan sudut kemudi target ($\delta_{target}$):
+
+\begin{equation} \label{eq:ackermann_inverse}
+	\delta_{target} = \arctan\left( \frac{L \omega}{v} \right)
+\end{equation}
+
+Nilai $\delta_{target}$ kemudian dibatasi oleh batas virtual yang digunakan
+antarmuka pengendali, sedangkan sudut roda hasil pemetaan dibatasi kembali oleh
+batas sendi URDF sebesar $\pm30^{\circ}$. Dengan demikian, batas virtual,
+sudut roda dalam/luar hasil geometri CAD, dan batas mekanis sendi merupakan
+besaran yang berbeda.
+\begin{equation}
+	\label{eq:saturation}
+	\delta_{cmd} =
+	\mathrm{sat}(\delta_{target}, \delta_{max}) =
+	\begin{cases}
+		\delta_{max}, & \text{jika } \delta_{target} > \delta_{max} \\
+		-\delta_{max}, & \text{jika } \delta_{target} < -\delta_{max} \\
+		\delta_{target}, & \text{lainnya}
+	\end{cases}
+\end{equation}
+di mana $\delta_{cmd}$ adalah sudut kemudi yang benar benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
+
+\subsubsection{Kalibrasi Sudut Kemudi}
+Pada simulasi, pemetaan sudut kemudi tidak digantikan oleh persamaan Ackermann ideal. Antarmuka menggunakan titik akhir sudut yang diturunkan dari geometri CAD, melakukan inversi numerik terhadap kelengkungan efektif roda, kemudian menerapkan batas virtual dan batas sendi URDF. Kalibrasi sudut kemudi terhadap aktuator fisik merupakan pekerjaan validasi eksperimental tersendiri dan belum dianggap selesai dalam penelitian ini.
+
+Prosedur kalibrasi fisik dapat dilakukan dengan memberikan beberapa nilai perintah sudut kemudi pada aktuator, kemudian mengukur sudut kemudi aktual roda depan kendaraan. Prosedur tersebut merupakan rencana pengujian dan tidak digunakan untuk menyatakan bahwa parameter aktuator fisik telah terkalibrasi pada tahap simulasi.
+
+Data pasangan antara sudut kemudi perintah dan sudut kemudi aktual dapat digunakan untuk membentuk fungsi kalibrasi pada tahap eksperimen. Pada evaluasi simulasi, pemetaan CAD dan batas aktuator simulasi digunakan secara langsung; data kalibrasi fisik belum tersedia sebagai hasil validasi.
+
+\subsection{Implementasi Sistem}
+Pada tahap implementasi sistem, seluruh komponen kontrol diintegrasikan dalam bentuk alur pemrosesan sinyal dari masukan hingga keluaran sistem. Representasi alur tersebut ditunjukkan dalam bentuk blok diagram sistem pada Gambar \ref{fig:blok-sistem} untuk memperjelas hubungan antara referensi, kontrol, model kendaraan, serta \textit{feedback} sensor.
+\begin{figure}[H]
+	\centering
+	\resizebox{\linewidth}{!}{
+		\begin{tikzpicture}[
+			block/.style={draw, rectangle, minimum height=1.2cm, text width=2.6cm, align=center},
+			sum/.style={draw, circle, minimum size=0.8cm, inner sep=0pt},
+			arrow/.style={->, thick}
+			]
+			
+			% PERBAIKAN: Tambahkan [align=center] di node ini
+			\node[align=center] (ref) {Pose\\Referensi};
+			\node[sum, right=0.6cm of ref] (sum) {$+$};
+			\node[block, right=0.6cm of sum] (error) {Perhitungan\\\textit{Error} Pose};
+			\node[block, right=0.6cm of error] (control) {Hukum Kontrol\\Lyapunov};
+			\node[block, right=0.6cm of control] (ackermann) {Konversi\\Ackermann};
+			\node[block, right=0.6cm of ackermann] (calib) {Kalibrasi\\Kemudi};
+			\node[block, right=0.6cm of calib] (robot) {Robot\\CLMR};
+			\node[block, below=1.5cm of control] (localization) {Lokalisasi\\Pose};
+			
+			% Menggambar panah
+			\draw[arrow] (ref) -- (sum);
+			\draw[arrow] (sum) -- (error);
+			\draw[arrow] (error) -- (control);
+			\draw[arrow] (control) -- (ackermann);
+			\draw[arrow] (ackermann) -- (calib);
+			\draw[arrow] (calib) -- (robot);
+			
+			\draw[arrow] (robot) |- (localization);
+			\draw[arrow] (localization) -| (sum) node[pos=0.9, right] {$-$};
+			
+		\end{tikzpicture}
+	}
+	\caption{Blok diagram implementasi sistem kontrol CLMR}
+	\label{fig:blok-sistem}
+\end{figure}
+
+Diagram blok di atas menunjukkan alur implementasi sistem kontrol pada robot CLMR. Sistem menerima masukan berupa pose referensi yang terdiri dari posisi dan orientasi tujuan robot. Pose referensi kemudian dibandingkan dengan pose robot dari sumber keadaan sesuai moda pengujian, yaitu simulator pada evaluasi simulasi atau estimasi ArUco pada rencana eksperimen fisik, untuk menghitung galat pose.
+
+Blok perhitungan error pose digunakan untuk menentukan selisih antara pose referensi dan pose aktual robot. Error ini dinyatakan dalam koordinat polar relatif terhadap robot, yaitu $\rho$, $\alpha$, dan $\beta$. Nilai error tersebut digunakan sebagai masukan bagi hukum kontrol yang dirancang menggunakan metode Lyapunov.
+
+Blok hukum kontrol Lyapunov menghasilkan sinyal kontrol berupa kecepatan linear $v$ dan kecepatan sudut $\omega$. Sinyal kontrol ini kemudian diproses pada blok konversi Ackermann untuk mengubah kecepatan sudut $\omega$ menjadi sudut kemudi roda depan $\delta$ berdasarkan hubungan kinematik kendaraan pada Persamaan \ref{eq:steering_conversion}.
+
+Sudut kemudi yang dihasilkan selanjutnya dikoreksi pada blok kalibrasi kemudi untuk menyesuaikan nilai sudut kemudi model dengan karakteristik aktuator kemudi yang digunakan pada robot. Hasil kalibrasi ini kemudian dikirimkan ke sistem aktuator kendaraan.
+
+Blok robot CLMR merepresentasikan sistem fisik kendaraan yang menerima masukan berupa kecepatan linear dan sudut kemudi. Pergerakan robot menghasilkan perubahan posisi dan orientasi kendaraan di lingkungan.
+
+Pada eksperimen fisik yang direncanakan, pose robot diamati melalui ArUco \textit{marker} dan digunakan sebagai \textit{feedback} ke blok perhitungan galat pose. Pada evaluasi simulasi, \textit{feedback} berasal dari keadaan yang disediakan simulator. Kedua sumber tersebut tidak dipertukarkan dalam interpretasi hasil, dan keberhasilan simulasi tidak dianggap sebagai validasi akurasi lokalisasi fisik.
+
+\subsubsection{Arsitektur Perangkat Lunak}
+% --- AWAL KODE DIAGRAM ---
+\begin{figure}[H]
+	\centering
+	\resizebox{0.76\textwidth}{!}{
+		\begin{tikzpicture}[
+			node distance=1.5cm and 2.5cm,
+			auto,
+			>=Latex,
+			thick,
+			% Gaya untuk blok
+			block/.style={
+				rectangle, 
+				draw, 
+				fill=white, 
+				text width=3.5cm, 
+				text centered, 
+				rounded corners, 
+				minimum height=1cm, 
+				font=\small
+			},
+			% Gaya untuk garis penghubung
+			line/.style={
+				draw, 
+				->, 
+				thick, 
+				rounded corners=5pt
+			},
+			% Gaya untuk label
+			label_text/.style={
+				font=\footnotesize, 
+				align=center, 
+				fill=white, 
+				inner sep=2pt
+			}
+			]
+			
+			% --- 1. Penempatan Node (Kotak) ---
+			
+			% Baris 1: High-Level
+			\node [block] (camera) {Kamera \textit{Overhead}};
+			\node [block, right=of camera] (pc) {PC \textit{Processing}\\(OpenCV ArUco)};
+			
+			% Baris 2: Low-Level (Bagian Atas)
+			\node [block, below=2cm of pc] (wifi) {ESP32};
+			\node [block, left=of wifi] (controller) {Lyapunov \textit{Controller}\\(\textit{Algorithm})};
+			
+			% Baris 3: Low-Level (Bagian Bawah - Aktuator & Sensor)
+			\node [block, below=2cm of controller] (driver) {\textit{Driver} Motor\\\& Servo};
+			\node [block, right=of driver] (sensors) {Pose ArUco\\(Kamera)};
+			
+			
+			% --- 2. Jalur Koneksi (Panah) ---
+			
+			% Alur High-Level
+			\path [line] (camera) -- node [label_text] {\textit{Raw Image}} (pc);
+			
+			% Komunikasi PC ke Robot (UDP)
+			\path [line] (pc) -- node [label_text] {Data $(x, y, \theta)$} (wifi);
+			
+			% Alur Kontrol di Robot
+			\path [line] (wifi) -- node [label_text] {\textit{Pose Update}} (controller);
+			\path [line] (controller) -- node [label_text] {PWM $(v, \delta)$} (driver);
+			
+			% Aksi Fisik
+			\path [line, dashed] (driver) -- node [label_text] {Aksi Fisik} (sensors);
+			
+			% Umpan Balik (Feedback Ticks)
+			\draw [line] (sensors.south) -- ++(0,-0.6) 
+			-| ($(driver.west) - (0.7,0)$) 
+			|- node [label_text, near start, rotate=90] {Pose $(x,y,\theta)$} (controller.west);
+			
+			
+			% --- 3. Kotak Pembungkus (Layer) ---
+			\begin{scope}[on background layer]
+				
+				% Kotak High-Level
+				\node [draw, dashed, inner sep=0.5cm, fit=(camera) (pc), 
+				label={[anchor=south west]north west:\textbf{\textit{High-Level Layer}}}] {};
+				
+				% Kotak Low-Level
+				% Koordinat bantu untuk memperluas kotak agar garis feedback masuk
+				\coordinate (batas_kiri) at ($(driver.west) - (1,0)$);
+				\coordinate (batas_bawah) at ($(driver.south) - (0,0.7)$);
+				
+				\node [draw, dashed, inner sep=0.5cm, 
+				fit=(wifi) (controller) (driver) (sensors.south) (batas_kiri) (batas_bawah), 
+				label={[anchor=south west]north west:\textbf{\textit{Low-Level Layer} (Robot)}}] {};
+			\end{scope}
+			
+		\end{tikzpicture}
+	}
+	\caption{Diagram blok arsitektur perangkat lunak dan aliran data sistem}
+	\label{fig:software_architecture}
+\end{figure}
+Arsitektur fisik yang direncanakan, seperti yang ditunjukkan pada Gambar \ref{fig:software_architecture}, membagi proses ke dalam lapisan persepsi visual dan lapisan kontrol robot. Pembagian ini memisahkan pemrosesan citra dari perhitungan kendali. Diagram tersebut menjelaskan rancangan integrasi fisik; evaluasi simulasi menggunakan keadaan simulator dan tidak mengklaim bahwa latensi komunikasi atau kinerja perangkat keras telah tervalidasi.
+
+Pada \textit{High-Level Layer}, kamera \textit{overhead} digunakan untuk menangkap citra area operasi robot. Citra yang diperoleh kemudian diproses pada komputer menggunakan pustaka pengolahan citra OpenCV dengan metode deteksi \textit{marker} ArUco. Proses ini menghasilkan estimasi pose robot yang terdiri dari koordinat posisi dan orientasi robot dalam bentuk $(x, y, \theta)$. Data pose tersebut kemudian dikirimkan ke robot melalui komunikasi jaringan Wi-Fi menggunakan protokol UDP.
+
+Pada \textit{Low-Level Layer}, data pose robot yang diterima oleh mikrokontroler ESP32 digunakan sebagai informasi \textit{feedback} untuk proses kontrol. Nilai pose ini digunakan oleh algoritma pengendali berbasis Lyapunov untuk menghitung sinyal kontrol yang diperlukan agar robot bergerak menuju pose referensi. Hasil perhitungan pengendali berupa perintah kecepatan linear dan sudut kemudi yang kemudian dikonversi menjadi sinyal PWM untuk menggerakkan aktuator robot.
+
+Sinyal PWM tersebut dikirimkan ke \textit{driver} motor dan servo kemudi untuk menghasilkan aksi fisik pada robot. Pergerakan robot menghasilkan perubahan posisi dan orientasi yang, pada konfigurasi fisik yang direncanakan, diamati kembali oleh kamera \textit{overhead} melalui marker ArUco. Encoder roda dan odometri tidak digunakan sebagai sumber lokalisasi maupun sebagai masukan fusi sensor.
+
+Dengan mekanisme \textit{feedback} ini, sistem kontrol dapat secara terus-menerus memperbarui sinyal kontrol berdasarkan kondisi aktual robot sehingga robot mampu bergerak menuju pose referensi yang diinginkan.
+
+\subsubsection{Algoritma Parkir Otomatis}
+Algoritma parkir otomatis dirancang menggunakan pendekatan mesin keadaan terbatas untuk mengatur transisi target dari titik bantu (\textit{waypoint}) menuju titik parkir akhir. Pada konfigurasi akhir simulasi, \textit{Goal} 1 adalah $(1{,}25,0{,}95,\pi/2)$ dan \textit{Goal} 2 adalah $(1{,}25,1{,}10,\pi/2)$ dalam kerangka arena global. Algoritma utama yang diilustrasikan pada Gambar \ref{fig:flowchart_parking} dijalankan dengan periode sampling ($T_s$) 100 ms. Transisi target ditentukan menggunakan parameter $\epsilon_{\mathrm{trans}}$, yaitu batas jarak terhadap target aktif. Pada konfigurasi simulasi digunakan $\epsilon_{\mathrm{trans}} = 0{,}15$ m atau 15 cm. Nilai tersebut berfungsi sebagai batas perpindahan dari \textit{Goal} 1 menuju \textit{Goal} 2, bukan sebagai batas \textit{error} posisi akhir. Titik bantu dipilih berdasarkan evaluasi pengembangan DLM dan kemudian digunakan bersama oleh kedua pengendali; pemilihan tersebut tidak menyatakan bahwa titik bantu optimal secara independen untuk BSC.
+\begin{figure}[H]
+	\centering
+	\begin{tikzpicture}[node distance=1.8cm, auto, >=latex, scale=0.9, transform shape]
+		
+		% Styles (Hitam Putih)
+		\tikzstyle{start} = [rectangle, rounded corners, minimum width=2.5cm, minimum height=1cm, text centered, draw=black, thick]
+		\tikzstyle{process} = [rectangle, minimum width=3cm, minimum height=1cm, text centered, draw=black]
+		\tikzstyle{decision} = [diamond, minimum width=2.5cm, minimum height=1cm, text centered, draw=black, aspect=2.5]
+		\tikzstyle{arrow} = [thick,->,>=stealth]
+		
+		% Nodes
+		\node (start) [start] {Mulai};
+		\node (init) [process, below of=start] {Inisialisasi Hardware};
+		\node (set_g1) [process, below of=init] {Set Target = \textit{Goal} 1};
+		
+		\node (read_sensor) [process, below of=set_g1] {\textit{Update} Pose $(x, y, \theta)$};
+		\node (calc_error) [process, below of=read_sensor] {Hitung Galat $(\rho, \alpha, \beta)$};
+		
+		% Decision: Menggunakan epsilon_i agar sinkron dengan teks (i dan ii)
+		\node (check_dist) [decision, below of=calc_error, yshift=-0.5cm] {$\rho < \epsilon_{\mathrm{trans}}$?};
+		
+		% Decision: Cek Target Aktif
+		\node (check_goal) [decision, right of=check_dist, node distance=5cm] {Target == \textit{Goal} 1?};
+		
+		% Action: Ganti ke Goal 2 (Sesuai poin ii)
+		\node (switch_goal) [process, above of=check_goal, node distance=2.5cm] {Set Target = \textit{Goal} 2};
+		
+		% Stop Node (Sesuai poin iii)
+		\node (stop) [start, right of=check_goal, node distance=5.5cm] {Selesai (\textit{Stop})};
+		
+		% Control Calculation
+		\node (control) [process, below of=check_dist, node distance=2.5cm] {Hitung Kontrol $v, \omega$};
+		\node (ackermann) [process, below of=control] {Konversi ke Ackermann $\delta$};
+		\node (motor) [process, below of=ackermann] {\textit{Output} PWM};
+		
+		% Arrows
+		\draw [arrow] (start) -- (init);
+		\draw [arrow] (init) -- (set_g1);
+		\draw [arrow] (set_g1) -- (read_sensor);
+		\draw [arrow] (read_sensor) -- (calc_error);
+		\draw [arrow] (calc_error) -- (check_dist);
+		
+		% Logic Flow
+		\draw [arrow] (check_dist) -- node[anchor=east] {Tidak} (control);
+		\draw [arrow] (check_dist) -- node[anchor=south] {Ya} (check_goal);
+		
+		\draw [arrow] (check_goal) -- node[anchor=west] {Ya} (switch_goal);
+		\draw [arrow] (check_goal) -- node[anchor=south] {Tidak} (stop);
+		
+		% Loop back
+		\draw [arrow] (switch_goal.north) |- (read_sensor.east);
+		
+		\draw [arrow] (control) -- (ackermann);
+		\draw [arrow] (ackermann) -- (motor);
+		\draw [arrow] (motor.west) -- ++(-1.5,0) |- (read_sensor.west);
+		
+	\end{tikzpicture}
+	\caption{Diagram alir algoritma parkir dengan evaluasi target}
+	\label{fig:flowchart_parking}
+\end{figure}
+Secara garis besar, alur logika program terdiri dari langkah-langkah berikut:
+\begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*, labelsep=1em]
+	\item Inisialisasi \\Mengaktifkan sensor, driver motor, dan koneksi Wi-Fi. Menetapkan koordinat Goal 1 (titik lurus depan slot) sebagai target aktif awal $(x_{ref}, y_{ref}, \theta_{ref}) \leftarrow (x_{g1}, y_{g1}, \theta_{g1})$.
+	\item Estimasi Pose \\Membaca pose terkini $(x, y, \theta)$ dari sumber keadaan yang sesuai, yaitu simulator pada evaluasi simulasi atau ArUco pada rencana pengujian fisik.
+	\item Perhitungan \textit{error} \\Menghitung parameter \textit{error} polar $(\rho, \alpha, \beta)$ antara posisi aktual robot dengan target aktif saat ini sesuai Persamaan \ref{eq:transformasi_polar}.
+	\item Evaluasi Target
+	\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
+		\item Memeriksa jarak robot ke target aktif ($\rho$).
+		\item Jika $\rho < \epsilon_{\mathrm{trans}}$ dan target aktif adalah \textit{Goal} 1, maka sistem mengganti target aktif menjadi \textit{Goal} 2 (Slot Parkir) dan kembali ke proses pembaruan \textit{pose}.
+        \item Setelah \textit{Goal} 2 aktif, sistem mengevaluasi dua jalur penghentian. Kriteria presisi menggunakan toleransi posisi $0{,}01$ m dan orientasi $5^\circ$. Jalur kedua menggunakan kriteria penerimaan tesis, yaitu posisi $0{,}10$ m dan orientasi $5^\circ$ yang harus terpenuhi secara simultan selama $1{,}0$ s. Konfirmasi diulang dari awal ketika salah satu syarat dilanggar.
+        \item Setelah salah satu jalur penghentian terpicu, keadaan terminal dikunci, perintah kecepatan roda belakang diatur menjadi nol, pengendali tidak diaktifkan kembali, dan simulasi tetap diamati selama interval tahan $2{,}0$ s. Jika batas waktu kendali aktif $30$ s tercapai sebelum pemicu terminal yang sah, percobaan dicatat sebagai waktu habis dan tidak otomatis dianggap sebagai keberhasilan terminal.
+	\end{enumerate}
+	\item Kalkulasi Kontrol \\Jika kondisi berhenti belum terpenuhi, hitung kecepatan linear ($v$) dan kecepatan sudut ($\omega$) menggunakan hukum kontrol Lyapunov berdasarkan error terhadap target yang aktif.
+	\item Eksekusi Aktuator \\Konversi nilai $v$ dan $\omega$ menjadi sudut Ackermann ($\delta$) dan sinyal PWM untuk dikirim ke \textit{driver} motor serta servo.
+\end{enumerate}
+
+Proses ini berjalan secara berulang (\textit{looping}). Transisi target dari \textit{Goal} 1 ke \textit{Goal} 2 ditentukan oleh jarak $\rho<0{,}15$ m tanpa menghentikan robot. Pernyataan tersebut hanya menjelaskan logika transisi; keberhasilan pose, keberadaan di dalam slot, dan bebasnya lintasan dari tumpang tindih geometris dievaluasi secara terpisah.
+
+
+\subsection{Pengujian Sistem}
+Tahap pengujian dilakukan secara bertahap mulai dari verifikasi pembacaan sensor hingga evaluasi kinerja sistem kontrol secara keseluruhan. Pengujian ini bertujuan untuk memastikan bahwa data masukan valid dan algoritma kontrol mampu bekerja sesuai spesifikasi rancangan.
+\subsubsection{Pengujian Sistem Lokalisasi}
+Pengujian sistem lokalisasi dengan kamera dirancang untuk memvalidasi akurasi transformasi koordinat dari ruang piksel ke ruang nyata (\textit{world coordinate}). Robot yang telah dipasangi ArUco \textit{marker} ditempatkan pada variasi titik koordinat $(x,y)$ dan orientasi sudut $(\theta)$ di area kerja. Nilai estimasi posisi dan orientasi dari kamera direncanakan dibandingkan dengan acuan pengukuran manual menggunakan meteran dan busur derajat. Persentase galat dihitung secara terpisah untuk komponen $(x,y,\theta)$ menggunakan Persamaan \ref{eq:error_posisi} dan \ref{eq:error_orientas}. Prosedur ini merupakan rancangan validasi fisik; hasil simulasi tidak digunakan sebagai pengganti pengukuran tersebut.
+\begin{equation}
+	Error_{posisi} = \sqrt{(x_{est} - x_{act})^2 + (y_{est} - y_{act})^2}
+	\label{eq:error_posisi}
+\end{equation}
+
+\begin{equation}
+	Error_{orientasi} = |\theta_{est} - \theta_{act}|
+	\label{eq:error_orientas}
+\end{equation}
+
+\subsubsection{Pengujian Kinerja Sistem}
+Pengujian kinerja sistem kontrol dilakukan dengan menerapkan algoritma \textit{Point Stabilization Control} berbasis Lyapunov pada skenario parkir tegak lurus maju (\textit{head-in perpendicular parking}). Contoh pose awal $(x_0,y_0,\theta_0)=(0,0,0^\circ)$ dan target dengan orientasi $90^\circ$ digunakan sebagai ilustrasi model, bukan sebagai pengganti konfigurasi skenario akhir yang dijelaskan pada metodologi Monte Carlo.
+
+Proses validasi mencakup evaluasi simulasi dan rencana pengujian eksperimental. Evaluasi simulasi digunakan untuk memverifikasi perilaku pengendali, strategi parkir, integritas pencatatan, dan perbandingan kinerja pada model multibenda PyBullet; evaluasi ini tidak menjadi bukti kestabilan global atau validasi fisik. Pengujian eksperimental pada robot sesungguhnya merupakan tahap terpisah untuk menilai pengaruh dinamika fisik dan lokalisasi ArUco.
+
+Pada evaluasi Monte Carlo akhir, kondisi awal dikelompokkan menjadi dua sisi dan enam offset orientasi nominal, yaitu $0^\circ$, $10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$. Posisi nominal sisi kiri adalah $(0{,}25,0{,}15)$ m dengan $\theta=\text{offset}$, sedangkan sisi kanan adalah $(2{,}25,0{,}15)$ m dengan $\theta=180^\circ-\text{offset}$, dengan representasi sudut ekuivalen setelah pembungkusan. Setiap kelompok berisi sepuluh pasangan kondisi awal yang digunakan oleh DLM dan BSC, sehingga terdapat 120 kondisi awal berpasangan dan 240 eksekusi pengendali yang valid. Kondisi yang diterima berasal dari distribusi usulan yang disaring berdasarkan kelayakan geometris; oleh karena itu, sampel akhir tidak dinyatakan sebagai sampel seragam bebas tanpa syarat.
+
+Mengingat karakteristik robot dengan \textit{steering} Ackermann yang memiliki batasan \textit{nonholonomik} dan tidak bisa bergeser ke samping, strategi navigasi dalam pengujian ini menerapkan pendekatan dua tahap. Robot tidak langsung diperintahkan menuju target akhir, melainkan diarahkan terlebih dahulu ke titik bantu (\textit{waypoint}) di depan slot parkir (\textit{Goal} 1). Tujuannya adalah untuk melakukan \textit{alignment} agar tubuh robot sejajar dengan slot parkir. Setelah orientasi robot mendekati arah slot, target kontrol otomatis dialihkan menuju titik akhir di dalam area parkir (\textit{Goal} 2). Strategi ini dimaksudkan untuk mengurangi galat orientasi pada tahap pendekatan, tetapi tidak menjamin bebas hambatan geometris atau kesetaraan kinerja kedua pengendali pada seluruh kondisi awal.
+
+Untuk mengevaluasi performa pada kedua tahapan tersebut, dirancang dua skenario manuver standar sebagai berikut:
+\begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*,labelsep=1em]
+	\item{Skenario Manuver Parkir Ideal} \\
+Skenario ini bertujuan untuk menguji konsistensi dan simetri algoritma kontrol. Visualisasi pengujian ditunjukkan pada Gambar \ref{fig:skenario_1_dual}. Pengujian dilakukan sebanyak 10 kali percobaan yang dibagi menjadi dua konfigurasi posisi awal:
+\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
+	\item Konfigurasi A: Robot ditempatkan di sisi kiri area manuver (Posisi A) dengan orientasi menghadap ke kanan ($\theta = 0^{\circ}$), sejajar dengan sumbu X.
+	\item Konfigurasi B: Robot ditempatkan di sisi kanan area manuver (Posisi B) dengan orientasi menghadap ke kiri ($\theta = 180^{\circ}$), sejajar dengan sumbu X.
+\end{enumerate}
+	\begin{figure}[H]
+		\centering
+		% STRATEGI ANTI-ERROR:
+		% Semua koordinat dibagi 100 dari nilai asli mm.
+		% Contoh: 2500 mm ditulis 25.0
+		% Scale 0.55 membuat lebar total gambar sekitar 13.75 cm (Pas di A4)
+		\begin{tikzpicture}[scale=0.5, >=latex]
+			
+			% --- 1. ARENA DASAR (0 sampai 25) ---
+			% Background (-1 sampai 26)
+			\fill[gray!10] (-1, -1) rectangle (26, 16); 
+			
+			% --- TAMBAHAN GRID (10cm x 10cm) ---
+			% step=1.0 artinya setiap 1 unit (100mm/10cm) ada garis
+			\draw[step=1.0, gray!30, very thin] (0,0) grid (25, 15);
+			
+			% --- TAMBAHAN SUMBU KOORDINAT KECIL (Opsional) ---
+			% Agar terlihat teknis bahwa (0,0) ada di pojok kiri bawah
+%			\draw[->, thick, black!70] (0,0) -- (2,0) node[right, font=\tiny] {X};
+%			\draw[->, thick, black!70] (0,0) -- (0,2) node[above, font=\tiny] {Y};
+			
+			% Garis Tepi Arena
+			\draw[black, thick] (0,0) rectangle (25, 15); 
+			
+			% --- 2. STRUKTUR PARKIR ---
+			% Tembok Belakang (Y=1450 -> 14.5)
+			\draw[black, very thick] (6.5, 14.5) -- (18.5, 14.5);
+			
+			% Garis Pembatas (X: 6.5, 10.5, 14.5, 18.5)
+			\foreach \x in {6.5, 10.5, 14.5, 18.5} {
+				\draw[black, thick] (\x, 8.5) -- (\x, 14.5);
+			}
+			
+			% Slot Kiri & Kanan (Halangan)
+			\fill[gray!40] (6.5, 8.5) rectangle (10.5, 14.5);
+			\fill[gray!40] (14.5, 8.5) rectangle (18.5, 14.5);
+			
+			% Slot Target (Tengah)
+			\draw[dashed, green!60!black, thick] (10.5, 8.5) rectangle (14.5, 14.5);
+			\node[green!40!black, font=\bfseries, scale=0.7] at (12.5, 13.0) {TARGET};
+			
+			% --- 3. POSISI START (DUA ARAH) ---
+			% Ukuran Robot: 450x240 mm -> 4.5 x 2.4 unit
+			% Setengah Robot: 2.25 x 1.2 unit
+			
+			% --- Konfigurasi A (DARI KIRI) - WARNA BIRU ---
+			% Posisi Asli: X=325, Y=425 -> (3.25, 4.25)
+			\coordinate (StartA) at (3.25, 4.25);
+			
+			\draw[fill=blue!20, draw=blue!80!black, thick] ($(StartA)+(-2.25,-1.2)$) rectangle ($(StartA)+(2.25,1.2)$);
+			% Penanda Kepala (Kanan)
+			\fill[blue!60] ($(StartA)+(1.8,-1.2)$) rectangle ($(StartA)+(2.25,1.2)$);
+			\node[font=\footnotesize, blue!40!black, scale=0.7] at ($(StartA)+(0,1.8)$) {\textbf{Posisi A}};
+			
+			% --- Konfigurasi B (DARI KANAN) - WARNA ORANYE ---
+			% Posisi Asli: X=2175, Y=425 -> (21.75, 4.25)
+			\coordinate (StartB) at (21.75, 4.25);
+			
+			\draw[fill=orange!20, draw=orange!80!black, thick] ($(StartB)+(-2.25,-1.2)$) rectangle ($(StartB)+(2.25,1.2)$);
+			% Penanda Kepala (Kiri)
+			\fill[orange!60] ($(StartB)+(-2.25,-1.2)$) rectangle ($(StartB)+(-1.8,1.2)$);
+			\node[font=\footnotesize, orange!40!black, scale=0.7] at ($(StartB)+(0,1.8)$) {\textbf{Posisi B}};
+			
+			% --- 4. ALUR PERGERAKAN ---
+			% Koordinat titik belok juga dibagi 100
+			
+			% Jalur dari Kiri (Biru)
+			% Target masuk: X=12.5, Y masuk dari 8.5
+			\draw[->, dashed, blue, very thick] ($(StartA)+(2.25,0)$) -- (11.5, 4.25) to[out=0, in=270] (12.0, 9.5);
+			
+			% Jalur dari Kanan (Oranye)
+			\draw[->, dashed, orange, very thick] ($(StartB)+(-2.25,0)$) -- (13.5, 4.25) to[out=180, in=270] (13.0, 9.5);
+			
+		\end{tikzpicture}
+		\caption{Visualisasi skenario 1}
+		\label{fig:skenario_1_dual}
+	\end{figure}
+	\vspace{\baselineskip}	
+	\item{Skenario Manuver dengan \textit{Offset}}\\
+Skenario ini bertujuan untuk menguji kemampuan algoritma kontrol dalam menstabilkan orientasi robot yang memiliki \textit{error} sudut hadap yang bervariasi. Visualisasi pengujian ditunjukkan pada Gambar \ref{fig:skenario_2_offset}. Pengujian dilakukan sebanyak 10 kali percobaan untuk setiap variasi dengan variasi sudut \textit{offset} sebesar $10^{\circ}, 15^{\circ}, 30^{\circ}, 45^{\circ},$ dan $60^{\circ}$. Prosedur pengujian dibagi menjadi dua konfigurasi simetris:
+\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
+	\item Konfigurasi A: Robot dimulai dari posisi kiri ($x_{start}, y_{start}$) dengan orientasi $\theta = 0^{\circ} + \text{offset}$ (menghadap serong ke arah area parkir).
+	\item Konfigurasi B: Robot dimulai dari posisi kanan ($x_{start}, y_{start}$) dengan orientasi $\theta = 180^{\circ} - \text{offset}$ (menghadap serong ke arah area parkir).\end{enumerate}
+	
+\begin{figure}[H]
+	\centering
+	% Menggunakan teknik scaling bagi 100 agar aman dari error dimension too large
+	\begin{tikzpicture}[scale=0.5, >=latex]
+		
+		% --- 1. ARENA DASAR ---
+		% Background (-1 sampai 26)
+		\fill[gray!10] (-1, -1) rectangle (26, 16); 
+		
+		% --- TAMBAHAN GRID (10cm x 10cm) ---
+		% step=1.0 artinya setiap 1 unit (100mm/10cm) ada garis
+		\draw[step=1.0, gray!30, very thin] (0,0) grid (25, 15);
+		
+		% --- TAMBAHAN SUMBU KOORDINAT KECIL ---
+		% Indikator sumbu X/Y di pojok kiri bawah (0,0)
+%		\draw[->, thick, black!70] (0,0) -- (2,0) node[right, font=\tiny] {X};
+%		\draw[->, thick, black!70] (0,0) -- (0,2) node[above, font=\tiny] {Y};
+		
+		% Garis Tepi Arena
+		\draw[black, thick] (0,0) rectangle (25, 15); 
+		
+		% --- 2. STRUKTUR PARKIR ---
+		\draw[black, very thick] (6.5, 14.5) -- (18.5, 14.5); % Tembok
+		\foreach \x in {6.5, 10.5, 14.5, 18.5} {
+			\draw[black, thick] (\x, 8.5) -- (\x, 14.5);
+		}
+		% Slot (Halangan & Target)
+		\fill[gray!40] (6.5, 8.5) rectangle (10.5, 14.5);
+		\fill[gray!40] (14.5, 8.5) rectangle (18.5, 14.5);
+		\draw[dashed, green!60!black, thick] (10.5, 8.5) rectangle (14.5, 14.5);
+		\node[green!40!black, font=\bfseries, scale=0.7] at (12.5, 13.0) {TARGET};
+		
+		% --- 3. VISUALISASI OFFSET SUDUT ---
+		
+		% --- KIRI (Posisi A) ---
+		\coordinate (StartA) at (3.25, 4.25);
+		
+		% Robot UTAMA (Contoh ambil sudut 30 derajat)
+		\begin{scope}[rotate around={30:(StartA)}]
+			\draw[fill=blue!20, draw=blue!80!black, thick] ($(StartA)+(-2.25,-1.2)$) rectangle ($(StartA)+(2.25,1.2)$);
+			\fill[blue!60] ($(StartA)+(1.8,-1.2)$) rectangle ($(StartA)+(2.25,1.2)$); % Kepala
+		\end{scope}
+		\node[font=\footnotesize, blue!40!black, scale=0.7] at ($(StartA)+(0,-2.0)$) {\textbf{Posisi A}};
+		
+		
+		% --- KANAN (Posisi B) ---
+		\coordinate (StartB) at (21.75, 4.25);
+		
+		% Robot UTAMA (Contoh ambil sudut 150 derajat / Offset 30 dari sumbu X negatif)
+		\begin{scope}[rotate around={150:(StartB)}]
+			\draw[fill=orange!20, draw=orange!80!black, thick] ($(StartB)+(-2.25,-1.2)$) rectangle ($(StartB)+(2.25,1.2)$);
+			\fill[orange!60] ($(StartB)+(-2.25,-1.2)$) rectangle ($(StartB)+(-1.8,1.2)$); % Kepala
+		\end{scope}
+		\node[font=\footnotesize, orange!40!black, scale=0.7] at ($(StartB)+(0,-2.0)$) {\textbf{Posisi B}};
+		
+		% --- 4. ALUR PERGERAKAN ---
+		% Panah Trajektori Melengkung
+		\draw[->, dashed, blue, very thick] (5.5, 5.5) to[out=30, in=270] (12.0, 9.5);
+		\draw[->, dashed, orange, very thick] (19.5, 5.5) to[out=150, in=270] (13.0, 9.5);
+		
+	\end{tikzpicture}
+	\caption{Visualisasi skenario 2}
+	\label{fig:skenario_2_offset}
+\end{figure}
+\end{enumerate}
+
+\subsection{Evaluasi dan Analisis Data Sistem}
+Tahap evaluasi dan analisis data dilakukan untuk memvalidasi performa
+algoritma \textit{point stabilization} berbasis Lyapunov melalui dua skema
+utama, yaitu simulasi numerik dan pengujian eksperimental pada perangkat
+keras. Pada simulasi numerik, digunakan toleransi posisi akhir sebesar
+$0{,}01$ m atau $1$ cm sebagai salah satu jalur penghentian presisi. Toleransi
+tersebut digunakan untuk mengevaluasi kemampuan kontrol dalam mencapai
+pose akhir secara presisi pada kondisi simulasi yang tetap. Pada
+setiap percobaan simulasi, posisi dan orientasi robot dihitung dari keadaan
+simulator pada titik referensi poros roda belakang untuk menghitung
+\textit{error} posisi ($e_p$) dan \textit{error} orientasi ($e_\theta$)
+terhadap target yang telah ditentukan. Standar keberhasilan manuver
+ditetapkan menggunakan batas toleransi absolut, yaitu \textit{error}
+posisi $e_p \leq 10$ cm dan \textit{error} orientasi
+$e_\theta \leq 5^\circ$. Batas toleransi tersebut digunakan sebagai
+acuan evaluasi pengujian eksperimental dengan mempertimbangkan dimensi
+prototipe robot (45 cm $\times$ 24 cm), keterbatasan presisi mekanik
+sistem kemudi, dan error pembacaan sistem lokalisasi.
+
+Analisis data selanjutnya berfokus pada penilaian kualitas manuver dan
+konsistensi sistem menggunakan parameter kinerja yang telah dirumuskan pada
+Bab \ref{Bab2}. Kriteria evaluasi mencakup pengukuran \textit{settling time}
+($t_s$) posisi berdasarkan definisi presisi asli dan metrik tambahan
+\textit{settling time} pose yang menggunakan penerimaan posisi $0{,}10$ m dan
+orientasi $5^\circ$. Deviasi lintasan dievaluasi menggunakan Deviasi Lateral
+Maksimum, yaitu penyimpangan geometris maksimum terhadap garis referensi;
+metrik ini tidak disebut sebagai pengukuran langsung osilasi. Kualitas
+perubahan gerak dievaluasi menggunakan percepatan longitudinal, percepatan
+sudut, dan jerk, sedangkan efisiensi gerak dievaluasi menggunakan
+$R_L=S_{ideal}/S_{act}$. Keberhasilan pose, keberhasilan tahan, containment
+geometris, dan penghindaran geometris tersampel dicatat sebagai keluaran yang
+berbeda. Seluruh prosedur ini digunakan untuk membandingkan DLM dan BSC tanpa
+mengubah perbedaan antara verifikasi simulasi dan validasi robot fisik.

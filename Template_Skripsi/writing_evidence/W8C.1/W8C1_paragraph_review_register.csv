@@ -1,0 +1,5 @@
+paragraph_group,chapter,inventory_count,review_coverage,status,review_method
+P-BAB1,Bab I,6,100%,REVIEWED_NO_CHANGE_REQUIRED,block-level inventory and paragraph-level language/claim review
+P-BAB2,Bab II,29,100%,REVIEWED_NO_CHANGE_REQUIRED,block-level inventory and notation/citation review
+P-BAB3,Bab III,28,100%,REVIEWED_NO_CHANGE_REQUIRED,block-level inventory and methodology/architecture review
+P-BAB4,Bab IV Markdown,163,100%,REVISED,block-level inventory and redundancy/result-language review

@@ -1,0 +1,11 @@
+dependency_id,procedure,objective,measurements_required,current_status,blocking_scope,required_evidence
+CH3-X001,camera calibration,estimate intrinsic and distortion parameters,chessboard images and reprojection error,PROPOSED,physical validation,calibration record and residuals
+CH3-X002,arena calibration,transform image coordinates to arena coordinates,reference points and transformation residuals,PROPOSED,physical validation,arena calibration record
+CH3-X003,static localization,measure pose accuracy,known robot poses and ArUco estimates,NOT_IMPLEMENTED,physical validation,position/orientation error samples
+CH3-X004,dynamic localization,measure temporal pose behavior,moving marker observations and timestamps,NOT_IMPLEMENTED,physical validation,latency/dropout record
+CH3-X005,marker offset validation,obtain rear-axle transform,marker mounting measurement and robot frame,NOT_VERIFIABLE,physical validation,measured rigid transform
+CH3-X006,steering calibration,map command to wheel angle,commanded and measured wheel angles,PROPOSED,physical validation,servo calibration curve
+CH3-X007,drive calibration,map command to physical motion,motor command and measured motion,PROPOSED,physical validation,actuator response record
+CH3-X008,communication reliability,measure pose/command delivery,packet timestamps and interruptions,PROPOSED,physical validation,communication log
+CH3-X009,nominal parking,validate pose acceptance,final pose and terminal hold,PROPOSED,physical validation,physical trajectory records
+CH3-X010,comparative parking,compare DLM and BSC physically,paired initial conditions and outcomes,PROPOSED,physical validation,paired physical dataset

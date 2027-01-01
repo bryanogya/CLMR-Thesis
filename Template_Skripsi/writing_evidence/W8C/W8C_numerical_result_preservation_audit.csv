@@ -1,0 +1,9 @@
+result,expected_or_authoritative,status
+Monte Carlo valid executions,240,preserved
+paired initial conditions,120,preserved
+DLM gains,"0.350, 3.400, 6.500",preserved
+BSC gains,"0.350, 0.6036928768687413, 3.1887074930959405",preserved
+geometric avoidance,DLM 112/120; BSC 115/120,preserved
+planar overlap,13 executions,preserved
+position Wilcoxon p,0.4522823605,preserved
+precision settling,undefined for all 240,preserved

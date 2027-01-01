@@ -1,0 +1,22 @@
+{
+  "status": "W8C2B_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "phase": "W8C.2B",
+  "chapter": "Chapter II",
+  "actual_inventory_counts": {"sections_subsections": 32, "prose_and_list_units": 123, "list_items": 24, "displayed_math_environments": 53, "symbols_classified": 33, "literature_dependent_claim_occurrences": 78, "citation_occurrences": 78, "tables": 1, "figures": 11},
+  "individual_coverage": {"paragraph_reviews": "123/123", "equation_reviews": "53/53", "notation_classification": "33/33", "claim_classification": "78/78", "citation_mapping": "78/78", "table_figure_review": "12/12", "terminology_review": "22/22"},
+  "paragraph_status_counts": {"REVISED": 1, "REVIEWED_NO_CHANGE_REQUIRED": 122, "REQUIRES_USER_DECISION": 0, "BLOCKED_BY_MISSING_EVIDENCE": 0, "DEFERRED_TO_W9": 0},
+  "mathematical_preservation": {"expressions_preserved": 53, "expressions_modified": 0, "labels_modified": 0, "verification_limit": "independent symbolic re-derivation was not repeated; W8B.1-R is authoritative"},
+  "external_literature_verification": {"coverage_percent": 0.0, "status": "W9.1_REQUIRED", "reason": "full text was not independently retrieved in W8C.2B"},
+  "terminology_corrections": ["koniguasi -> konfigurasi", "qualified computational superiority wording", "qualified PID wording"],
+  "protected_file_integrity": "verified by preflight scope and preserved working-tree classification",
+  "remaining_substantive_issues": ["MRE formula interpretation should be checked against the intended RMS convention in W8C.2E/W9.", "Some historical literature claims require full-text verification."],
+  "w8c2e_dependencies": ["cross-chapter term standardization", "table/figure label and layout reconciliation"],
+  "w9_1_dependencies": ["full-text support for 78 citation occurrences"],
+  "manual_compilation_required": true,
+  "w8c2c_ready": true,
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "new_latex_compilations": 0,
+  "stop_after_w8c2b": true
+}

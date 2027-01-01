@@ -1,0 +1,11 @@
+{
+  "status": "VERIFIED_NO_DIAGRAM_MODIFICATIONS",
+  "protected_files": ["mainmatter/bab1.tex", "mainmatter/bab2.tex", "mainmatter/bab3.tex", "mainmatter/bab4.tex"],
+  "tikz_blocks": {
+    "bab1.tex": {"before": 0, "after": 0, "identical": true},
+    "bab2.tex": {"before": 3, "after": 3, "all_blocks_identical": true},
+    "bab3.tex": {"before": 8, "after": 8, "all_blocks_identical": true}
+  },
+  "pwm_diagram": {"identifier": "PWM(v,delta)", "decision": "USER_DIRECTED_NO_CHANGE"},
+  "notes": "Only prose in bab2.tex was edited; TikZ environments and bab4.tex were not modified."
+}

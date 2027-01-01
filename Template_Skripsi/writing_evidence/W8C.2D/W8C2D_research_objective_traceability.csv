@@ -1,0 +1,5 @@
+"objective_id","research_question_or_objective","methodology","chapter4_support","evidence_status","physical_dependency"
+"RQO-01","Pengembangan sistem parkir otomatis CLMR","Simulation model, controllers, parking strategy","4.2.1-4.2.3","SUPPORTED_WITHIN_SIMULATION_SCOPE","Physical implementation and validation pending"
+"RQO-02","Stabilisasi pose ke target parkir","DLM/BSC and terminal policy","4.2.2-4.2.5","SUPPORTED_WITHIN_SIMULATION_SCOPE","Physical localization and actuator validation"
+"RQO-03","Perbandingan kinerja DLM dan BSC","Paired Monte Carlo and statistical analysis","4.2.4-4.2.6","SUPPORTED_WITHIN_SIMULATION_SCOPE","Hardware generalization not established"
+"RQO-04","Validasi eksperimental","Planned ArUco-based physical experiment","4.3-4.6","PHYSICAL_VALIDATION_REQUIRED","Calibration, communication, actuator, and parking experiments"

@@ -1,0 +1,7 @@
+figure_id,caption_purpose,source,availability,recommended_action
+fig:car-like_mr,CLMR schematic,existing image,available,reuse
+fig:software_architecture,planned physical data flow,Chapter III TikZ,available,manual review in W9
+fig:arena_simulasi,arena and verified regions,geometric evidence,placeholder,produce offline in W9 if approved
+fig:lintasan_dlm_monte_carlo,DLM trajectory overlay,authoritative trajectory logs,placeholder,offline production W9
+fig:lintasan_bsc_monte_carlo,BSC trajectory overlay,authoritative trajectory logs,placeholder,offline production W9
+fig:overlap_planar_w7,planar overlap example,geometric evidence,placeholder,retain qualification

@@ -1,0 +1,16 @@
+issue_id,source_phase,issue,classification,action,status,evidence
+A-01,W8C.2A,Citation claims were classified without full-text source verification,DEFERRED_TO_W9_1,Retained as explicit literature dependency,OPEN,W8C2A claim audit and W8C2E literature register
+A-02,W8C.2A,Chapter I paragraph inventory and review count,RESOLVED,Reconciled 21 reviewed of 21 identified,RESOLVED,W8C2A completion report
+B-01,W8C.2B,Equation and notation register had generic descriptions,RESOLVED,Reconciled using source labels and locations,RESOLVED,W8C2E notation register
+B-02,W8C.2B,Notation register formatting required consolidation,RESOLVED,Created standards-compliant cross-chapter register,RESOLVED,W8C2E notation register
+B-03,W8C.2B,MRE prose and displayed formula are not unambiguously the same metric,REQUIRES_USER_DECISION,No silent equation change; proposed clarification recorded,OPEN,W8C2E notation register and consolidation report
+B-04,W8C.2B,Unmeasured computational superiority wording,RESOLVED,Qualified wording in bab2.tex,RESOLVED,bab2.tex targeted diff
+C-01,W8C.2C,Chapter III inventory is line-based rather than semantic paragraph-based,PARTIALLY_RESOLVED,Preserved source basis and labeled limitation,OPEN,W8C2E review register
+C-02,W8C.2C,Methodological claims lack citation occurrences,DEFERRED_TO_W9_1,Added missing-citation dependencies without inventing references,OPEN,W8C2E literature register
+C-03,W8C.2C,PWM(v,delta) diagram wording,USER_DIRECTED_NO_CHANGE,Diagram preserved byte-identically,RESOLVED,W8C2E diagram report
+C-04,W8C.2C,Research schedule dates require user confirmation,REQUIRES_USER_DECISION,No manuscript change,OPEN,W8C2E consolidation report
+D-01,W8C.2D,Numerical claims did not all have field-level source mapping,PARTIALLY_RESOLVED,Created claim register and retained unmapped status,OPEN,W8C2E numerical claim register
+D-02,W8C.2D,Generic table and figure identifiers,RESOLVED,Reconciled identifiers against manuscript objects,RESOLVED,W8C2E identifier register
+D-03,W8C.2D,Residual internal terminology in preserved figure placeholders,DEFERRED_TO_W9_PRODUCTION,Preserved identifiers; flagged production cleanup,OPEN,W8C2E consolidation report
+D-04,W8C.2D,Remaining citation and platform-reference verification,DEFERRED_TO_W9_1,Recorded source-verification dependencies,OPEN,W8C2E literature register
+D-05,W8C.2D,Physical validation dependencies,PHYSICAL_VALIDATION_REQUIRED,Kept separate from completed simulation evidence,OPEN,W8C2E physical dependency register

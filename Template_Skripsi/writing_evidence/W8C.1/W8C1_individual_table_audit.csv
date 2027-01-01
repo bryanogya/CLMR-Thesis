@@ -1,0 +1,22 @@
+table_id,chapter,source_location,title_or_caption,audit_basis,coverage,numerical_status,recommended_action
+T01,Bab IV,bab4.md:table-4.1,"Parameter fisik model CLMR pada simulasi",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T02,Bab IV,bab4.md:table-4.2,"Struktur link dan joint model URDF",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T03,Bab IV,bab4.md:table-4.3,"Parameter lingkungan dan integrasi numerik",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T04,Bab IV,bab4.md:table-4.4,"Hasil verifikasi geometris dan struktural",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T05,Bab IV,bab4.md:table-4.5,"Hasil validasi statis dan dinamik dasar",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T06,Bab IV,bab4.md:table-4.6,"Ruang pencarian dan tahapan penyaringan gain DLM",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T07,Bab IV,bab4.md:table-4.7,"Ringkasan hasil pencarian gain DLM",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T08,Bab IV,bab4.md:table-4.8,"Solusi positif pole matching BSC",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T09,Bab IV,bab4.md:table-4.9,"Perbandingan konfigurasi target antara pada evaluasi strategi",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T10,Bab IV,bab4.md:table-4.10,"Perbandingan strategi penghentian",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T11,Bab IV,bab4.md:table-4.11,"Kondisi awal nominal dan target aktif",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T12,Bab IV,bab4.md:table-4.12,"Hasil nominal berdasarkan skenario",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T13,Bab IV,bab4.md:table-4.13,"Rancangan dan parameter randomisasi Monte Carlo",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T14,Bab IV,bab4.md:table-4.14,"Accounting rejection sampling",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T15,Bab IV,bab4.md:table-4.15,"Accounting eksekusi Monte Carlo otoritatif",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T16,Bab IV,bab4.md:table-4.16,"Statistik deskriptif utama DLM",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T17,Bab IV,bab4.md:table-4.17,"Statistik deskriptif utama BSC",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T18,Bab IV,bab4.md:table-4.18,"Ringkasan penerimaan dan evaluasi geometris Monte Carlo",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T19,Bab IV,bab4.md:table-4.19,"Ringkasan statistik primer perbedaan berpasangan",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T20,Bab IV,bab4.md:table-4.20,"Ringkasan statistik supplementary",verified Markdown table,reviewed,numerical values preserved,W9 layout review
+T21,Bab III,bab3.tex:129,"Parameter kinematika dan batasan fisik robot",verified LaTeX table,reviewed,numerical values preserved,W9 layout review

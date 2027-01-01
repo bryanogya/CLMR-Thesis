@@ -1,0 +1,21 @@
+table_id,cell_scope,manuscript_location,source_file,source_field,authoritative_value,rounding,status
+T4.1,all numeric cells,bab4.md table 4.1,final closure configuration_snapshot.json,configuration fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.2,all numeric cells,bab4.md table 4.2,final closure configuration_snapshot.json,link/joint fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.3,all numeric cells,bab4.md table 4.3,final closure validation reports,validation fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.4,all numeric cells,bab4.md table 4.4,final closure validation reports,static/dynamic fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.5,all numeric cells,bab4.md table 4.5,Phase 8 gain search artifacts,candidate fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.6,all numeric cells,bab4.md table 4.6,Phase 8 pole matching,pole fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.7,all numeric cells,bab4.md table 4.7,Phase 8 strategy evidence,waypoint fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.8,all numeric cells,bab4.md table 4.8,Phase 8 termination evidence,strategy fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.9,all numeric cells,bab4.md table 4.9,Phase 8 nominal evidence,nominal fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.10,all numeric cells,bab4.md table 4.10,Phase 8 nominal evidence,nominal fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.11,all numeric cells,bab4.md table 4.11,final closure configuration_snapshot.json,scenario fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.12,all numeric cells,bab4.md table 4.12,final closure data/consolidated_evaluation_dataset.csv,execution fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.13,all numeric cells,bab4.md table 4.13,final closure statistics/final_scenario_summary.csv,scenario fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.14,all numeric cells,bab4.md table 4.14,final closure statistics/final_controller_summary.csv,controller fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.15,all numeric cells,bab4.md table 4.15,final closure statistics/final_primary_statistical_results.csv,primary fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.16,all numeric cells,bab4.md table 4.16,final closure statistics/final_primary_statistical_results.csv,primary fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.17,all numeric cells,bab4.md table 4.17,final closure statistics/final_supplementary_statistical_results.csv,supplementary fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.18,all numeric cells,bab4.md table 4.18,final closure statistics/final_binary_outcome_analysis.json,binary fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.19,all numeric cells,bab4.md table 4.19,final closure statistics/final_primary_statistical_results.csv,primary fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED
+T4.20,all numeric cells,bab4.md table 4.20,final closure methodology/geometric_interpretation.md,geometric fields,see source,manuscript precision,FIELD_MAPPING_UNVERIFIED

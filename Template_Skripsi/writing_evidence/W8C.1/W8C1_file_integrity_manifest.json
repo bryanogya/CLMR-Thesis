@@ -1,0 +1,20 @@
+{
+  "status": "W8C1_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w8c",
+  "baseline_commit": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "hash_algorithm": "SHA-256",
+  "protected_and_manuscript_files": {
+    "Template_Skripsi/mainmatter/bab1.tex": {"sha256": "F6144DA3D76E88BFBC8C56AB38CBBE238629432B9DC5F77D3162F0D70B65CE36", "changed_in_W8C1": false},
+    "Template_Skripsi/mainmatter/bab2.tex": {"sha256": "275F3ECAA2D636093FFF174FA7D955AB5FFED67EB2E90D1CF6534D3F4233094D", "changed_in_W8C1": false},
+    "Template_Skripsi/mainmatter/bab3.tex": {"sha256": "26AFD57F879BECFFE3E8C96CA6BC980C2CDF87B5194C3DC1E95D6DE8AD105A0C", "changed_in_W8C1": false},
+    "Template_Skripsi/mainmatter/bab4.md": {"sha256": "8283D21FB5FFE0F2C84F885D90EEE45E44F85175ACA0E51DE3A20923B774A523", "changed_in_W8C1": true},
+    "Template_Skripsi/mainmatter/bab4.tex": {"sha256": "F502F39AD222B3D074F196AED0477CFE20C2A97D0AC7A96F3DC253522C077DAF", "changed_in_W8C1": false}
+  },
+  "W8C1_backup_hashes": {
+    "W8C1_original_chapter1_backup.tex": "F6144DA3D76E88BFBC8C56AB38CBBE238629432B9DC5F77D3162F0D70B65CE36",
+    "W8C1_original_chapter2_backup.tex": "275F3ECAA2D636093FFF174FA7D955AB5FFED67EB2E90D1CF6534D3F4233094D",
+    "W8C1_original_chapter3_backup.tex": "26AFD57F879BECFFE3E8C96CA6BC980C2CDF87B5194C3DC1E95D6DE8AD105A0C",
+    "W8C1_original_chapter4_backup.md": "7853224776663B38FB018880B7547B3DA46779C473499A69FEC8AAF41BB2A8CB"
+  },
+  "integrity_notes": ["Backups were byte-identical at creation.", "W8C evidence and historical artifacts were not modified by W8C.1.", "Generated evidence files are intentionally excluded from this self-referential manifest hash list."]
+}

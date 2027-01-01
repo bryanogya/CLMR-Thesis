@@ -1,0 +1,8 @@
+object_id,chapter,type,manuscript_identifier,source_location,status,action
+TF001,II,table,Table 2.1,bab2.tex:table inventory,VERIFIED,preserve
+TF002,II,figure,Fig. 2.1,bab2.tex:figure inventory,VERIFIED,preserve
+TF003,III,table/figure,11 objects,W8C2C inventory,VERIFIED,preserve identifiers
+TF004,IV,table,Tables 4.1-4.20,W8C2D table audit,VERIFIED,cell-level verification register required
+TF005,IV,figure,Figures/placeholders 4.x,W8C2D figure audit,VERIFIED,retain source/status metadata
+TF006,III,diagram,PWM(v,delta),W8C2C diagram,USER_DIRECTED_NO_CHANGE,do not modify
+TF007,I-III,TikZ diagrams,existing environments,protected manuscript files,USER_DIRECTED_NO_CHANGE,hash-preserved

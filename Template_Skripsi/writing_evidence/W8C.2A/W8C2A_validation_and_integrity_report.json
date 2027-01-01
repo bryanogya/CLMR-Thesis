@@ -1,0 +1,15 @@
+{
+  "status": "W8C2A_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w8c",
+  "baseline_commit": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "baseline_backup_sha256": "F6144DA3D76E88BFBC8C56AB38CBBE238629432B9DC5F77D3162F0D70B65CE36",
+  "final_bab1_sha256": "BAE0EFD6281BD386C7FAC3742DC692A015A65DCAD67761EA1B5C8E210936A72F",
+  "coverage": {"substantive_paragraphs": 21, "paragraph_reviews": 21, "paragraph_coverage_percent": 100.0, "unchanged_paragraphs": 19, "revised_paragraphs": 2, "literature_dependent_claims": 14, "claim_classifications": 14, "claim_classification_percent": 100.0, "citation_occurrences": 14, "citation_mappings": 14, "citation_mapping_percent": 100.0, "terminology_entries": 12},
+  "external_literature_verification": {"full_text_verified_claims": 0, "partially_supported_claims": 14, "coverage_percent": 0.0, "status": "W9.1_REQUIRED"},
+  "manuscript_changes": ["Inserted missing LaTeX spacing before Direct Lyapunov Method.", "Qualified two research benefits as potential outcomes."],
+  "preservation": {"official_title": true, "research_questions": true, "research_objectives": true, "controller_equations": true, "controller_gains": true, "simulation_results": true, "protected_files": true},
+  "validation": {"backup_hash_match": true, "unified_diff_against_backup": true, "json_valid": true, "csv_registers_created": true, "git_diff_check": true, "automated_latex_compilation": false, "new_simulations": 0, "new_pybullet_clients": 0, "new_statistical_tests": 0, "controller_retuning": 0},
+  "remaining_user_decisions": ["Approve W9.1 full-text bibliography verification plan if desired."],
+  "remaining_dependencies": ["Full-text verification of literature claims in W9.1.", "Cross-chapter terminology consolidation in W8C.2E.", "Manual LaTeX compilation after review."],
+  "output_directory": "Template_Skripsi/writing_evidence/W8C.2A/"
+}

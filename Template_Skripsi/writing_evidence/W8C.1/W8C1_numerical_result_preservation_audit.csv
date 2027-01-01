@@ -1,0 +1,9 @@
+metric,value,status
+valid executions,240,PRESERVED
+paired initial conditions,120,PRESERVED
+DLM gains,"0.350; 3.400; 6.500",PRESERVED
+BSC gains,"0.350; 0.6036928768687413; 3.1887074930959405",PRESERVED
+geometric avoidance,"DLM 112/120; BSC 115/120",PRESERVED
+planar overlap,13,PRESERVED
+position Wilcoxon p,0.4522823605,PRESERVED
+precision settling time,undefined for all 240,PRESERVED

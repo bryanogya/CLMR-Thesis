@@ -1,0 +1,31 @@
+diff --git a/Template_Skripsi/writing_evidence/W8C.2B/W8C2B_original_chapter2_backup.tex b/Template_Skripsi/mainmatter/bab2.tex
+index 72c72c8..20e96c1 100644
+--- a/Template_Skripsi/writing_evidence/W8C.2B/W8C2B_original_chapter2_backup.tex
++++ b/Template_Skripsi/mainmatter/bab2.tex
+@@ -32,7 +32,7 @@ Beberapa penelitian terdahulu menjadi acuan dalam penyusunan penelitian ini. Pen
+ 	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+ 	\\ \hline
+ 	
+-	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm. melalui validasi simulasi numerik.
++	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+ 	\\ \hline
+ 	
+ 	% 3. RELEVAN: Fokus ke ArUco + EKF
+@@ -48,7 +48,7 @@ Beberapa penelitian terdahulu menjadi acuan dalam penyusunan penelitian ini. Pen
+ 	\\ \hline
+ 	
+ 	% Referensi Lokalisasi
+-	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan koniguasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
++	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+ 	\\ \hline
+ 	
+ \end{longtable}
+@@ -477,7 +477,7 @@ yang didefinisikan sebagai selisih antara \textit{state} kedua $x_2$ dan kontrol
+ 
+ Dalam perkembangannya, metode BSC telah banyak diimplementasikan dan dimodifikasi untuk berbagai skenario manuver navigasi robot. Penerapan BSC pada model kinematik dan dinamik robot nonholonomik telah dilakukan dengan mengoptimasi parameter menggunakan GA \parencite{Hassani2020}. Parameter optimal $k_1 = 6,58$, $k_2 = 2,09$, dan $k_3 = 1,3$ mampu meminimalkan \textit{error} postur pada lintasan sinusoidal, elipsoidal, dan sirkular hingga konvergen ke nol. Pendekatan ini efektif untuk \textit{trajectory tracking} dengan proses penalaan parameter berbasis optimasi \parencite{Hassani2020}. Namun, metode ini memerlukan proses optimasi tambahan yang meningkatkan kompleksitas komputasi dan tidak secara spesifik menargetkan akurasi posisi akhir pada manuver parkir statis. Aspek yang belum dibahas dari penelitian tersebut adalah kebutuhan terhadap metode yang mampu secara langsung menargetkan titik akhir tanpa ketergantungan pada optimasi heuristik. Oleh karena itu, penelitian ini memilih pendekatan \textit{point stabilization} berbasis Lyapunov untuk menyederhanakan struktur kontrol dan menekankan presisi pose akhir.
+ 
+-Selain itu, beberapa penelitian terbaru juga terus mencoba mengembangkan BSC guna menutupi kelemahan inherennya terhadap gangguan eksternal di dunia nyata. Algoritma adaptif \textit{Double Q-backstepping} yang diintegrasikan dengan \textit{reinforcement learning} telah diusulkan untuk meningkatkan kemampuan adaptasi BSC pada berbagai manuver lintasan \textit{mobile robot} \parencite{He2023}. Di sisi lain, penggabungan metode \textit{backstepping} dengan \textit{sliding mode control} (SMC) juga dikembangkan untuk mempercepat waktu konvergensi \textit{error} pelacakan lintasan \parencite{Zhang2024}. Meskipun modifikasi mutakhir tersebut berhasil meningkatkan performa adaptasi sistem, arsitektur kontrolnya menjadi sangat rumit. Pada kasus manuver presisi di ruang terbatas, seperti sistem parkir otomatis untuk CLMR, penerapan kontrol prediktif yang berlapis semacam itu berpotensi memberikan beban komputasi yang tidak efisien pada mikrokontroler. Hal ini semakin memperkuat urgensi penggunaan DLM yang secara analitik lebih elegan dan difokuskan pada konvergensi asimtotik stabil menuju satu titik target statis.
++Selain itu, beberapa penelitian terbaru juga terus mencoba mengembangkan BSC untuk meningkatkan ketahanannya terhadap gangguan eksternal di dunia nyata. Algoritma adaptif \textit{Double Q-backstepping} yang diintegrasikan dengan \textit{reinforcement learning} telah diusulkan untuk meningkatkan kemampuan adaptasi BSC pada berbagai manuver lintasan \textit{mobile robot} \parencite{He2023}. Di sisi lain, penggabungan metode \textit{backstepping} dengan \textit{sliding mode control} (SMC) juga dikembangkan untuk mempercepat waktu konvergensi \textit{error} pelacakan lintasan \parencite{Zhang2024}. Meskipun modifikasi mutakhir tersebut berhasil meningkatkan performa adaptasi sistem, arsitektur kontrolnya menjadi lebih kompleks. Pada penelitian ini, kompleksitas tersebut diperlakukan sebagai pertimbangan metodologis; beban komputasi relatif dan efisiensi mikrokontroler tidak diukur sebagai variabel pembanding. Oleh karena itu, pemilihan DLM didasarkan pada kesesuaian formulasi dengan tujuan \textit{point stabilization}, bukan pada klaim keunggulan komputasi.
+ 
+ Pada penelitian ini, formulasi BSC diterapkan pada error polar yang sama dengan DLM. Variabel bantu yang digunakan adalah
+ \begin{equation}

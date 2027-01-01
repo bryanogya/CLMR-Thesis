@@ -1,0 +1,21 @@
+{
+  "phase": "W8C.2E.2",
+  "status": "W8C2E2_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "mre_implementation": "corrected and synthetically validated",
+  "rmse_implementation": "corrected and synthetically validated",
+  "opencv_rms_handling": "renamed, validated, and serialized separately",
+  "metadata_schema": "version 2.0 for future runs; old production metadata preserved",
+  "offline_method": "Method B fixed-intrinsic reconstruction",
+  "offline_results": {"valid_images": 50, "total_points": 2700, "mre_px": 0.22642292156824415, "rmse_px": 0.6351692537533118, "legacy_px": 0.04277139531449478},
+  "manuscript_consistency": "Chapters II and III corrected; Chapter IV unchanged",
+  "synthetic_tests": {"passed": 10, "invalid_input_cases_passed": 4},
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "camera_sessions": 0,
+  "new_calibration_images": 0,
+  "full_intrinsic_recalibrations": 0,
+  "homography_recalculations": 0,
+  "automated_latex_compilations": 0,
+  "remaining_limitations": ["Method B is not an exact replay because original rvecs/tvecs and detected points were not saved", "Some historical table cells remain source-linked rather than independently field-verified", "External literature full-text verification remains open", "Actual research completion date remains undetermined", "Skripsi_main.pdf has an external working-tree modification and was preserved unchanged by this phase"],
+  "next_step": "Wait for user review; do not begin W9 automatically."
+}

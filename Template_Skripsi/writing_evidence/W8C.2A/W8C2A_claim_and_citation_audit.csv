@@ -1,0 +1,15 @@
+claim_id,paragraph_id,source_location,claim_summary,citation_key,required_evidence,verification_status,correction_or_followup
+CH1-C001,CH1-P001,bab1.tex:5,"mobile robots are important in modern logistics and manufacturing",Lin2023,source full text and scope,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C002,CH1-P001,bab1.tex:5,"pose inaccuracy can increase maneuver time and infrastructure contact risk",Zotou2024;Hong2024,source full text and context,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C003,CH1-P001,bab1.tex:5,"final position and orientation are relevant parking evaluation quantities",Schumann2025,source full text and application,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C004,CH1-P002,bab1.tex:7,"NMPC trajectory tracking can achieve small lateral and orientation errors",Chenn2024,source full text and metric definition,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C005,CH1-P002,bab1.tex:7,"parking research can combine trajectory optimization and multiple sensors",Duong2025,source full text and method scope,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C006,CH1-P003,bab1.tex:9,"point stabilization reduces pose error under model assumptions",Wu2025,source full text and assumptions,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C007,CH1-P003,bab1.tex:9,"BSC uses recursive virtual-control construction",Dumitrascu2011;Rabbani2021,source full text and formulation,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C008,CH1-P003,bab1.tex:9,"BSC has been used for trajectory tracking",Hassani2020,source full text and application,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C009,CH1-P004,bab1.tex:11,"direct Lyapunov control can be formulated from a Lyapunov candidate",Li2024,source full text and equations,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C010,CH1-P004,bab1.tex:11,"Lyapunov control has been applied to WMR point stabilization and tracking",Petrov2025,source full text and proof scope,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C011,CH1-P004,bab1.tex:11,"reported convergence times and angular response values",Wu2025,source full text and exact table/figure,PARTIAL_SUPPORT_VERIFIED,verify exact values W9.1
+CH1-C012,CH1-P005,bab1.tex:13,"indoor GPS can be inaccurate due to signal attenuation and multipath",Stefanoni2025,source full text and indoor conditions,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+CH1-C013,CH1-P005,bab1.tex:13,"indoor GPS experiment reported large directional errors",He2017,source full text and measurement context,PARTIAL_SUPPORT_VERIFIED,verify exact values W9.1
+CH1-C014,CH1-P005,bab1.tex:13,"ArUco can provide visual pose estimation",Wiech2019,source full text and experimental setup,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1

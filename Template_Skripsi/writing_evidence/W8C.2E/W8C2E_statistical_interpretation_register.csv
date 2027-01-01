@@ -1,0 +1,10 @@
+metric,chapter,analysis_family,sample_or_pairing,method,effect_direction,raw_p,holm_p,confidence_interval,interpretation,status
+final position error,IV,original primary,120 paired,prespecified pooled paired analysis,DLM minus BSC,0.054234,0.108468,see final primary table,pooling does not reject at 0.05; stratified result differs,SOURCE_LINKED
+final position error,IV,sensitivity,120 paired,Wilcoxon signed-rank,DLM minus BSC,0.452282,,see sensitivity table,nonparametric sensitivity is nonsignificant,SOURCE_LINKED
+final orientation error,IV,original primary,120 paired,pooled paired analysis,DLM minus BSC,see source,see source,see source,retain authoritative interpretation,SOURCE_LINKED
+maximum lateral deviation,IV,original primary,120 paired,pooled paired analysis,DLM minus BSC,see source,see source,see source,lower is favorable to DLM if supported,SOURCE_LINKED
+maximum longitudinal acceleration,IV,original primary,120 paired,pooled paired analysis,DLM minus BSC,see source,see source,see source,no universal advantage claimed,SOURCE_LINKED
+path-length ratio,IV,original primary,120 paired,pooled paired analysis,larger thesis-aligned ratio favorable,see source,see source,see source,definition lineage remains dependent,SOURCE_LINKED
+combined pose settling time,IV,supplementary primary,120 paired,stratified paired analysis,lower is favorable,see source,Holm in source,see source,acceptance-based metric only,SOURCE_LINKED
+minimum sampled clearance,IV,supplementary primary,120 paired,stratified paired analysis,larger is favorable,see source,Holm in source,see source,sampled planar measure,SOURCE_LINKED
+sampled obstacle avoidance,IV,supplementary primary,120 paired,exact paired binary analysis,positive DLM difference favorable,see source,Holm in source,see source,not continuous physical safety,SOURCE_LINKED

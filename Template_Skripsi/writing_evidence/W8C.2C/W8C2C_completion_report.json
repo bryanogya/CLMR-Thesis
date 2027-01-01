@@ -1,0 +1,74 @@
+{
+  "phase": "W8C.2C",
+  "status": "W8C2C_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w8c",
+  "commit_before": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "chapter": "Template_Skripsi/mainmatter/bab3.tex",
+  "paragraph_inventory": {
+    "basis": "substantive prose/list source-line units, as documented in the register",
+    "total": 236,
+    "reviewed": 236,
+    "coverage_percent": 100.0,
+    "unchanged": 233,
+    "revised": 3
+  },
+  "equation_inventory": {
+    "total": 15,
+    "reviewed": 15,
+    "coverage_percent": 100.0,
+    "modified": 0
+  },
+  "other_review_counts": {
+    "methodological_procedures": 15,
+    "quantitative_parameters": 31,
+    "architecture_dataflow_connections": 12,
+    "table_figure_diagram_objects": 11,
+    "terminology_entries": 23,
+    "literature_dependent_claims": 0,
+    "citation_occurrences": 0
+  },
+  "corrections": [
+    {"source": "Kemduian", "replacement": "Kemudian", "type": "spelling"},
+    {"source": "variabelk", "replacement": "variabel", "type": "word boundary"},
+    {"source": "benar benar", "replacement": "benar-benar", "type": "Indonesian hyphenation"}
+  ],
+  "scientific_preservation": {
+    "equations_changed": false,
+    "configuration_values_changed": false,
+    "results_changed": false,
+    "architecture_diagram_changed": false,
+    "simulation_evidence_changed": false,
+    "physical_claims_added": false
+  },
+  "validation": {
+    "backup_sha256_verified": true,
+    "csv_files_parsed": true,
+    "json_files_parsed": true,
+    "labels_checked": 49,
+    "duplicate_labels": 0,
+    "git_diff_check": "passed",
+    "unified_diff": "generated against the byte-identical W8C.2C backup; one non-ASCII whitespace rendering requires normalized comparison",
+    "latex_compilation": "not run",
+    "manual_latex_compilation_required": true
+  },
+  "limitations_and_open_items": [
+    "The software-architecture diagram label PWM (v, delta) is potentially semantically ambiguous and requires user approval before a substantive diagram edit.",
+    "Physical calibration, marker offset, marker-loss handling, communication behavior, actuator calibration, and hardware performance remain unverified.",
+    "Chapter III contains no citation commands; external literature verification is therefore not applicable to citation occurrences in this chapter, but unsupported claims should be reviewed during cross-chapter audit.",
+    "The prose inventory is source-line based rather than a reconstruction of prose blocks split by LaTeX line breaks."
+  ],
+  "protected_scope": {
+    "new_simulations": 0,
+    "new_pybullet_clients": 0,
+    "new_hardware_experiments": 0,
+    "new_statistical_tests": 0,
+    "controller_retuning": 0,
+    "automated_latex_compilations": 0,
+    "unauthorized_files_modified": 0
+  },
+  "next_stage": {
+    "W8C2D_started": false,
+    "ready_for_user_approval": true,
+    "manual_review_required": true
+  }
+}

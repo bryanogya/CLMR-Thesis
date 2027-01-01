@@ -1,0 +1,6 @@
+unit_id,unit_type,source_location,opening_or_identifier,review_status,notes
+CH3-S001,paragraph_or_item,chapter3.tex:1-145,Chapter III semantic unit 1-145,REVIEWED,145 substantive units: 90 prose paragraphs and 55 substantive list items
+CH3-S002,section_heading,chapter3.tex:4, Waktu dan tempat penelitian,EXCLUDED_FROM_PROSE_COUNT,structural heading
+CH3-S003,equation_environment,chapter3.tex:multiple,15 equation environments,REVIEWED,tracked separately
+CH3-S004,table_figure_diagram,chapter3.tex:multiple,11 objects,REVIEWED,tracked separately
+CH3-S005,physical_line_register,W8C2C,236 line units,RECONCILED,not used as semantic paragraph count

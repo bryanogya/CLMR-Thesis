@@ -1,0 +1,31 @@
+diff --git a/Template_Skripsi/writing_evidence/W8C.2C/W8C2C_original_chapter3_backup.tex b/Template_Skripsi/mainmatter/bab3.tex
+index 3fff895..0c43ec8 100644
+--- a/Template_Skripsi/writing_evidence/W8C.2C/W8C2C_original_chapter3_backup.tex
++++ b/Template_Skripsi/mainmatter/bab3.tex
+@@ -399,7 +399,7 @@ Setelah kamera terkalibrasi, proses estimasi pose dilakukan menggunakan \textit{
+ 
+ Secara rinci, algoritma bekerja melalui langkah-langkah berikut:
+ \begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*]
+-	\item Pra-pemrosesan \\Frame citra diambil dari kamera global dalam format RGB. Kemduian citra dikonversi menjadi \textit{grayscale} untuk mengurangi kompleksitas komputasi. Setelah itu diterapkan \textit{adaptive thresholding} untuk menghasilkan citra biner sehingga area dengan kontras tinggi, yang berpotensi sebagai \textit{marker}, dapat dipisahkan dari latar belakang.
++	\item Pra-pemrosesan \\Frame citra diambil dari kamera global dalam format RGB. Kemudian citra dikonversi menjadi \textit{grayscale} untuk mengurangi kompleksitas komputasi. Setelah itu diterapkan \textit{adaptive thresholding} untuk menghasilkan citra biner sehingga area dengan kontras tinggi, yang berpotensi sebagai \textit{marker}, dapat dipisahkan dari latar belakang.
+ 	\item Ekstraksi Kontur \\Pada citra biner, sistem melakukan pencarian kontur menggunakan algoritma deteksi kontur. Setiap kontur yang ditemukan dianalisis bentuknya, kemudian dipilih kontur yang memiliki empat titik sudut sehingga membentuk kandidat \textit{quadrilateral}.
+ 	\item Identifikasi ID \\Setiap kandidat \textit{marker} kemudian diproyeksikan ke bentuk persegi dan pola bit di dalamnya dibaca. Pola biner tersebut dibandingkan dengan \textit{dictionary} ArUco yang telah ditentukan untuk memvalidasi ID \textit{marker} sekaligus menentukan orientasi awal \textit{marker}.
+ 	\item Estimasi Pose 3D \\Setelah marker teridentifikasi, sistem menghitung hubungan geometris antara kamera dan marker menggunakan fungsi \texttt{solvePnP}. Proses ini menghasilkan vektor rotasi ($\mathbf{r}_{vec}$) dan vektor translasi ($\mathbf{t}_{vec}$) yang merepresentasikan posisi serta orientasi marker terhadap sistem koordinat kamera.
+@@ -444,7 +444,7 @@ Definisi $\beta$ di sini diambil agar konsisten dengan prinsip geometri $\theta
+ 
+ Untuk menyederhanakan proses penurunan matematis tanpa mengurangi keumuman, kerangka koordinat referensi diasumsikan telah ditransformasikan sehingga target berada pada titik $(0,0)$ dengan orientasi nol. Dengan asumsi target bersifat statis ($\dot{x}_g = 0, \dot{y}_g = 0$), dapat menurunkan persamaan \textit{Error Dynamics}.
+ 
+-Dengan menurunkan variabelk \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \ref{eq:transformasi_polar} terhadap waktu ($t$) dan mensubstitusikan model kinematika robot ($\dot{x} = v\cos\theta, \dot{y} = v\sin\theta, \dot{\theta} = \omega$), diperoleh:
++Dengan menurunkan variabel \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \ref{eq:transformasi_polar} terhadap waktu ($t$) dan mensubstitusikan model kinematika robot ($\dot{x} = v\cos\theta, \dot{y} = v\sin\theta, \dot{\theta} = \omega$), diperoleh:
+ 
+ \begin{equation} \label{eq:error_dynamics}
+ 	\begin{bmatrix} 
+@@ -642,7 +642,7 @@ besaran yang berbeda.
+ 		\delta_{target}, & \text{lainnya}
+ 	\end{cases}
+ \end{equation}
+-di mana $\delta_{cmd}$ adalah sudut kemudi yang benar benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
++di mana $\delta_{cmd}$ adalah sudut kemudi yang benar-benar dikirim ke aktuator robot setelah melalui proses pembatasan. $\mathrm{sat}(\cdot)$ merupakan fungsi \textit{saturation} yang membatasi nilai masukan agar tetap berada dalam rentang $[-\delta_{max}, \delta_{max}]$. Nilai akhir $\delta_{cmd}$ (dalam radian) dikonversi menjadi sinyal PWM servo, sedangkan $v$ dikonversi menjadi PWM motor DC.
+ 
+ \subsubsection{Kalibrasi Sudut Kemudi}
+ Pada simulasi, pemetaan sudut kemudi tidak digantikan oleh persamaan Ackermann ideal. Antarmuka menggunakan titik akhir sudut yang diturunkan dari geometri CAD, melakukan inversi numerik terhadap kelengkungan efektif roda, kemudian menerapkan batas virtual dan batas sendi URDF. Kalibrasi sudut kemudi terhadap aktuator fisik merupakan pekerjaan validasi eksperimental tersendiri dan belum dianggap selesai dalam penelitian ini.

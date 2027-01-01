@@ -1,0 +1,8 @@
+source_key,topic,authors_or_metadata,venue_or_url,access_status,claims_supported,verification_status,next_action
+Wiech2019,ArUco overhead localization,existing bibliography,existing bibliography entry,limited,overhead pose methodology,PARTIAL_SUPPORT_VERIFIED,verify original publication in W9.1
+GarridoJurado2014,ArUco marker,existing bibliography,existing bibliography entry,limited,marker definition, BIBLIOGRAPHIC_METADATA_ONLY,verify full text W9.1
+Ma2019,Ackermann geometry,existing bibliography,existing bibliography entry,limited,ideal steering geometry,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+Kang2025,Ackermann geometry,existing bibliography,existing bibliography entry,limited,ICR and steering relation,PARTIAL_SUPPORT_VERIFIED,verify full text W9.1
+Wu2025,point stabilization,existing bibliography,existing bibliography entry,limited,Lyapunov point stabilization,PARTIAL_SUPPORT_VERIFIED,verify scope W9.1
+PyBullet,physics platform,no new key,official documentation not inserted,not audited,platform capability,SOURCE_UNAVAILABLE,obtain official citation W9.1
+statistics,paired analysis,no new key,internal evidence,available,implemented analysis,NOT_APPLICABLE,retain internal provenance

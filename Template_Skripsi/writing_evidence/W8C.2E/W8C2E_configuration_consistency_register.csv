@@ -1,0 +1,34 @@
+config_id,parameter,value,unit,manuscript_locations,authoritative_source,status,notes
+C001,wheelbase,0.269991,m,bab2:100;bab3:95,URDF/CAD frozen configuration,VERIFIED,nominal 0.27 m distinguished
+C002,wheel radius,0.0340,m,bab3:95,URDF frozen configuration,VERIFIED,CAD-derived
+C003,front track width,0.213921,m,bab3:95,URDF frozen configuration,VERIFIED,not overall width
+C004,rear track width,0.203849,m,bab3:95,URDF frozen configuration,VERIFIED,not overall width
+C005,virtual steering limit,26.6864,deg,bab2:146;bab4:120,configuration snapshot,VERIFIED,virtual bicycle
+C006,mechanical joint limit,30,deg,bab3:95,URDF/configuration,VERIFIED,distinct from virtual limit
+C007,physics timestep,1/240,s,bab3:130,configuration snapshot,VERIFIED,physics integration
+C008,controller period,0.1,s,bab3:130;bab4:350,configuration snapshot,VERIFIED,controller sampling
+C009,max linear speed,0.25,m/s,bab3:130,configuration snapshot,VERIFIED,command limit
+C010,DLM k_rho,0.350,,bab2:450;bab4:214,Phase 8I frozen baseline,VERIFIED,
+C011,DLM k_alpha,3.400,,bab2:450;bab4:214,Phase 8I frozen baseline,VERIFIED,
+C012,DLM k_beta,6.500,,bab2:450;bab4:214,Phase 8I frozen baseline,VERIFIED,
+C013,BSC k_rho,0.350,,bab2:620;bab4:230,Phase 8I frozen baseline,VERIFIED,
+C014,BSC k_beta,0.6036928768687413,,bab2:620;bab4:230,Phase 8I frozen baseline,VERIFIED,
+C015,BSC k_z,3.1887074930959405,,bab2:620;bab4:230,Phase 8I frozen baseline,VERIFIED,
+C016,Goal 1,(1.25 0.95 pi/2),m rad,bab4:300,Phase 8I frozen baseline,VERIFIED,
+C017,Goal 2,(1.25 1.10 pi/2),m rad,bab4:301,Phase 8I frozen baseline,VERIFIED,
+C018,transition radius,0.15,m,bab4:330,configuration snapshot,VERIFIED,
+C019,precision position tolerance,0.01,m,bab4:350,configuration snapshot,VERIFIED,not thesis acceptance
+C020,pose acceptance position,0.10,m,bab1:limitation;bab4:350,configuration snapshot,VERIFIED,inclusive threshold
+C021,orientation tolerance,5,deg,bab1:limitation;bab4:350,configuration snapshot,VERIFIED,wrapped absolute error
+C022,confirmation duration,1.0,s,bab4:360,configuration snapshot,VERIFIED,discrete observations
+C023,holding duration,2.0,s,bab4:365,configuration snapshot,VERIFIED,post termination observation
+C024,active timeout,30,s,bab4:350,configuration snapshot,VERIFIED,active maneuver only
+C025,scenario groups,12,,bab3:420;bab4:450,final accounting,VERIFIED,
+C026,trials per group,10,,bab3:420;bab4:450,final accounting,VERIFIED,paired
+C027,paired trials,120,,bab3:420;bab4:450,final accounting,VERIFIED,
+C028,valid executions,240,,bab4:450,final accounting,VERIFIED,
+C029,position perturbation,+/-0.05,m,bab3:430,Phase 9A.2 configuration,VERIFIED,accepted samples conditioned by feasibility
+C030,orientation perturbation,+/-5,deg,bab3:430,Phase 9A.2 configuration,VERIFIED,
+C031,random generator,PCG64,,bab3:430,Phase 9A configuration,VERIFIED,
+C032,random seed,42,,bab3:430,Phase 9A configuration,VERIFIED,
+C033,path ratio,S_ideal/S_actual,,bab2:681;bab4:680,final methodology,REQUIRES_USER_DECISION,historical inverse field lineage

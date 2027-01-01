@@ -1,0 +1,8 @@
+dependency,class,status,blocking_scope
+manual LaTeX compilation,source verification limitation,open,required before final integration
+Markdown-to-bab4.tex integration,W9 integration dependency,open,does not block academic review
+final figure production,W9 integration dependency,open,does not block evidence closure
+full-text citation verification,W9.1 source verification limitation,open,does not block qualified prose
+physical ArUco accuracy,physical experimental dependency,open,blocks physical validation only
+marker-loss handling,physical experimental dependency,open,blocks physical validation only
+actuator calibration,physical experimental dependency,open,blocks physical validation only

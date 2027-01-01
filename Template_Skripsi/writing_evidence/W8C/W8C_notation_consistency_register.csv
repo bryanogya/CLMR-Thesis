@@ -1,0 +1,9 @@
+item,status,evidence
+rear-axle reference,consistent,Chapter II and III plus Bab IV draft
+global arena frame,consistent,Chapter III and Bab IV
+local robot frame,consistent,Chapter II definitions
+orientation error,absolute wrapped error,Chapter II and W8B reconciliation
+path ratio,thesis-aligned S_ideal/S_actual,Chapter II and W8B.2 dependency
+lateral metric,maximum lateral deviation,approved W8A.1 decision
+precision settling time,0.01 m position-only definition,undefined observations retained
+supplementary settling time,0.10 m and 5 degree combined acceptance,reported separately

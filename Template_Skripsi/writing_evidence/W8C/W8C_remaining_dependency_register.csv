@@ -1,0 +1,8 @@
+dependency,class,status,owner
+Markdown-to-bab4.tex integration,W9 integration dependency,pending,user/W9
+bibliography completeness,W9 integration dependency,pending,user/W9
+figure production,W9 integration dependency,pending,user/W9
+physical ArUco accuracy,physical experimental dependency,open,user
+marker-loss handling,physical experimental dependency,open,user
+actuator calibration,physical experimental dependency,open,user
+manual LaTeX compilation,source verification limitation,required,user

@@ -1,0 +1,8 @@
+notation,status,source
+rho alpha beta,consistent,Chapter II and IV
+rear-axle midpoint,consistent,Chapter II-III and IV
+global arena frame,consistent,Chapter III and IV
+e_p and e_theta,consistent,Chapter II-IV
+R_L=S_ideal/S_actual,consistent,Chapter II and W8B.2
+A_lat,consistent as maximum lateral deviation,approved W8A.1
+precision settling time,consistent and undefined results retained,W8B.3/W8B.4

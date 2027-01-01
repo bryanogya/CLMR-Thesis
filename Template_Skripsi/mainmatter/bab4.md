@@ -90,7 +90,7 @@ Nilai `force` untuk joint rotasi dinyatakan sebagai batas torsi kendali dalam sa
 
 Pada setiap interval, keadaan robot dibaca pada titik tengah gandar belakang, kesalahan pose terhadap target aktif dihitung, dan pengendali menghasilkan kecepatan longitudinal serta kemudi virtual. Kemudi virtual dipetakan menjadi sudut roda kiri dan kanan, kecepatan roda belakang dihitung, kemudian perintah aktuator diterapkan. Setelah langkah fisika selesai, keadaan aktual, perintah, saturasi, dan informasi kontak dicatat. DLM dan BSC menggunakan model simulasi, antarmuka keadaan, pemetaan aktuator, dan format evaluasi yang sama.
 
-State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera dan marker ArUco. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, ketidakpastian lokalisasi, atau kehilangan marker pada sistem fisik. Pada naskah final, uraian mengenai PyBullet perlu dilengkapi rujukan platform; kunci bibliografi yang terverifikasi belum ditemukan pada berkas bibliografi proyek yang diaudit.
+State feedback diperoleh langsung dari keadaan benda tegar yang tersedia di PyBullet. Hal ini berbeda dari sistem lokalisasi fisik yang direncanakan menggunakan kamera dan marker ArUco. Hasil simulasi tidak menguji kesalahan deteksi kamera, kalibrasi kamera, ketidakpastian lokalisasi, atau kehilangan marker pada sistem fisik. Rujukan platform PyBullet masih perlu ditambahkan setelah kunci bibliografi terverifikasi tersedia; tidak ada kunci yang dapat diverifikasi pada berkas bibliografi proyek yang diaudit.
 
 #### Validasi Model Simulasi
 
@@ -158,7 +158,7 @@ Pencarian numerik dilakukan dari coarse ke fine. Ruang Cartesian coarse memiliki
 
 Angka tersebut membedakan kandidat, catatan evaluasi kandidat-skenario, dan simulasi baru. Tahap extended menambahkan offset nominal $10^\circ$, $15^\circ$, dan $45^\circ$ pada sisi kiri dan kanan. Penyaring gain positif adalah penyaring ruang pencarian, bukan bukti kestabilan sistem terbatas.
 
-Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, deviasi lateral maksimum, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot. Nama field historis pada evaluator dipertahankan hanya untuk traceability dan tidak mengubah interpretasi metrik sebagai deviasi geometris.
+Kandidat dirangking secara leksikografis dengan urutan: integrasi valid, jumlah tabrakan tak terduga, jumlah keberhasilan parkir secara menurun, galat pose ternormalisasi, saturasi kemudi, deviasi lateral maksimum, percepatan longitudinal, percepatan sudut, jerk, rasio lintasan, lalu identitas kandidat. Jadi, metode ini bukan optimasi multiobjektif berbobot. Nama field historis pada evaluator dipertahankan hanya untuk pelacakan sumber dan tidak mengubah interpretasi metrik sebagai deviasi geometris.
 
 \begin{equation}
 J_{\mathrm{pose}}=\frac{1}{n}\sum_{i=1}^{n}\left(\frac{e_{p,i}}{\varepsilon_{p,\mathrm{tuning}}}+\frac{|e_{\theta,i}|}{\varepsilon_{\theta,\mathrm{tuning}}}\right),
@@ -262,13 +262,13 @@ k_{\rho,B}=0{,}350,
 \label{eq:gain_bsc_final}
 \end{equation}
 
-Kedua pengendali memiliki polinom lokal $P(s)=s^2+3{,}4s+0{,}79625$ dengan pole sudut $s_1=-3{,}146979613$ dan $s_2=-0{,}253020387$, serta pole radial $s_\rho=-0{,}350$. Frekuensi naturalnya $\omega_n=0{,}892328415$ rad/s dan rasio redamannya $\zeta=1{,}905128170$. Interpretasi overdamped berlaku hanya pada model sudut linear orde dua; hal tersebut tidak meniadakan osilasi pada lintasan nonlinear terbatas. Dengan demikian, pencocokan polinom berarti pencocokan eigenvalue lokal, bukan kesamaan matriks keadaan, koordinat keadaan, respons transien, atau perintah aktuator.
+Kedua pengendali memiliki polinom lokal $P(s)=s^2+3{,}4s+0{,}79625$ dengan pole sudut $s_1=-3{,}146979613$ dan $s_2=-0{,}253020387$, serta pole radial $s_\rho=-0{,}350$. Frekuensi naturalnya $\omega_n=0{,}892328415$ rad/s dan rasio redamannya $\zeta=1{,}905128170$. Interpretasi overdamped berlaku hanya pada model sudut linear orde dua; hasil ini tidak meniadakan perbedaan lintasan nonlinear terbatas.
 
 > **Placeholder Gambar 4.6.** Perbandingan lokasi pole lokal DLM dan BSC pada bidang kompleks. `\label{fig:pole_matching_dlm_bsc}`. Sumber: `pole_comparison.csv` dan `pole_locations.png`; gambar historis tersedia.
 
 ##### Batas interpretasi *pole matching*
 
-*Pole matching* menghasilkan eigenvalue yang sama pada model galat linear lokal kedua pengendali berdasarkan asumsi model ideal tanpa saturasi. Hal tersebut tidak menyamakan matriks keadaan, koordinat keadaan, respons transien, dinamika nonlinear, perintah aktuator, atau perilaku konvergensi global. DLM dan BSC tetap berbeda pada struktur nonlinear, variabel bantu, pemetaan aktuator, kendala nonholonomik, dan perpindahan waypoint. BSC juga tidak dioptimasi nonlinear secara independen setelah pencocokan, sehingga pemilihan solusi berpotensi dipengaruhi oleh gain DLM yang telah ditetapkan.
+*Pole matching* menyamakan eigenvalue model galat linear lokal berdasarkan asumsi ideal tanpa saturasi. Kesimpulan ini tidak menyatakan kesamaan dinamika nonlinear, respons transien, perintah aktuator, atau konvergensi global. BSC juga tidak dioptimasi nonlinear secara independen setelah pencocokan, sehingga pemilihan solusinya tetap dipengaruhi oleh gain DLM yang telah ditetapkan.
 
 ### 4.2.3 Validasi Strategi Parkir Otomatis
 
@@ -365,7 +365,7 @@ dengan $e_{p,\mathrm{batas}}=0{,}10$ m untuk S1--S3 dan $e_{p,\mathrm{batas}}=0{
 
 ##### Implementasi strategi akhir
 
-Accounting tersebut harus dibaca sebagai beberapa lapisan bukti. Analisis offline lintasan historis tidak menambah peluncuran. Penyaringan strategi dinamik mencatat 36 peluncuran aktual untuk 24 catatan unik, termasuk pengulangan yang tidak mewakili kondisi awal baru. Batch validasi akhir pertama mencatat 24 peluncuran infrastruktur yang gagal sebelum menghasilkan lintasan dinamik akibat kesalahan serialisasi; catatan ini tidak diklasifikasikan sebagai kegagalan pengendali. Pemulihan berikutnya menghasilkan 24 catatan unik melalui 2 catatan pilot yang diimpor dan 22 peluncuran baru. Catatan tersebut kemudian dikemas sebagai baseline nominal akhir.
+Pemisahan tersebut membedakan bukti analisis offline dari eksekusi dinamik. Penyaringan strategi mencatat 36 peluncuran untuk 24 catatan unik, sedangkan satu batch validasi infrastruktur gagal sebelum menghasilkan lintasan dan tidak diklasifikasikan sebagai kegagalan pengendali. Validasi nominal akhir menghasilkan 24 catatan; pengulangan yang tercatat tidak dianggap sebagai kondisi awal baru.
 
 Secara formal, untuk sampel ke-$k$ pada fase Goal 2 digunakan
 
@@ -376,19 +376,19 @@ e_\theta(k)&=\left|\operatorname{wrap}_{(-\pi,\pi]}(\theta_2-\theta_k)\right|.
 
 Kondisi penerimaan tesis adalah $A_k=[e_p(k)\leq0{,}10\ \mathrm{m}]\land[e_\theta(k)\leq5^\circ]$, sedangkan kondisi presisi adalah $P_k=[e_p(k)\leq0{,}01\ \mathrm{m}]\land[e_\theta(k)\leq5^\circ]$. Keduanya hanya dievaluasi setelah Goal 2 aktif. Jika $A_k$ benar, timestamp awal episode disimpan; konfirmasi berhasil ketika $t_k-t_{\mathrm{awal}}\geq1{,}0$ s tanpa pelanggaran. Jika $A_k$ salah, timestamp tersebut dihapus dan episode dimulai kembali pada sampel penerimaan berikutnya. Terminal latch kemudian memerintahkan kecepatan roda belakang nol, mempertahankan kemudi terakhir, dan menonaktifkan pengendali selama interval hold.
 
-Pada konfigurasi akhir, Goal 2 harus aktif sebelum penghentian. Penghentian dipicu apabila kriteria presisi terpenuhi atau kondisi penerimaan tesis—galat posisi tidak lebih dari $0{,}10$ m dan galat orientasi tidak lebih dari $5^\circ$—telah dipenuhi secara berkelanjutan selama 1,0 s. Penghitung konfirmasi diatur ulang jika salah satu syarat dilanggar. Setelah pemicu terjadi, keadaan penghentian dikunci, kecepatan roda belakang diperintahkan nol, perintah kemudi terakhir dipertahankan, dan pengendali tidak diaktifkan kembali.
+Kondisi tersebut merangkum logika strategi akhir: Goal 2 harus aktif, lalu penghentian dipicu oleh kriteria presisi atau konfirmasi penerimaan tesis selama 1,0 s. Setelah pemicu, keadaan terminal dikunci dan pengendali tidak diaktifkan kembali.
 
 Robot tetap disimulasikan selama 2,0 s setelah pemicu. Dengan periode pengendali 0,1 s, interval ini diamati melalui 20 sampel hold pada catatan akhir. Interval hold merupakan observasi setelah pemicu dan tidak diperlakukan sebagai bagian dari anggaran manuver aktif 30 s. Pose dan kecepatan tetap diukur selama hold; perintah nol tidak berarti bahwa kecepatan terukur langsung menjadi nol. Karena itu, penerimaan akhir dan penerimaan berkelanjutan selama hold dilaporkan secara terpisah. Klasifikasi keadaan diam yang tersedia pada catatan akhir hanya menyatakan bahwa keadaan telah diukur, bukan bahwa ambang stasioner tervalidasi telah dipenuhi; oleh sebab itu, periode hold tidak digunakan untuk menyatakan kestabilan fisik asimtotik.
 
 Secara diskrit, jika $A_k$ menyatakan kondisi penerimaan simultan pada pengamatan ke-$k$, maka konfirmasi dilakukan ketika seluruh sampel dalam episode tetap memenuhi $A_k=1$ dan $t_k-t_{\mathrm{awal}}\geq1{,}0$ s. Kondisi ini menjamin konsistensi pada sampel pengendali yang tercatat, bukan setiap saat kontinu di antara dua sampel. Durasi konfirmasi ini berbeda dari settling time, yang dihitung offline sebagai waktu pertama dengan pemenuhan berkelanjutan sampai akhir observasi. Jika batas waktu aktif 30 s tercapai tanpa pemicu yang sah, manuver diklasifikasikan sebagai timeout dan lintasan lengkap tetap dipertahankan; timeout tidak otomatis dianggap sebagai terminal hold yang berhasil.
 
-Durasi konfirmasi dihitung dari timestamp aktual, bukan dari jumlah sampel secara langsung. Dengan demikian, durasi 1,0 s pada periode 0,1 s biasanya mencakup sampel pada awal episode dan sampel ketika selisih waktu telah mencapai 1,0 s. Durasi ini bukan settling-time metric; settling time mengevaluasi keberlanjutan penerimaan sampai akhir observasi. Interval hold 2,0 s dimulai setelah terminal latch dan tidak diperlakukan sebagai keberhasilan timeout.
+Durasi konfirmasi dihitung dari timestamp aktual, bukan dari jumlah sampel secara langsung. Interval hold 2,0 s dimulai setelah terminal latch dan tidak diperlakukan sebagai keberhasilan timeout.
 
 #### Hasil Pengujian Kondisi Awal Nominal
 
 ##### Konfigurasi skenario nominal
 
-Validasi nominal menggunakan enam offset orientasi, yaitu $0^\circ$, $10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$, pada sisi kiri dan kanan. Posisi awal nominal sisi kiri adalah $(0{,}25,0{,}15)$ m, sedangkan sisi kanan adalah $(2{,}25,0{,}15)$ m. Orientasi awal mengikuti konvensi fisik robot pada kerangka arena; tanda orientasi sisi kanan tidak diganti menggunakan konvensi historis yang berbeda. Dengan demikian, terdapat 12 skenario untuk masing-masing pengendali dan 24 eksekusi pada validasi nominal akhir.
+Validasi nominal menggunakan enam offset orientasi, yaitu $0^\circ$, $10^\circ$, $15^\circ$, $30^\circ$, $45^\circ$, dan $60^\circ$, pada sisi kiri dan kanan. Posisi awal nominal sisi kiri adalah $(0{,}25,0{,}15)$ m, sedangkan sisi kanan adalah $(2{,}25,0{,}15)$ m. Orientasi awal mengikuti konvensi fisik robot pada kerangka arena; tanda orientasi sisi kanan tidak diubah menggunakan konvensi lain. Dengan demikian, terdapat 12 skenario untuk masing-masing pengendali dan 24 eksekusi pada validasi nominal akhir.
 
 **Tabel 4.11. Kondisi awal nominal dan target aktif**
 `\label{tab:kondisi_awal_nominal}`
@@ -426,13 +426,13 @@ Nilai pada Tabel 4.12 adalah galat pose akhir terhadap Goal 2 yang diukur dari t
 
 ##### Analisis lintasan dan kesimpulan validasi
 
-Lintasan nominal memperlihatkan urutan gerak menuju Goal 1, perpindahan berbasis jarak menuju Goal 2, konfirmasi penerimaan, dan hold setelah penghentian. Perpindahan tercatat pada sekitar 7,2–7,4 s pada lintasan nominal, sedangkan pemicu terminal terjadi sekitar 11,2–11,9 s untuk DLM dan 11,3–11,5 s untuk BSC, bergantung pada skenario. Offset $45^\circ$ dan $60^\circ$ tetap menunjukkan kebutuhan pengendalian kemudi yang lebih besar, tetapi konfigurasi akhir berhasil memenuhi kriteria pose tesis pada seluruh 24 catatan nominal.
+Lintasan nominal memperlihatkan urutan gerak menuju Goal 1, perpindahan berbasis jarak menuju Goal 2, konfirmasi penerimaan, dan hold setelah penghentian. Perpindahan tercatat pada sekitar 7,2–7,4 s pada lintasan nominal, sedangkan pemicu terminal terjadi sekitar 11,2–11,9 s untuk DLM dan 11,3–11,5 s untuk BSC, bergantung pada skenario. Offset $45^\circ$ dan $60^\circ$ digunakan sebagai kondisi awal dengan perbedaan orientasi yang lebih besar; tanpa ringkasan kuantitatif steering yang terpisah, hasil ini tidak digunakan untuk menyimpulkan bahwa kebutuhan kemudi selalu lebih besar. Konfigurasi akhir memenuhi kriteria pose tesis pada seluruh 24 catatan nominal.
 
 > **Placeholder Gambar 4.7.** Arena dan strategi parkir dua target, termasuk Goal 1, Goal 2, dan arah perpindahan. `\label{fig:strategi_dua_target}`. Sumber: konfigurasi akhir dan geometri arena; gambar baru belum dibuat.
 
 > **Placeholder Gambar 4.8.** Diagram keadaan strategi parkir, meliputi pendekatan ke Goal 1, pendekatan ke Goal 2, konfirmasi, dan penghentian dengan hold. `\label{fig:state_machine_strategi_parkir}`. Sumber: implementasi runner dan konfigurasi S2; gambar konseptual belum dibuat.
 
-> **Placeholder Gambar 4.9.** Contoh galat posisi dan orientasi selama konfirmasi serta hold. `\label{fig:konfirmasi_hold_nominal}`. Sumber: log lintasan frozen baseline; visualisasi historis tersedia pada artefak validasi.
+> **Placeholder Gambar 4.9.** Contoh galat posisi dan orientasi selama konfirmasi serta hold. `\label{fig:konfirmasi_hold_nominal}`. Sumber: log lintasan konfigurasi akhir; visualisasi historis tersedia pada artefak validasi.
 
 > **Placeholder Gambar 4.10.** Lintasan nominal representatif untuk offset $0^\circ$, $45^\circ$, dan $60^\circ$ pada sisi kiri dan kanan. `\label{fig:lintasan_nominal_strategi}`. Sumber: catatan lintasan validasi akhir dan plot historis; gambar baru belum dibuat.
 
@@ -477,7 +477,7 @@ Urutan pengambilan menggunakan generator PCG64 dengan seed 42. Keadaan generator
 
 ##### Penyaringan kelayakan geometris
 
-Tidak semua proposal awal dapat digunakan karena sebagian posisi menempatkan geometri pendukung roda di luar batas lantai atau beririsan dengan obstacle fisik yang diperiksa pada prosedur Phase 9A.2. Kriteria yang diterapkan memeriksa proyeksi horizontal keempat geometri collision roda terhadap batas lantai arena dan menolak overlap obstacle sesuai geometri yang disetujui. Overhang chassis non-roda tidak otomatis menjadi alasan penolakan. Tidak ada margin keselamatan tambahan yang diperkenalkan dalam kriteria tersebut.
+Tidak semua proposal awal dapat digunakan karena sebagian posisi menempatkan geometri pendukung roda di luar batas lantai atau beririsan dengan obstacle fisik. Kriteria yang diterapkan memeriksa proyeksi horizontal keempat geometri collision roda terhadap batas lantai arena dan menolak overlap obstacle sesuai geometri yang disetujui. Overhang chassis non-roda tidak otomatis menjadi alasan penolakan. Tidak ada margin keselamatan tambahan yang diperkenalkan dalam kriteria tersebut.
 
 **Tabel 4.14. Accounting rejection sampling**
 `\label{tab:rejection_sampling_monte_carlo}`
@@ -517,15 +517,15 @@ Perbedaan antara 241 peluncuran historis dan 240 catatan valid berasal dari satu
 
 Konfigurasi fisika, robot, arena, target, periode controller, batas kecepatan, batas kemudi, strategi penghentian, dan definisi evaluasi sama dengan konfigurasi akhir pada Subbagian 4.2.1--4.2.3. Gain DLM dan BSC juga tidak diubah pada tahap ini. Rincian konfigurasi dan persamaan pengendali telah dijelaskan pada subbagian sebelumnya sehingga tidak diulang seluruhnya di sini.
 
-> **Placeholder Gambar 4.11.** Sebaran 120 kondisi awal acak yang diterima pada arena, dibedakan menurut sisi dan offset nominal. `\label{fig:sebaran_kondisi_awal_monte_carlo}`. Sumber: manifest kondisi awal Phase 9A.2; gambar berasal dari data aktual dan dapat dibuat secara offline.
+> **Placeholder Gambar 4.11.** Sebaran 120 kondisi awal acak yang diterima pada arena, dibedakan menurut sisi dan offset nominal. `\label{fig:sebaran_kondisi_awal_monte_carlo}`. Sumber: manifest kondisi awal Monte Carlo; gambar berasal dari data aktual dan dapat dibuat secara offline.
 
-> **Placeholder Gambar 4.12.** Distribusi $\Delta x$, $\Delta y$, dan $\Delta\theta$ sebelum dan sesudah penyaringan kelayakan. `\label{fig:distribusi_perturbasi_monte_carlo}`. Sumber: manifest proposal dan audit distribusi Phase 9A.2; gambar belum ditempel.
+> **Placeholder Gambar 4.12.** Distribusi $\Delta x$, $\Delta y$, dan $\Delta\theta$ sebelum dan sesudah penyaringan kelayakan. `\label{fig:distribusi_perturbasi_monte_carlo}`. Sumber: manifest proposal dan audit distribusi Monte Carlo; gambar belum ditempel.
 
 #### Hasil Simulasi DLM
 
 ##### Verifikasi dataset dan lintasan
 
-Dataset DLM berisi 120 eksekusi, yaitu sepuluh catatan pada masing-masing dari 12 kelompok skenario. Seluruh catatan memiliki integrasi valid, penerimaan pose akhir, dan penerimaan berkelanjutan selama hold. Penerimaan pose DLM adalah 120/120. Hasil tersebut adalah penerimaan pose berdasarkan toleransi tesis, bukan bukti bahwa seluruh footprint selalu berada di dalam slot atau bahwa lintasan bebas dari overlap geometris planar pada setiap saat.
+Dataset DLM berisi 120 eksekusi, yaitu sepuluh catatan pada masing-masing dari 12 kelompok skenario. Seluruh catatan memiliki integrasi valid, penerimaan pose akhir, dan penerimaan berkelanjutan selama periode penahanan terminal. Penerimaan pose DLM adalah 120/120. Hasil tersebut adalah penerimaan pose berdasarkan toleransi tesis, bukan bukti bahwa seluruh footprint selalu berada di dalam slot atau bahwa lintasan bebas dari overlap geometris planar pada setiap saat.
 
 Lintasan DLM bergerak menuju Goal 1, berpindah ke Goal 2 berdasarkan jarak, lalu menjalani konfirmasi dan hold. Variasi lintasan dalam kelompok berasal dari variasi pose awal yang diterima. Pada kelompok offset besar, variasi posisi dan orientasi awal tetap berada dalam batas proposal yang ditetapkan, tetapi kesimpulan W5 dibatasi pada domain tersebut dan tidak digeneralisasi ke kondisi awal arbitrer.
 
@@ -547,7 +547,7 @@ $^\ast$Metrik supplementary dengan toleransi penerimaan tesis 0,10 m dan 5 deraj
 
 Ringkasan per kelompok menunjukkan bahwa setiap kelompok memiliki sepuluh catatan dan seluruhnya memenuhi penerimaan pose. Keberhasilan geometris gabungan lebih rendah pada beberapa kelompok offset $60^\circ$, yaitu 4/10 pada LEFT_60 dan 8/10 pada RIGHT_60. Hasil geometris ini tidak menggantikan pose acceptance dan dibahas sebagai evaluasi supplementary.
 
-> **Placeholder Gambar 4.13.** Overlay lintasan DLM menurut kelompok offset dengan skala sumbu-$x$ dan sumbu-$y$ yang sama. `\label{fig:lintasan_dlm_monte_carlo}`. Sumber: trajectory CSV Phase 9B.2; gambar turunan data aktual dan belum ditempel.
+> **Placeholder Gambar 4.13.** Overlay lintasan DLM menurut kelompok offset dengan skala sumbu-$x$ dan sumbu-$y$ yang sama. `\label{fig:lintasan_dlm_monte_carlo}`. Sumber: catatan lintasan Monte Carlo; gambar turunan data aktual dan belum ditempel.
 
 > **Placeholder Gambar 4.14.** Distribusi galat posisi dan orientasi akhir DLM pada 120 eksekusi. `\label{fig:distribusi_pose_dlm_monte_carlo}`. Sumber: final Monte Carlo metrics; gambar turunan data aktual dan belum ditempel.
 
@@ -555,7 +555,7 @@ Ringkasan per kelompok menunjukkan bahwa setiap kelompok memiliki sepuluh catata
 
 ##### Verifikasi dataset dan lintasan
 
-Dataset BSC juga berisi 120 eksekusi dan berpasangan lengkap dengan dataset DLM. Seluruh eksekusi BSC memiliki integrasi valid, hold lengkap, penerimaan pose akhir, dan penerimaan berkelanjutan. Penerimaan pose BSC adalah 120/120. Penggunaan skala dan kelompok skenario yang sama penting agar visualisasi BSC tidak memperoleh perlakuan yang lebih menguntungkan daripada DLM.
+Dataset BSC juga berisi 120 eksekusi dan berpasangan lengkap dengan dataset DLM. Seluruh eksekusi BSC memiliki integrasi valid, hold lengkap, penerimaan pose akhir, dan penerimaan berkelanjutan. Penerimaan pose BSC adalah 120/120. Penggunaan skala dan kelompok skenario yang sama penting agar perbandingan BSC tidak memperoleh perlakuan yang lebih menguntungkan daripada DLM.
 
 Lintasan BSC mengikuti urutan target dan aturan transisi yang sama. Perbedaan lintasan yang teramati merupakan keluaran dari struktur pengendali BSC pada konfigurasi gain yang telah ditetapkan, bukan akibat penggunaan kondisi awal, arena, atau kriteria evaluasi yang berbeda. W5 hanya melaporkan statistik deskriptif; penilaian komparatif formal ditunda ke subseksi berikutnya.
 
@@ -585,9 +585,9 @@ Pada tingkat kelompok, seluruh kelompok BSC memiliki sepuluh penerimaan pose. Ke
 | DLM | 120/120 | 120/120 | 120/120 | 112/120 | 8 |
 | BSC | 120/120 | 120/120 | 120/120 | 115/120 | 5 |
 
-Tiga belas eksekusi memiliki overlap planar positif dalam evaluasi geometris, seluruhnya bukan bukti langsung adanya tabrakan fisik. Catatan collision simulator historis menunjukkan nol unexpected physical collision event. Perbedaan antara pose acceptance, containment footprint, sampled obstacle avoidance, dan collision simulator dipertahankan karena masing-masing menggunakan objek evaluasi yang berbeda. Analisis statistik dan interpretasi komparatif atas metrik tersebut tidak dilakukan dalam W5.
+Tiga belas eksekusi memiliki overlap planar positif dalam evaluasi geometris, seluruhnya bukan bukti langsung adanya tabrakan fisik. Catatan simulator menunjukkan nol unexpected physical collision event. Perbedaan antara pose acceptance, containment footprint, sampled obstacle avoidance, dan collision simulator dipertahankan karena masing-masing menggunakan objek evaluasi yang berbeda; analisis statistik dan interpretasi komparatifnya disajikan pada subbagian berikutnya.
 
-> **Placeholder Gambar 4.15.** Overlay lintasan BSC menurut kelompok offset dengan skala spasial yang identik dengan Gambar 4.13. `\label{fig:lintasan_bsc_monte_carlo}`. Sumber: trajectory CSV Phase 9B.2; gambar turunan data aktual dan belum ditempel.
+> **Placeholder Gambar 4.15.** Overlay lintasan BSC menurut kelompok offset dengan skala spasial yang identik dengan Gambar 4.13. `\label{fig:lintasan_bsc_monte_carlo}`. Sumber: catatan lintasan Monte Carlo; gambar turunan data aktual dan belum ditempel.
 
 > **Placeholder Gambar 4.16.** Distribusi galat posisi dan orientasi akhir BSC pada 120 eksekusi. `\label{fig:distribusi_pose_bsc_monte_carlo}`. Sumber: final Monte Carlo metrics; gambar turunan data aktual dan belum ditempel.
 
@@ -638,7 +638,7 @@ Galat posisi akhir dihitung terhadap Goal 2 dari titik tengah gandar belakang. R
 
 Paired t-test pooled menghasilkan $p=0{,}054234$, sedangkan nilai Holm pada keluarga primer adalah $p=0{,}108468$. Dengan demikian, analisis primer tidak menolak hipotesis nol pada taraf 5%. Hasil ini tidak menyatakan bahwa kedua controller ekuivalen. Analisis paired berstrata berbobot sama menghasilkan perbedaan titik yang sama, $p=0{,}015608$, dan IK 95% $[-0{,}000772;-0{,}000088]$ m; setelah koreksi Holm yang terpisah untuk keluarga sensitivitas lima metrik, nilainya $p_{\mathrm{Holm}}=0{,}031216$. IK bootstrap berstrata adalah $[-0{,}000742;-0{,}000123]$ m. Perbedaan indikasi tersebut berasal dari estimator ketidakpastian pooled parametrik, analisis berstrata, dan bootstrap yang berbeda, bukan dari perubahan data.
 
-Verifikasi Wilcoxon menggunakan 120 perbedaan galat posisi berpresisi float64. Tidak terdapat perbedaan nol (120 nonzero), sehingga seluruh pasangan diberi peringkat berdasarkan nilai absolut dengan peringkat rata-rata untuk ties; tidak ada pembulatan tambahan. Konvensi nol adalah `zero_method="wilcox"`, hipotesis alternatif dua sisi, koreksi kontinuitas tidak digunakan, dan interpretasi location-shift memerlukan asumsi simetri. Pada SciPy 1.16.2, metode aktual `method="auto"`/aproksimasi asimtotik memberikan $p=0{,}4522823605$, yang dibulatkan menjadi $0{,}452282$ pada pelaporan. Nilai tersebut adalah hasil uji signed-rank, bukan uji kesamaan rata-rata. Perbedaan angka historis yang berdekatan harus ditelusuri ke presisi tampilan atau metode yang diminta; untuk galat posisi, artefak Phase 9C--9D.4 konsisten pada nilai di atas. Berbeda dari kasus percepatan longitudinal, tidak ada nol atau ties yang membuat metode eksak menjadi tidak berlaku pada dataset galat posisi; konvensi metode tetap dicatat agar reproduksinya eksplisit.
+Verifikasi Wilcoxon menggunakan 120 perbedaan galat posisi berpresisi float64. Tidak terdapat perbedaan nol (120 nonzero), sehingga seluruh pasangan diberi peringkat berdasarkan nilai absolut dengan peringkat rata-rata untuk ties; tidak ada pembulatan tambahan. Konvensi nol adalah `zero_method="wilcox"`, hipotesis alternatif dua sisi, koreksi kontinuitas tidak digunakan, dan interpretasi location-shift memerlukan asumsi simetri. Pada SciPy 1.16.2, metode aktual `method="auto"`/aproksimasi asimtotik memberikan $p=0{,}4522823605$, yang dibulatkan menjadi $0{,}452282$ pada pelaporan. Nilai tersebut adalah hasil uji signed-rank, bukan uji kesamaan rata-rata. Perbedaan angka yang berdekatan dapat berasal dari presisi tampilan atau metode yang digunakan; artefak evaluasi akhir konsisten pada nilai di atas. Konvensi metode tetap dicatat agar reproduksinya eksplisit.
 
 Besarnya perbedaan sekitar 0,43 mm jauh lebih kecil daripada toleransi penerimaan posisi 0,10 m. Namun, tanpa margin engineering yang ditetapkan sebelumnya dan tanpa sistem lokalisasi fisik yang tervalidasi, hasil ini tidak dapat digunakan untuk menyatakan penting atau tidak pentingnya perbedaan pada robot nyata.
 
@@ -744,7 +744,7 @@ Konsentrasi overlap pada nominal $60^\circ$ merupakan temuan yang diamati, bukan
 
 #### Karakteristik Kinerja DLM dan BSC
 
-Secara teoritis, kedua controller menggunakan error polar $\rho$, $\alpha$, dan $\beta$, dengan hukum kecepatan radial yang sama pada konfigurasi final. BSC menambahkan error bantu $z$ sesuai formulasi backstepping, sedangkan DLM menggunakan koreksi nonlinear yang berbeda. Pole matching menyamakan polinom karakteristik lokal pada asumsi error sudut kecil, $\rho>0$, model kinematik ideal yang belum tersaturasi, dan pendekatan lokal menuju target. Kesamaan pole tersebut hanya menyamakan eigenvalue model lokal. Ia tidak menyamakan matriks keadaan, eigenvector, medan vektor nonlinear, respons transien, steering command, perilaku saturasi, atau lintasan global.
+Secara teoritis, kedua controller menggunakan error polar $\rho$, $\alpha$, dan $\beta$, dengan hukum kecepatan radial yang sama pada konfigurasi final. BSC menambahkan error bantu $z$, sedangkan DLM menggunakan koreksi nonlinear yang berbeda. Karena itu, hasil *pole matching* yang telah dijelaskan sebelumnya dipahami sebagai kesamaan eigenvalue lokal pada model ideal, bukan sebagai kesamaan matriks, respons transien, perintah kemudi, perilaku saturasi, atau lintasan global.
 
 Temuan DLM berupa deviasi lateral rata-rata yang lebih kecil dan rasio panjang lintasan yang lebih tinggi harus dipahami sebagai karakteristik pada konfigurasi serta distribusi kondisi awal yang diuji. Rasio lintasan menggunakan $S_{ideal}/S_{actual}$ dan bukan ukuran energi atau efisiensi mekanis. Di sisi lain, BSC menghasilkan galat orientasi rata-rata dan minimum clearance rata-rata yang lebih baik. BSC juga memiliki jumlah sampled geometric avoidance yang lebih tinggi, tetapi perbedaan binary tersebut tidak signifikan menurut exact McNemar. Data ini mendukung adanya trade-off deskriptif antara beberapa aspek manuver, bukan Pareto-optimality atau keunggulan universal.
 
@@ -773,7 +773,7 @@ Domain eksperimen terbatas pada satu konfigurasi robot, satu arena, satu slot, s
 
 Keterbatasan statistik meliputi ukuran sampel terbatas, komposisi strata tetap, sensitivitas galat posisi terhadap estimator pooled dan berstrata, serta tidak adanya margin equivalence dan minimum practically important difference yang ditentukan sebelumnya. Temuan nonsignificant tidak dibaca sebagai bukti kesamaan. Sebaliknya, temuan signifikan juga tidak otomatis berarti penting secara rekayasa.
 
-Metrik settling time posisi-only dengan toleransi presisi $0{,}01$ m tidak terdefinisi pada seluruh 240 eksekusi. Metrik tambahan menggunakan toleransi penerimaan tesis, observasi diskret 0,1 s, dan holding period terbatas. Karena itu, hasil tersebut tidak memberikan jaminan persistence kontinu atau settling time pada horizon tak hingga. Perbedaan antara definisi Bab 2 dan metrik tambahan perlu direkonsiliasi pada tahap penyempurnaan metodologi.
+Metrik settling time posisi-only dengan toleransi presisi $0{,}01$ m tidak terdefinisi pada seluruh 240 eksekusi. Metrik tambahan menggunakan toleransi penerimaan tesis, observasi diskret 0,1 s, dan holding period terbatas. Karena itu, hasil tersebut tidak memberikan jaminan persistence kontinu atau settling time pada horizon tak hingga. Perbedaan antara definisi Bab 2 dan metrik tambahan merupakan keterbatasan metodologis yang perlu dipertahankan dalam interpretasi.
 
 Evaluasi geometri harus dibedakan dari pose acceptance. Final footprint containment dan sustained hold containment, sampled planar obstacle avoidance, minimum clearance, serta physical collision event simulator bukan metrik yang sama. Tiga belas eksekusi dengan overlap planar positif merupakan temuan berbasis sampel dan proyeksi dua dimensi; temuan tersebut tidak diklasifikasikan sebagai 13 tabrakan fisik. Demikian pula, nol event collision simulator tidak membuktikan gerak bebas collision secara kontinu.
 
@@ -781,7 +781,7 @@ Terakhir, analisis ini tidak memperluas bukti stabilitas ideal menjadi klaim glo
 
 > **Placeholder Gambar 4.20.** Tren combined pose settling time dan minimum clearance menurut kelompok offset nominal untuk DLM dan BSC. `\label{fig:tren_skenario_w7}`. Sumber: `final_scenario_summary.csv`; belum ditempel.
 
-> **Placeholder Gambar 4.21.** Lintasan berpasangan DLM dan BSC pada kondisi awal representatif dengan pemilihan median, offset menengah, dan kasus overlap besar-offset. `\label{fig:lintasan_berpasangan_w7}`. Sumber: trajectory CSV Phase 9B.2; belum ditempel.
+> **Placeholder Gambar 4.21.** Lintasan berpasangan DLM dan BSC pada kondisi awal representatif dengan pemilihan median, offset menengah, dan kasus overlap besar-offset. `\label{fig:lintasan_berpasangan_w7}`. Sumber: catatan lintasan Monte Carlo; belum ditempel.
 
 > **Placeholder Gambar 4.22.** Evolusi error polar pada trial berpasangan terpilih. `\label{fig:error_polar_w7}`. Sumber: authoritative trajectory logs; ketersediaan sinyal perlu diverifikasi saat penggambaran.
 
@@ -789,5 +789,5 @@ Terakhir, analisis ini tidak memperluas bukti stabilitas ideal menjadi klaim glo
 
 > **Placeholder Gambar 4.24.** Contoh overlap planar positif pada kelompok nominal $60^\circ$ dengan batas region dan footprint yang terverifikasi. `\label{fig:overlap_planar_w7}`. Sumber: geometric per-sample evidence; bukan bukti collision fisik.
 
-Pembahasan ini mendukung kesimpulan terbatas bahwa kedua hukum kontrol dapat dibandingkan pada plant dan strategi parkir yang sama, serta menghasilkan perbedaan karakteristik yang terukur pada domain kondisi awal feasible. Pembahasan ini belum menyelesaikan validasi localization, validasi robot fisik, atau generalisasi terhadap pose awal di luar domain pengujian. Kesimpulan tersebut menjadi batas interpretasi hasil simulasi dan bukan kesimpulan akhir penelitian.
+Pembahasan ini mendukung kesimpulan terbatas bahwa kedua hukum kontrol dapat dibandingkan pada plant dan strategi parkir yang sama, serta menghasilkan perbedaan karakteristik yang terukur pada domain kondisi awal feasible. Pembahasan ini belum menyelesaikan validasi lokalisasi, validasi robot fisik, atau generalisasi terhadap pose awal di luar domain pengujian. Kesimpulan tersebut menjadi batas interpretasi hasil simulasi dan bukan kesimpulan akhir penelitian.
 

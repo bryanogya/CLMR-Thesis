@@ -1,0 +1,8 @@
+trace_id,research_question_or_objective,chapter1_basis,chapter2_basis,chapter3_method,chapter4_evidence,status,limitation
+R001,Develop automatic parking system,bab1.tex research objective,bicycle model and controllers,bab3 simulation workflow,bab4 4.2.1-4.2.3,FULLY_SUPPORTED,physical validation remains pending
+R002,Implement point stabilization,bab1.tex point stabilization objective,bab2 polar error and control law,bab3 controller interface,bab4 nominal validation,FULLY_SUPPORTED,defined arena and gains
+R003,Compare DLM and BSC,bab1.tex comparison objective,bab2 DLM/BSC and pole matching,bab3 paired evaluation,bab4 4.2.4-4.2.6,FULLY_SUPPORTED,simulation comparison only
+R004,Assess final pose accuracy,bab1 acceptance objective,bab2 error definitions,bab3 acceptance evaluator,bab4 pose metrics,FULLY_SUPPORTED,sampled measurements
+R005,Assess maneuver quality,bab1 performance objective,bab2 deviation acceleration jerk path ratio,bab3 metric definitions,bab4 comparative metrics,FULLY_SUPPORTED,no direct oscillation metric
+R006,Validate physical implementation,bab1 planned experiment,bab2 localization assumptions,bab3 physical protocol,not available,PARTIALLY_SUPPORTED,ArUco and hardware validation pending
+R007,Ensure geometric parking safety,bab1 parking motivation,bab2 geometric definitions,bab3 geometry evaluator,bab4 supplementary geometry,PARTIALLY_SUPPORTED,planar sampled overlap not physical collision

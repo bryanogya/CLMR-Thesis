@@ -1,0 +1,11 @@
+source_class,source,authority,use
+manuscript,mainmatter/bab1.tex,current committed manuscript,language and scope
+manuscript,mainmatter/bab2.tex,current committed manuscript,mathematical foundations and metrics
+manuscript,mainmatter/bab3.tex,current committed manuscript,methodology and physical architecture
+draft,mainmatter/bab4.md,working simulation-results draft,results presentation
+evidence,writing_evidence/W8B.1-R,accepted recovery reconciliation,mathematical boundary
+evidence,writing_evidence/W8B.2,accepted methodology reconciliation,methodology boundary
+evidence,writing_evidence/W8B.3,accepted results reconciliation,numerical and interpretation boundary
+evidence,writing_evidence/W8B.4.1,targeted substantive reconciliation,scope and terminology boundary
+simulation,results/phase9/final_evaluation_closure/run_20261231_114219,authoritative final evaluation,verified results only
+planned,physical ArUco experiment,planned not completed,not used as measured evidence

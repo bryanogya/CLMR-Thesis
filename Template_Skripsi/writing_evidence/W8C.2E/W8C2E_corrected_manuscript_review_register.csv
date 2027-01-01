@@ -1,0 +1,5 @@
+chapter,inventory_basis,identified_units,reviewed_units,unchanged_or_preserved,revised,coverage,status,limitation
+I,semantic paragraph inventory,W8C2A CH1-P001..P021,21,19,2,100%,individual review complete
+II,prose/list inventory plus equations,W8C2B inventory,123 prose;53 equations;33 symbols,122 prose;53 equations;33 symbols,1 targeted;0 equations,100%,MRE decision remains open
+III,line-based source inventory,W8C2C source-line register,236,236,0,100% of line units,not semantically equivalent to paragraph count
+IV,semantic prose/list inventory,W8C2D corrected register,163,155,8,100%,internal IDs in preserved placeholders need W9 production review

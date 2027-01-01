@@ -1,0 +1,3 @@
+question_id,question_location,question_summary,objective_id,objective_location,methodology_evidence,coverage,status
+RQ1,bab1.tex:21,"design and build automatic CLMR parking control with point stabilization and ArUco",OBJ1,bab1.tex:27,"Bab II controller formulation; Bab III implementation; Bab IV validation",covered,verified_preserved
+RQ2,bab1.tex:22,"analyze final-pose accuracy and maneuver stability",OBJ2,bab1.tex:28,"Bab III metrics; Bab IV nominal and Monte Carlo evaluation",covered,verified_preserved

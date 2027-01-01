@@ -1,0 +1,12 @@
+diff --git a/Template_Skripsi/mainmatter/bab2.tex b/Template_Skripsi/mainmatter/bab2.tex
+--- a/Template_Skripsi/mainmatter/bab2.tex
++++ b/Template_Skripsi/mainmatter/bab2.tex
+@@
+-MRE = \frac{1}{N} \sum_i \sum_j \|p_{ij}-\hat p_{ij}\|^2
++MRE = \frac{1}{M} \sum_{i=1}^{M} \frac{\|\mathbf p_i-\hat{\mathbf p}_i\|_2}{n_i}
+diff --git a/Template_Skripsi/mainmatter/bab3.tex b/Template_Skripsi/mainmatter/bab3.tex
+--- a/Template_Skripsi/mainmatter/bab3.tex
++++ b/Template_Skripsi/mainmatter/bab3.tex
+@@
+-Penelitian akan dilakukan selama sepuluh bulan yang dimulai pada September 2025 hingga Juni 2026 ...
++Penelitian dimulai pada September 2025 ... Jadwal kerja awal disusun untuk periode September 2025 hingga Juni 2026; tanggal penyelesaian aktual penelitian belum ditetapkan.

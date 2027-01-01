@@ -1,0 +1,32 @@
+parameter_id,name,manuscript_value,unit,source_location,category,authoritative_value,verification_status,limitation
+CH3-Q001,nominal robot length,45,cm,bab3.tex:92,nominal design,0.45 m,verified,not physical measurement
+CH3-Q002,nominal robot width,24,cm,bab3.tex:92,nominal design,0.24 m,verified,not physical measurement
+CH3-Q003,nominal robot height,13,cm,bab3.tex:92,nominal design,0.13 m,verified,not physical measurement
+CH3-Q004,marker size,15 x 15,cm,bab3.tex:92,planned physical specification,15 x 15 cm,documented,physical print verification pending
+CH3-Q005,wheelbase,0.2699910138,m,bab3.tex:145,URDF-derived simulation,0.2699910138 m,verified,not physical measurement
+CH3-Q006,front track width,0.2139211486,m,bab3.tex:145,CAD/URDF-derived geometry,0.2139211486 m,verified,not physical measurement
+CH3-Q007,rear track width,0.2038489394,m,bab3.tex:145,CAD/URDF-derived geometry,0.2038489394 m,verified,not physical measurement
+CH3-Q008,kingpin spacing,0.1794219978,m,bab3.tex:145,CAD/URDF-derived geometry,0.1794219978 m,verified,not physical measurement
+CH3-Q009,wheel radius,0.034,m,bab3.tex:145,URDF-derived simulation,0.034 m,verified,not physical measurement
+CH3-Q010,virtual steering limit,26.6864,degree,bab3.tex:145,simulation configuration,26.6864 deg,verified,not mechanical limit
+CH3-Q011,URDF steering limit,plus/minus 30,degree,bab3.tex:145,URDF configuration,plus/minus 30 deg,verified,not physical calibration
+CH3-Q012,controller sampling period,0.1,s,bab3.tex:810,simulation configuration,0.1 s,verified,simulation only
+CH3-Q013,transition radius,0.15,m,bab3.tex:810,simulation configuration,0.15 m,verified,simulation only
+CH3-Q014,precision position threshold,0.01,m,bab3.tex:880,termination configuration,0.01 m,verified,historical precision criterion
+CH3-Q015,acceptance position threshold,0.10,m,bab3.tex:880,termination configuration,0.10 m,verified,inclusive thesis acceptance
+CH3-Q016,orientation threshold,5,degree,bab3.tex:880,termination configuration,5 deg,verified,inclusive thesis acceptance
+CH3-Q017,confirmation duration,1.0,s,bab3.tex:880,termination configuration,1.0 s,verified,sampled confirmation
+CH3-Q018,hold duration,2.0,s,bab3.tex:881,termination configuration,2.0 s,verified,post-terminal observation
+CH3-Q019,active timeout,30,s,bab3.tex:881,termination configuration,30 s,verified,timeout is not success
+CH3-Q020,Monte Carlo position perturbation,plus/minus 0.05,m,bab3.tex:909,Monte Carlo configuration,plus/minus 0.05 m,verified,feasibility conditioned
+CH3-Q021,Monte Carlo orientation perturbation,plus/minus 5,degree,bab3.tex:909,Monte Carlo configuration,plus/minus 5 deg,verified,feasibility conditioned
+CH3-Q022,scenario groups,12,count,bab3.tex:909,Monte Carlo design,12,verified,simulation design only
+CH3-Q023,paired trials per group,10,count,bab3.tex:909,Monte Carlo design,10,verified,simulation design only
+CH3-Q024,valid executions,240,count,bab3.tex:909,Monte Carlo result accounting,240,verified,not a physical sample
+CH3-Q025,DLM radial gain,0.350,dimensionless,bab3.tex:601,frozen controller,0.350,verified,simulation configuration
+CH3-Q026,DLM heading gain,3.400,dimensionless,bab3.tex:601,frozen controller,3.400,verified,simulation configuration
+CH3-Q027,DLM orientation gain,6.500,dimensionless,bab3.tex:601,frozen controller,6.500,verified,simulation configuration
+CH3-Q028,BSC radial gain,0.350,dimensionless,bab3.tex:601,frozen controller,0.350,verified,simulation configuration
+CH3-Q029,BSC beta gain,0.6036928768687413,dimensionless,bab3.tex:601,frozen controller,0.6036928768687413,verified,simulation configuration
+CH3-Q030,BSC z gain,3.1887074930959405,dimensionless,bab3.tex:601,frozen controller,3.1887074930959405,verified,simulation configuration
+CH3-Q031,marker dictionary,DICT_4X4_50,identifier,bab3.tex:320,physical architecture plan,DICT_4X4_50,documented,physical detection validation pending

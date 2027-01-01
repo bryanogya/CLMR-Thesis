@@ -1,0 +1,12 @@
+dependency_id,dependency,scope,status,blocks_academic_refinement,required_evidence
+P001,camera intrinsic and extrinsic calibration,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,calibration records
+P002,ArUco pose accuracy,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,measured position and orientation error
+P003,marker loss handling,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,defined and tested recovery behavior
+P004,marker-to-rear-axle transform,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,measured mounting geometry
+P005,steering actuator calibration,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,command-to-angle characterization
+P006,rear drive calibration,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,command-to-speed characterization
+P007,communication reliability,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,latency and packet-loss records
+P008,mechanical steering behavior,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,hardware inspection and test
+P009,physical parking performance,physical system,PHYSICAL_VALIDATION_REQUIRED,NO,repeatable experimental trials
+P010,simulation-to-physical transfer,validation,PHYSICAL_VALIDATION_REQUIRED,NO,matched simulation and hardware evidence
+P011,continuous-time collision avoidance,geometric safety,PHYSICAL_VALIDATION_REQUIRED,NO,continuous sensing or conservative proof

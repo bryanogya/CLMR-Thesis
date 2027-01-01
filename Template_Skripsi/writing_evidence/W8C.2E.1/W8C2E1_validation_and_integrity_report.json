@@ -1,0 +1,17 @@
+{
+  "status": "W8C2E1_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "reprojection_error": {"resolved": true, "formula": "mean of per-image L2 norm divided by points per image", "unit": "pixels", "source": "E:/Kuliah/SMT 8/SKRIPSI/REAL/camera_calibration.py:65-73", "cv2_calibrateCamera_return_rms_distinguished": true},
+  "schedule": {"start": "September 2025", "completion": "undetermined", "existing_plan_preserved": true},
+  "diagram_preservation": {"tikz_changed": false, "system_diagrams_changed": false, "pwm_label_changed": false},
+  "coverage": {"numerical_claim_inventory": {"numerator": 23, "denominator": 23, "method": "individual claim rows"}, "table_cell_inventory": {"numerator": 50, "denominator": 50, "method": "individual audited cells; unavailable field mappings explicitly marked"}, "tables": {"numerator": 20, "denominator": 20}, "figures": {"numerator": 24, "denominator": 24}, "chapter3_semantic_units": {"numerator": 145, "denominator": 145, "method": "90 prose paragraphs + 55 substantive list items"}, "statistical_interpretations": {"numerator": 9, "denominator": 9}, "full_source_verification": {"numerical_claims": 18, "numerical_table_cells": 44}},
+  "backup_hashes_verified": true,
+  "bab4_tex_unchanged": true,
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "camera_calibration_executions": 0,
+  "physical_experiments": 0,
+  "latex_compilations": 0,
+  "git_diff_check": "PASSED",
+  "limitations": ["Some source fields for historical validation cells are unavailable or not uniquely mapped", "Full literature verification remains W9.1 dependency", "Completion date remains pending user schedule confirmation"]
+}

@@ -1,0 +1,68 @@
+{
+  "phase": "W8C.2C",
+  "status": "COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "repository": "E:/Kuliah/SMT 8/SKRIPSI_RECOVERY/06_WORKING_THESIS",
+  "branch_expected": "writing/w8c",
+  "chapter_file": "Template_Skripsi/mainmatter/bab3.tex",
+  "backup_file": "Template_Skripsi/writing_evidence/W8C.2C/W8C2C_original_chapter3_backup.tex",
+  "baseline_backup_hash_verified": true,
+  "inventory": {
+    "sections_subsections": 28,
+    "prose_line_and_list_units": 236,
+    "paragraph_units_reviewed": 236,
+    "equations": 15,
+    "equations_reviewed": 15,
+    "methodological_procedures": 15,
+    "quantitative_parameters": 31,
+    "architecture_connections": 12,
+    "table_figure_diagram_objects": 11,
+    "literature_dependent_claims": 0,
+    "citation_occurrences": 0,
+    "terminology_entries": 23
+  },
+  "manuscript_changes": {
+    "revised_prose_units": 3,
+    "unchanged_prose_units": 233,
+    "equations_modified": 0,
+    "configuration_values_modified": 0,
+    "results_modified": 0,
+    "architecture_diagrams_modified": 0,
+    "corrections": [
+      "Kemduian -> Kemudian",
+      "variabelk -> variabel",
+      "benar benar -> benar-benar"
+    ]
+  },
+  "coverage": {
+    "prose_review": "236/236",
+    "equation_review": "15/15",
+    "methodology_traceability": "15/15",
+    "quantitative_parameter_register": "31/31",
+    "architecture_dataflow_register": "12/12",
+    "table_figure_diagram_review": "11/11",
+    "citation_occurrence_mapping": "0/0",
+    "external_literature_verification": "0/0 applicable Chapter III citation occurrences; no external verification performed"
+  },
+  "validation": {
+    "csv_json_validation": "passed; all CSV files parsed and JSON reports parsed",
+    "duplicate_label_check": "passed; 49 labels and 0 duplicates",
+    "git_diff_check": "passed",
+    "unified_diff_matches_backup_comparison": "generated from the backup; normalized text comparison is required for one non-ASCII whitespace rendering",
+    "latex_compilation": "not_run",
+    "manual_latex_compilation_required": true
+  },
+  "protected_scope": {
+    "simulation_runs": 0,
+    "pybullet_clients": 0,
+    "hardware_experiments": 0,
+    "statistical_tests": 0,
+    "controller_retuning": 0,
+    "other_manuscript_files_modified": false
+  },
+  "limitations": [
+    "Physical calibration and hardware behavior are not verified by Chapter III evidence.",
+    "The PWM (v, delta) architecture-diagram label requires user decision before substantive correction.",
+    "No citation commands are present in Chapter III, so bibliographic support cannot be externally audited from this chapter alone.",
+    "The paragraph inventory uses substantive source-line/list units as documented, not inferred prose blocks."
+  ]
+}

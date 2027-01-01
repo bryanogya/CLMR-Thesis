@@ -1,0 +1,20 @@
+term,preferred_usage,notes
+Car-Like Mobile Robot,CLMR,define at first occurrence
+Direct Lyapunov Method,DLM,retain acronym
+Backstepping Controller,BSC,retain acronym
+point stabilization,point stabilization,technical term retained
+trajectory tracking,trajectory tracking,distinct from point stabilization
+path following,path following,distinct from trajectory tracking
+pose,pose,position and orientation state
+waypoint,titik target antara,define once in Bab IV
+track width,lebar jejak roda,distinguish from overall width and kingpin spacing
+virtual steering angle,sudut kemudi virtual,distinguish from wheel angle
+state feedback,umpan balik keadaan,simulator versus ArUco source
+settling time,waktu settling,retain technical term and define separately
+maximum lateral deviation,deviasi lateral maksimum,not oscillation amplitude
+path length ratio,rasio panjang lintasan,thesis-aligned definition
+clearance,clearance,define as jarak geometris
+containment,containment footprint,distinguish from pose acceptance
+terminal confirmation,konfirmasi terminal,distinct from settling time
+hold interval,interval hold,post-trigger observation
+Monte Carlo simulation,simulasi Monte Carlo,retain standard term

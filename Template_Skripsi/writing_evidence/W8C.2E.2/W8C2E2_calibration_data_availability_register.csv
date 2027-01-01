@@ -1,0 +1,11 @@
+item,path_or_source,available,used,notes
+calibration images,E:\Kuliah\SMT 8\SKRIPSI\REAL\calib_images,YES,YES,50 image files
+detected image points,not saved as standalone artifact,NO,RECONSTRUCTED,detected offline from existing images
+object points,derived from source constants,YES,YES,9x6 and 25 mm
+rotation vectors,not saved as standalone artifact,NO,RECONSTRUCTED,solvePnP with fixed intrinsics
+translation vectors,not saved as standalone artifact,NO,RECONSTRUCTED,solvePnP with fixed intrinsics
+camera matrix,calib_output/calibration.npz,YES,YES,existing artifact unchanged
+distortion coefficients,calib_output/calibration.npz,YES,YES,existing artifact unchanged
+original OpenCV RMS,calibration_meta.json,NO,NO,metadata stored legacy mean only
+existing legacy metric,calibration_meta.json,YES,comparison,0.042771715916207355 px
+homography matrix,calib_output/homography.npz,YES,NO,protected and unrelated to intrinsic evaluation

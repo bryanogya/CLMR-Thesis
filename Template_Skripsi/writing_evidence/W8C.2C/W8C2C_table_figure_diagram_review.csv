@@ -1,0 +1,12 @@
+object_id,object_type,source_location,caption_or_description,specific_review_finding,review_status,follow_up
+CH3-T001,table,bab3.tex:127-150,Parameter kinematika dan batasan fisik robot,distinguishes nominal and simulation values; units present,REVIEWED_NO_CHANGE_REQUIRED,W9 layout check
+CH3-F001,figure,bab3.tex:34-80,Diagram alir prosedur penelitian,workflow is readable but physical completion should remain qualified,REVIEWED_NO_CHANGE_REQUIRED,W9 visual check
+CH3-F002,figure,bab3.tex:93-114,Desain robot isometric and side views,nominal dimensions are presented; source asset retained,REVIEWED_NO_CHANGE_REQUIRED,W9 asset/source check
+CH3-F003,figure,bab3.tex:157-160,Bicycle kinematic model,reference-frame and model illustration are consistent with Chapter II,REVIEWED_NO_CHANGE_REQUIRED,W9 label check
+CH3-F004,figure,bab3.tex:228-303,Camera and work-area setup,shows proposed overhead arrangement; does not prove calibration,REVIEWED_NO_CHANGE_REQUIRED,W9 caption qualification
+CH3-F005,figure,bab3.tex:321-396,ArUco image-processing flow,processing sequence is explicit; physical implementation remains proposed,REVIEWED_NO_CHANGE_REQUIRED,W9 visual check
+CH3-F006,figure,bab3.tex:425-428,Polar error model,uses global frame and polar variables,REVIEWED_NO_CHANGE_REQUIRED,W9 notation check
+CH3-F007,figure,bab3.tex:656-688,Control implementation block diagram,simulation/physical sources should remain distinguished,REVIEWED_NO_CHANGE_REQUIRED,W9 source check
+CH3-F008,figure,bab3.tex:706-796,Software architecture,data-flow diagram labels PWM (v,delta) ambiguously,REQUIRES_USER_DECISION,approve signal-label correction
+CH3-F009,figure,bab3.tex:811-868,Parking algorithm flowchart,includes target transition and terminal conditions,REVIEWED_NO_CHANGE_REQUIRED,W9 flowchart check
+CH3-F010,figure,bab3.tex:921-1068,Nominal scenario visualizations,scenario orientations are explicit,REVIEWED_NO_CHANGE_REQUIRED,W9 visual check

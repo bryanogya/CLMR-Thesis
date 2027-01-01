@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "cases_passed": 10,
+  "invalid_input_cases_passed": 4,
+  "camera_sessions": 0,
+  "calibration_executions": 0,
+  "metadata_schema_test": "PASSED",
+  "script": "W8C2E2_metric_validation_tests.py"
+}

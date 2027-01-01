@@ -1,0 +1,16 @@
+method_id,procedure,source_location,inputs,outputs,authoritative_basis,implementation_status,verification_status,limitation
+CH3-M001,research workflow,bab3.tex:82,problem and literature requirements,design and evaluation workflow,Chapter III and W8C,implemented in manuscript,verified,physical execution remains planned
+CH3-M002,mechanical design,bab3.tex:90,CAD design constraints,CLMR mechanical configuration,CAD/URDF evidence,simulation configuration verified,verified,CAD is not physical measurement
+CH3-M003,nominal parameter specification,bab3.tex:92,nominal design values,dimensions and marker placement,Chapter III/W2,documented,verified,nominal differs from CAD/URDF
+CH3-M004,kinematic model,bab3.tex:120,CLMR geometry,continuous/discrete model,Chapter II/W8B,implemented,verified,ideal model omits slip and actuator effects
+CH3-M005,pose localization pipeline,bab3.tex:224,camera image and marker,pose estimate,physical architecture plan,proposed,not physically verified,ArUco accuracy unavailable
+CH3-M006,camera calibration,bab3.tex:309,chessboard images,intrinsic/distortion parameters,methodology description,proposed,not physically verified,image count is planned
+CH3-M007,ArUco detection,bab3.tex:320,calibrated image,marker pose,OpenCV/ArUco description,proposed,not physically verified,marker-loss handling unresolved
+CH3-M008,coordinate transformation,bab3.tex:405,marker pose,arena/rear-axle pose,Chapter III and W8B,partially specified,not physically verified,offset must be measured
+CH3-M009,DLM implementation,bab3.tex:412,polar pose error,DLM commands,controller implementation and W8B,simulation verified,verified,physical implementation pending
+CH3-M010,BSC implementation,bab3.tex:555,polar pose error,BSC commands,controller implementation and W8B,simulation verified,verified,physical implementation pending
+CH3-M011,steering conversion,bab3.tex:624,virtual angular velocity,steering command,CAD/simulation mapping,simulation verified,verified,no physical servo calibration
+CH3-M012,parking state machine,bab3.tex:810,active target and pose error,goal transition/termination,frozen configuration,simulation verified,verified,not a trajectory tracker
+CH3-M013,simulation evaluation,bab3.tex:907,PyBullet state and logs,performance metrics,Phase 9 evidence,simulation verified,verified,not physical validation
+CH3-M014,Monte Carlo design,bab3.tex:909,paired initial conditions,controller executions,Phase 9A/9B,simulation verified,verified,accepted samples are feasibility-conditioned
+CH3-M015,physical validation plan,bab3.tex:893,camera/robot measurements,localization and parking evidence,Chapter III plan,proposed,not implemented,requires physical experiments

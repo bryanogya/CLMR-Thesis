@@ -1,0 +1,5 @@
+file,location,change,scientific_effect
+mainmatter/bab1.tex,background closing and benefits,condensed and qualified claims,no numerical effect
+mainmatter/bab2.tex,related work and theory motivation,qualified CLMR/ArUco/computation claims,no equation effect
+mainmatter/bab3.tex,localization and implementation methodology,separated simulator and physical sources,no configuration effect
+mainmatter/bab4.md,nominal conclusion and internal references,qualified steering claim and removed phase labels,no result effect

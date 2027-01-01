@@ -1,0 +1,9 @@
+abbreviation,first_appropriate_use,consistent,notes
+CLMR,Bab I,yes,Car-Like Mobile Robot
+DLM,Bab I/Bab II,yes,Direct Lyapunov Method
+BSC,Bab I/Bab II,yes,Backstepping Controller
+URDF,Bab III/Bab IV,yes,technical file format
+MPC,Bab II,yes,Model Predictive Control
+NMPC,Bab II,yes,Nonlinear Model Predictive Control
+ArUco,Bab I,yes,marker name retained
+IK,Bab IV,yes,interval confidence abbreviation defined by context

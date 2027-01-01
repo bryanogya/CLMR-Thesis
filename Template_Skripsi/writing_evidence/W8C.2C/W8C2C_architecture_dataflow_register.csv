@@ -1,0 +1,13 @@
+connection_id,source_component,destination_component,signal_or_data,direction,processing_responsibility,evidence_location,verification_status,issue_or_limitation
+CH3-D001,camera,host computer,raw image,camera to host,bild acquisition and image processing,bab3.tex:801,proposed,physical pipeline not executed
+CH3-D002,host computer,ArUco detector,image frame,internal host,marker detection,bab3.tex:801,proposed,implementation evidence unavailable
+CH3-D003,ArUco detector,pose estimator,marker corners and ID,internal host,pose estimation,bab3.tex:320,proposed,physical validation pending
+CH3-D004,pose estimator,coordinate transform,marker pose,internal host,marker-to-arena transform,bab3.tex:405,partially verified,rear-axle offset not measured
+CH3-D005,coordinate transform,controller state input,arena pose,host/controller boundary,pose error input,bab3.tex:417,proposed,communication implementation not independently verified
+CH3-D006,controller,DLM/BSC,polar errors,internal controller,control calculation,bab3.tex:412;555,simulation verified,physical execution location unresolved
+CH3-D007,controller,steering conversion,v and virtual steering,internal controller,feasible command mapping,bab3.tex:624,simulation verified,not servo calibration
+CH3-D008,steering conversion,actuator interface,steering command,controller to actuator,servo command conversion,bab3.tex:645,proposed,physical PWM mapping unverified
+CH3-D009,controller,rear drive actuator,longitudinal command,controller to actuator,motor command,bab3.tex:645,proposed,closed-loop wheel speed unavailable
+CH3-D010,physical robot,camera,changed pose,robot to camera,subsequent observation,bab3.tex:805,proposed,marker-loss behavior unresolved
+CH3-D011,PyBullet,state extractor,controller,ground-truth pose,simulation to controller, bab3.tex:306,simulation verified,not camera localization
+CH3-D012,controller,logger,states and metrics,internal simulation,recording and evaluation,bab3.tex:907,simulation verified,not physical evidence

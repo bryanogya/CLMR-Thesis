@@ -1,0 +1,17 @@
+{
+  "status": "W8C1_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "phase": "W8C.1",
+  "branch": "writing/w8c",
+  "scope": "Targeted academic refinement and evidence closure",
+  "coverage": {"chapters": 4, "sections_subsections": 115, "paragraph_blocks": 226, "tables": 21, "figures_or_placeholders": 49, "displayed_math_blocks": 104, "citation_occurrence_lines": 92, "local_labels": 146},
+  "manuscript_changes": {"bab1_tex": false, "bab2_tex": false, "bab3_tex": false, "bab4_md": true, "bab4_tex": false},
+  "refinements": ["Reduced repeated pole-matching interpretation.", "Reduced repeated terminal-confirmation explanation.", "Condensed historical execution accounting while preserving counts and infrastructure qualification.", "Preserved scientific claims, numerical results, equations, gains, configurations, and statistical findings."],
+  "verification": {"tables_individually_registered": true, "figures_or_placeholders_individually_registered": true, "numerical_results_preserved": true, "mathematical_content_preserved": true, "git_diff_check": true, "protected_bab4_tex_unchanged": true, "backups_created": true},
+  "limitations": ["Literature full-text and bibliography integration remain W9 tasks.", "Some paragraph coverage is recorded as block-level inventory rather than a sentence-level linguistic audit.", "Figure count includes caption-derived figure objects and Markdown placeholders; final visual availability still requires W9 review.", "No independent LaTeX compilation was performed in W8C.1."],
+  "simulation_count": 0,
+  "pybullet_client_count": 0,
+  "new_statistical_test_count": 0,
+  "manual_latex_compilation_required": true,
+  "w9_ready_for_user_approval": true,
+  "output_directory": "Template_Skripsi/writing_evidence/W8C.1/"
+}

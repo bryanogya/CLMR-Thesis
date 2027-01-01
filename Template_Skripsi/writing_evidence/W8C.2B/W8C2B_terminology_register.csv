@@ -1,0 +1,23 @@
+term_id,location,observed_term,preferred_term,status,action
+TERM2-001,Chapter II,CLMR,Car-Like Mobile Robot (CLMR),consistent,retain
+TERM2-002,Chapter II,WMR,Wheeled Mobile Robot (WMR),defined by context,retain
+TERM2-003,Chapter II,point stabilization,point stabilization,consistent,retain
+TERM2-004,Chapter II,trajectory tracking,trajectory tracking,consistent,retain
+TERM2-005,Chapter II,path following,path following,consistent,retain
+TERM2-006,Chapter II,nonholonomic constraint,kendala nonholonomik,consistent,retain
+TERM2-007,Chapter II,bicycle model,kinematic bicycle model,consistent,retain
+TERM2-008,Chapter II,steering Ackermann,steering Ackermann,consistent,retain
+TERM2-009,Chapter II,wheelbase,wheelbase,defined,retain
+TERM2-010,Chapter II,track width,track width,defined,retain
+TERM2-011,Chapter II,pose,pose,established technical term,retain
+TERM2-012,Chapter II,heading,orientasi/heading,mixed but understandable,W8C.2E standardization
+TERM2-013,Chapter II,positive definite,positif definit,consistent,retain
+TERM2-014,Chapter II,negative semidefinite,negatif semi-definit,consistent,retain
+TERM2-015,Chapter II,asymptotic stability,kestabilan asimtotik,consistent,retain
+TERM2-016,Chapter II,invariant set,himpunan invarian,consistent,retain
+TERM2-017,Chapter II,backstepping,backstepping,established method name,retain
+TERM2-018,Chapter II,pole matching,pole matching,established method name,retain
+TERM2-019,Chapter II,homography,homografi/homography,not used consistently,W8C.2E standardization
+TERM2-020,Chapter II,reprojection error,reprojection error,consistent,retain
+TERM2-021,Chapter II,settling time,waktu konvergensi/settling time,mixed by section,W8C.2E standardization
+TERM2-022,Chapter II,maximum lateral deviation,deviasi lateral maksimum,approved W8A.1 term,retain

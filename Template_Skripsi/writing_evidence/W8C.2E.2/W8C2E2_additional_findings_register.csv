@@ -1,0 +1,6 @@
+finding_id,location,finding,action,status
+AF001,camera_calibration.py:266,comment says target count 25 while target_count is 50,not changed in this phase,CONFIRMED_DEFERRED
+AF002,camera_calibration.py:167,capture cooldown comment conflicts with configured 5 seconds,not changed in this phase,CONFIRMED_DEFERRED
+AF003,camera_calibration.py:219,visualization indexing uses image enumeration and object-point indexing,not changed in this phase,REVIEW_REQUIRED
+AF004,camera_calibration.py:332-337,reference marker documentation uses IDs 2-5 and fixed arena coordinates,not changed in this phase,CONFIRMED_DEFERRED
+AF005,homography validation,existing validation reports planar marker transform error in meters,not conflated with intrinsic pixel MRE,CONFIRMED_PRESERVED

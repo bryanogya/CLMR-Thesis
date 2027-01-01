@@ -1,0 +1,6 @@
+group,locations,primary_location,actual_correction,preservation
+pole matching,4.2.2 and 4.2.6,4.2.2,discussion in 4.2.6 shortened to implication only,all assumptions retained
+terminal confirmation,4.2.3 paragraphs on termination,formal logic paragraph,duplicate trigger/latch explanation shortened,all behavioral conditions retained
+hold interval,4.2.3 and 4.2.6,4.2.3,interpretation repeated in discussion only where needed,hold remains distinct from settling time
+historical accounting,4.2.3 implementation subsection and Monte Carlo accounting,4.2.3,prose condensed while counts retained,infrastructure exclusions preserved
+pose versus geometry,4.2.4-4.2.6,4.2.6,retained at result interpretation point,all outcome distinctions retained

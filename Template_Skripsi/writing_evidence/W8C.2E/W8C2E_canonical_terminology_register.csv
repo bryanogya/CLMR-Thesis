@@ -1,0 +1,36 @@
+term_id,preferred_term,abbreviation,definition,first_use,affected_chapters,variant_or_issue,action
+T001,Car-Like Mobile Robot,CLMR,Robot beroda dengan geometri kemudi kendaraan,bab1.tex:13,I-II-IV,car-like mobile robot,standardize
+T002,Wheeled Mobile Robot,WMR,Robot bergerak beroda,bab1.tex:13,I-II,robot beroda,retain defined term
+T003,Direct Lyapunov Method,DLM,Metode kontrol langsung berbasis Lyapunov,bab1.tex:13,I-IV,Direct Lyapunov control,standardize
+T004,Backstepping Controller,BSC,Kontrol nonlinear dengan transformasi backstepping,bab1.tex:13,I-IV,backstepping controller,standardize
+T005,point stabilization,,Regulasi pose menuju titik target,bab1.tex:28,I-IV,point stabilization control,retain English method term
+T006,pose,,Posisi dan orientasi robot,bab1.tex:28,I-IV,postur,standardize as pose
+T007,galat posisi,,Jarak posisi terhadap target,bab2.tex:405,I-IV,error posisi,standardize Indonesian
+T008,galat orientasi,,Selisih orientasi terbungkus,bab2.tex:405,I-IV,orientation error,standardize
+T009,galat polar,,Galat rho alpha beta,bab2.tex:370,II-IV,polar error,standardize
+T010,model kinematika,,Model gerak ideal robot,bab2.tex:141,II-III,kinematic model,standardize
+T011,kendala nonholonomik,,Kendala gerak tanpa slip lateral,bab1.tex:29,I-III,nonholonomic constraint,standardize
+T012,wheelbase,jak,jarak antar sumbu roda,bab2.tex:100,II-III-IV,jarak sumbu roda,define once
+T013,front track width,,Lebar jejak roda depan,bab3.tex:95,III-IV,track width,distinguish rear
+T014,rear track width,,Lebar jejak roda belakang,bab3.tex:95,III-IV,track width,distinguish front
+T015,kingpin spacing,,Jarak antar titik pivot kemudi depan,bab3.tex:95,III,steering pivot spacing,standardize
+T016,Ackermann steering,,Geometri kemudi roda depan,bab2.tex:81,II-IV,steering Ackermann,retain established term
+T017,sudut kemudi virtual,,Sudut kemudi model bicycle,bab2.tex:146,II-IV,virtual steering angle,standardize
+T018,saturasi,,Pembatasan perintah atau aktuator,bab2.tex:480,II-IV,saturation,standardize
+T019,pole matching,,Penyamaan koefisien atau eigenvalue lokal,bab4.md:214,II-IV,pencocokan pole,retain defined term
+T020,lokalisasi,,Estimasi pose fisik,bab1.tex:40,I-III,localization,standardize
+T021,kalibrasi kamera,,Penentuan parameter kamera,bab2.tex:705,II-III,camera calibration,standardize
+T022,homografi,,Transformasi bidang citra ke bidang arena,bab3.tex:182,III,homography,standardize
+T023,ArUco marker,,Penanda visual untuk estimasi pose,bab1.tex:40,I-III,marker ArUco,standardize order
+T024,reprojection error,,Selisih proyeksi titik citra,bab2.tex:721,II,MRE ambiguity,requires decision
+T025,Monte Carlo,,Eksperimen dengan variasi kondisi awal,bab3.tex:420,III-IV,Monte Carlo,retain established term
+T026,rejection sampling,,Penyaringan dan penggantian sampel tidak layak,bab3.tex:445,III-IV,rejection sampling,retain defined term
+T027,settling time,,Waktu menuju kriteria yang dipertahankan,bab4.md:640,II-IV,waktu settling,standardize wording
+T028,deviasi lateral maksimum,,Jarak tegak lurus maksimum terhadap garis acuan,bab2.tex:650,II-IV,amplitudo lateral,replace misleading label
+T029,rasio panjang lintasan,,Rasio panjang lintasan ideal terhadap aktual,bab2.tex:681,II-IV,path-length ratio,standardize
+T030,kualitas manuver,,Gabungan indikator akurasi gerak dan geometri,bab4.md:748,IV,motion quality,standardize
+T031,clearance,,Jarak minimum terhadap wilayah penghalang,bab4.md:802,IV,jarak bebas,define in metric context
+T032,footprint,,Proyeksi area robot,bab4.md:790,III-IV,jejak robot,retain technical term
+T033,terminal confirmation,,Durasi penerimaan pose secara berurutan,bab4.md:360,III-IV,konfirmasi terminal,standardize
+T034,holding period,,Periode observasi setelah terminasi,bab4.md:365,III-IV,periode penahanan terminal,standardize
+T035,timeout,,Batas waktu manuver aktif,bab4.md:350,III-IV,batas waktu aktif,standardize

@@ -1,0 +1,9 @@
+term_id,location,observed_term,preferred_term,issue,action,status
+TR001,bab4.md:128,hold,periode penahanan terminal,English internal wording,retain existing W8 correction,RESOLVED
+TR002,bab4.md:356,controller-scenario,catatan pengendali-skenario,mixed accounting terminology,qualified wording,RESOLVED
+TR003,bab4.md:633,obstacle avoidance,penghindaran obstacle sampled,technical term needs definition,retain with definition,RESOLVED
+TR004,bab4.md:780,W5,subsection description,internal stage identifier,remove from academic prose where safe,RESOLVED
+TR005,bab4.md:54-790,Placeholder Gambar,placeholder figure,production identifier,retain for W9 figure production,DEFERRED_TO_W9
+TR006,bab2.tex:720,Mean Reprojection Error,MRE implementation-specific,metric name must match code,corrected,RESOLVED
+TR007,bab3.tex:5,akan dilakukan,rencana awal; dimulai,past/future schedule ambiguity,corrected,RESOLVED
+TR008,bab4.md:622,IK bootstrap,interval kepercayaan bootstrap,define statistical method,retained,RESOLVED

@@ -1,0 +1,22 @@
+paragraph_id,section,baseline_location,opening_excerpt,function,review_status,issue_or_reason,correction,final_location
+CH1-P001,Latar Belakang,bab1.tex:5,"Dalam industri logistik dan manufaktur modern",context and CLMR motivation,REVIEWED_NO_CHANGE_REQUIRED,claims already qualified and cited,none,bab1.tex:5
+CH1-P002,Latar Belakang,bab1.tex:7,"Kompleksitas manuver akibat batasan gerak mekanik",problem framing and control-method distinction,REVIEWED_NO_CHANGE_REQUIRED,point stabilization distinction is explicit,none,bab1.tex:7
+CH1-P003,Latar Belakang,bab1.tex:9,"Mengetahui karakteristik tersebut",controller motivation,REVIEWED_NO_CHANGE_REQUIRED,BSC complexity is qualified and unmeasured,none,bab1.tex:9
+CH1-P004,Latar Belakang,bab1.tex:11,"Selain BSC, metode lain",DLM motivation and literature context,REVISED,LaTeX spacing after disebut,inserted space before italic method name,bab1.tex:11
+CH1-P005,Latar Belakang,bab1.tex:13,"Untuk mendukung penerapan point stabilization control",localization motivation and scope,REVIEWED_NO_CHANGE_REQUIRED,ArUco primary pose source and non-use of odometry are explicit,none,bab1.tex:13
+CH1-P006,Latar Belakang,bab1.tex:15,"Berdasarkan temuan-temuan ini",research proposal and theoretical scope,REVIEWED_NO_CHANGE_REQUIRED,simulation and planned physical testing are distinguished,none,bab1.tex:15
+CH1-P007,Latar Belakang,bab1.tex:17,"Pernyataan mengenai CLMR",scope qualification summary,REVIEWED_NO_CHANGE_REQUIRED,qualifies universal and computational claims,none,bab1.tex:17
+CH1-P008,Rumusan Masalah,bab1.tex:21,"Bagaimana merancang dan membangun",research question 1,REVIEWED_NO_CHANGE_REQUIRED,approved question preserved,none,bab1.tex:21
+CH1-P009,Rumusan Masalah,bab1.tex:22,"Bagaimana kinerja sistem",research question 2,REVIEWED_NO_CHANGE_REQUIRED,approved question preserved,none,bab1.tex:22
+CH1-P010,Tujuan Penelitian,bab1.tex:27,"Merancang dan membangun sistem",objective 1,REVIEWED_NO_CHANGE_REQUIRED,corresponds to RQ1,none,bab1.tex:27
+CH1-P011,Tujuan Penelitian,bab1.tex:28,"Menganalisis kinerja sistem",objective 2,REVIEWED_NO_CHANGE_REQUIRED,corresponds to RQ2 and simulation scope,none,bab1.tex:28
+CH1-P012,Manfaat Penelitian,bab1.tex:34,"Mendukung peningkatan ketepatan",potential benefit,REVIEWED_NO_CHANGE_REQUIRED,proportional to intended control contribution,none,bab1.tex:34
+CH1-P013,Manfaat Penelitian,bab1.tex:35,"Menyediakan kerangka lokalisasi",potential benefit,REVIEWED_NO_CHANGE_REQUIRED,physical localization validation limitation is stated,none,bab1.tex:35
+CH1-P014,Manfaat Penelitian,bab1.tex:36,"Menjadi referensi pengembangan",potential benefit,REVISED,wording was too categorical,changed to Dapat menjadi referensi,bab1.tex:36
+CH1-P015,Manfaat Penelitian,bab1.tex:37,"Menjadi landasan bagi penelitian",potential benefit,REVISED,wording was too categorical,changed to Dapat menjadi landasan,bab1.tex:37
+CH1-P016,Batasan Masalah,bab1.tex:42,"Model kinematika kendaraan",model limitation,REVIEWED_NO_CHANGE_REQUIRED,ideal model and multibody plant distinguished,none,bab1.tex:42
+CH1-P017,Batasan Masalah,bab1.tex:43,"Sistem kontrol hanya menggunakan",controller scope,REVIEWED_NO_CHANGE_REQUIRED,point stabilization scope preserved,none,bab1.tex:43
+CH1-P018,Batasan Masalah,bab1.tex:44,"Estimasi posisi dan orientasi robot",localization limitation,REVIEWED_NO_CHANGE_REQUIRED,sensor exclusions and validation dependency explicit,none,bab1.tex:44
+CH1-P019,Batasan Masalah,bab1.tex:45,"Evaluasi performa dilakukan",metric limitation,REVIEWED_NO_CHANGE_REQUIRED,maximum lateral deviation not called oscillation,none,bab1.tex:45
+CH1-P020,Batasan Masalah,bab1.tex:46,"Standar keberhasilan manuver",acceptance definition,REVIEWED_NO_CHANGE_REQUIRED,inclusive thresholds and precision distinction explicit,none,bab1.tex:46
+CH1-P021,Batasan Masalah,bab1.tex:47,"Lingkungan pengujian dibatasi",environment limitation,REVIEWED_NO_CHANGE_REQUIRED,scope is specific and non-universal,none,bab1.tex:47

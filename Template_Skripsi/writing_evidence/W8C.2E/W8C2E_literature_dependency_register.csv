@@ -1,0 +1,17 @@
+dep_id,chapter,claim_or_method,existing_citation,status,required_follow_up
+L001,I,CLMR engineering relevance,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L002,I,trajectory/path/point stabilization distinction,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L003,I,DLM/BSC methodological motivation,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L004,I,ArUco localization capability,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L005,II,nonholonomic kinematics,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L006,II,DLM stability theory,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L007,II,BSC formulation,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L008,II,Ackermann geometry,existing keys, SOURCE_UNAVAILABLE,full-text verification in W9.1
+L009,II,chessboard calibration,OpenCV2024a, SOURCE_UNAVAILABLE,verify cited source
+L010,II,ArUco and solvePnP,existing keys, SOURCE_UNAVAILABLE,verify cited source
+L011,III,camera calibration method,no citation occurrence,DEFERRED_TO_W9_1,add verified citation only after review
+L012,III,homography method,no citation occurrence,DEFERRED_TO_W9_1,add verified citation only after review
+L013,III,Monte Carlo and rejection sampling,no citation occurrence,DEFERRED_TO_W9_1,add verified methodological source
+L014,III,PyBullet simulation platform,no citation occurrence,DEFERRED_TO_W9_1,verify platform reference
+L015,IV,simulation validation methodology,existing evidence,DEFERRED_TO_W9_1,review citations during production
+L016,IV,statistical methodology,existing evidence,DEFERRED_TO_W9_1,verify primary source and software citation

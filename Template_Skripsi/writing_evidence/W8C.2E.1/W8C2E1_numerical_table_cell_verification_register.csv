@@ -1,0 +1,51 @@
+cell_id,table_id,row_id,column_id,manuscript_value,unit,authoritative_source,source_field,authoritative_value,rounding,status
+T4.1-R1-C2,T4.1,R1,nominal,0.45,m,bab3 specification,robot length,0.45,2 decimals,SOURCE_LINKED
+T4.1-R2-C2,T4.1,R2,nominal,0.24,m,bab3 specification,robot width,0.24,2 decimals,SOURCE_LINKED
+T4.1-R3-C2,T4.1,R3,nominal,0.13,m,bab3 specification,robot height,0.13,2 decimals,SOURCE_LINKED
+T4.1-R4-C2,T4.1,R4,nominal,0.27,m,configuration_snapshot.json,wheelbase nominal,0.27,2 decimals,VERIFIED
+T4.1-R4-C3,T4.1,R4,CAD_URDF,0.269991,m,configuration_snapshot.json,wheelbase CAD,0.269991,6 decimals,VERIFIED
+T4.1-R5-C3,T4.1,R5,CAD_URDF,0.213921,m,configuration_snapshot.json,front track,0.213921,6 decimals,VERIFIED
+T4.1-R6-C3,T4.1,R6,CAD_URDF,0.203849,m,configuration_snapshot.json,rear track,0.203849,6 decimals,VERIFIED
+T4.1-R7-C3,T4.1,R7,CAD_URDF,0.0340,m,configuration_snapshot.json,wheel radius,0.0340,4 decimals,VERIFIED
+T4.1-R8-C3,T4.1,R8,CAD_URDF,0.0264,m,URDF geometry,wheel width,0.0264,4 decimals,SOURCE_LINKED
+T4.1-R9-C3,T4.1,R9,CAD_URDF,0.179422,m,URDF geometry,kingpin spacing,0.179422,6 decimals,SOURCE_LINKED
+T4.1-R10-C3,T4.1,R10,CAD_URDF,1.751233,kg,configuration_snapshot.json,total mass,1.751233,6 decimals,VERIFIED
+T4.1-R11-C3,T4.1,R11,CAD_URDF,30,deg,URDF/configuration,steering joint limit,30,0 decimals,VERIFIED
+T4.1-R12-C3,T4.1,R12,CAD_URDF,26.6864,deg,configuration_snapshot.json,virtual steering limit,26.6864,4 decimals,VERIFIED
+T4.1-R13-C3,T4.1,R13,CAD_URDF,30.0134/23.2425,deg,CAD geometry,steering endpoints,as stated,4 decimals,SOURCE_LINKED
+T4.2-R1-C2,T4.2,R1,count,7,links,final model audit,link count,7,0,VERIFIED
+T4.2-R2-C2,T4.2,R2,count,6,joints,final model audit,joint count,6,0,VERIFIED
+T4.2-R3-C2,T4.2,R3,count,2,joints,URDF,steering joints,2,0,VERIFIED
+T4.2-R4-C2,T4.2,R4,count,4,joints,URDF,wheel joints,4,0,VERIFIED
+T4.3-R1-C2,T4.3,R1,value,1/240,s,configuration_snapshot.json,physics timestep,1/240,exact,VERIFIED
+T4.3-R2-C2,T4.3,R2,value,0.1,s,configuration_snapshot.json,controller period,0.1,1 decimal,VERIFIED
+T4.3-R3-C2,T4.3,R3,value,24,steps/update,configuration_snapshot.json,physics steps per update,24,0,VERIFIED
+T4.3-R4-C2,T4.3,R4,value,0.25,m/s,configuration_snapshot.json,max linear speed,0.25,2 decimals,VERIFIED
+T4.4-R1-C2,T4.4,R1,translation,residual reported,mm,static validation report,translation residual,not independently mapped,report precision,FIELD_MAPPING_UNVERIFIED
+T4.4-R2-C2,T4.4,R2,rotation,residual reported,deg,static validation report,rotation residual,not independently mapped,report precision,FIELD_MAPPING_UNVERIFIED
+T4.5-R1-C2,T4.5,R1,range,122 configurations,configurations,static validation report,steering range cases,122,0,VERIFIED
+T4.5-R2-C2,T4.5,R2,interval,0.5,deg,static validation report,steering interval,0.5,1 decimal,VERIFIED
+T4.6-R1-C2,T4.6,R1,k_rho,0.30-0.90,unitless,Phase 8 search manifest,coarse range,as stated,2 decimals,SOURCE_LINKED
+T4.6-R2-C2,T4.6,R2,k_alpha,0.70-2.50,unitless,Phase 8 search manifest,coarse range,as stated,2 decimals,SOURCE_LINKED
+T4.6-R3-C2,T4.6,R3,k_beta,1.00-5.00,unitless,Phase 8 search manifest,coarse range,as stated,2 decimals,SOURCE_LINKED
+T4.7-R1-C2,T4.7,R1,success,8/12,executions,Phase 8 extended validation,success count,8/12,integer,SOURCE_LINKED
+T4.8-R1-C2,T4.8,R1,solution 1,9.110593,unitless,Phase 8G pole matching,k_beta,9.110593,6 decimals,VERIFIED
+T4.8-R2-C2,T4.8,R2,solution 2,0.603693,unitless,Phase 8G pole matching,k_beta,0.603693,6 decimals,VERIFIED
+T4.9-R1-C2,T4.9,R1,W095,8/12,executions,Phase 8 strategy evidence,success count,8/12,integer,VERIFIED
+T4.9-R2-C2,T4.9,R2,W095,1.5855404268,normalized objective,Phase 8 strategy evidence,J_pose,1.5855404268,10 decimals,SOURCE_LINKED
+T4.10-R1-C2,T4.10,R1,confirmation,1.0,s,configuration_snapshot.json,confirmation duration,1.0,1 decimal,VERIFIED
+T4.10-R2-C2,T4.10,R2,hold,2.0,s,configuration_snapshot.json,holding duration,2.0,1 decimal,VERIFIED
+T4.11-R1-C2,T4.11,R1,scenarios,12,groups,final configuration,nominal scenarios,12,0,VERIFIED
+T4.12-R1-C2,T4.12,R1,DLM acceptance,12/12,executions,nominal validation records,pose acceptance,12/12,integer,SOURCE_LINKED
+T4.12-R2-C2,T4.12,R2,BSC acceptance,12/12,executions,nominal validation records,pose acceptance,12/12,integer,SOURCE_LINKED
+T4.13-R1-C2,T4.13,R1,scenario groups,12,groups,final accounting,groups,12,0,VERIFIED
+T4.13-R2-C2,T4.13,R2,paired trials,120,pairs,final accounting,paired_trial_count,120,0,VERIFIED
+T4.14-R1-C2,T4.14,R1,rejected samples,see table,count,final accounting,rejection accounting,not independently mapped,integer,FIELD_MAPPING_UNVERIFIED
+T4.15-R1-C2,T4.15,R1,valid executions,240,executions,final_experimental_accounting.json,valid_execution_count,240,0,VERIFIED
+T4.16-R1-C2,T4.16,R1,DLM sample,120,executions,consolidated dataset,controller count,120,0,VERIFIED
+T4.17-R1-C2,T4.17,R1,BSC sample,120,executions,consolidated dataset,controller count,120,0,VERIFIED
+T4.18-R1-C2,T4.18,R1,DLM avoidance,112/120,executions,final_binary_outcome_analysis.json,DLM avoidance,112/120,integer,VERIFIED
+T4.18-R2-C2,T4.18,R2,BSC avoidance,115/120,executions,final_binary_outcome_analysis.json,BSC avoidance,115/120,integer,VERIFIED
+T4.19-R1-C2,T4.19,R1,position p,0.054234,p,final_primary_statistical_results.csv,pooled p,0.054234,6 decimals,VERIFIED
+T4.19-R2-C2,T4.19,R2,position CI,[-0.000864;0.000004],m,final_primary_statistical_results.csv,pooled CI,as stated,6 decimals,VERIFIED
+T4.20-R1-C2,T4.20,R1,obstacle avoidance,paired binary,percentage points,final_binary_outcome_analysis.json,paired difference and CI,see artifact,source precision,SOURCE_LINKED

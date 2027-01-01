@@ -1,0 +1,10 @@
+claim_id,location,claim_class,citation_key,source_verification_status,support_assessment,required_action
+C001,bab1.tex background,CLMR/nonholonomic literature,Tamakloe2025;Shen2024,PARTIAL_SUPPORT_VERIFIED,claim qualified as design motivation,none
+C002,bab1.tex localization,ArUco literature,Wiech2019,PARTIAL_SUPPORT_VERIFIED,methodological reference not local calibration,none
+C003,bab2.tex related work,point stabilization,Wu2025,PARTIAL_SUPPORT_VERIFIED,scope limited to cited study,none
+C004,bab2.tex Ackermann,Ackermann geometry,Kang2025;Ma2019,PARTIAL_SUPPORT_VERIFIED,geometry claim retained and qualified,none
+C005,bab2.tex Lyapunov,stability theory,existing keys,FULL_TEXT_SUPPORT_VERIFIED within thesis evidence,derivation treated separately,none
+C006,bab2.tex camera,calibration,Shipitko2018;calibio2026,BIBLIOGRAPHIC_METADATA_ONLY,full source audit deferred,W9.1 verify
+C007,bab4.md results,original research result,internal authoritative artifacts,NOT_APPLICABLE,internal evidence sufficient,none
+C008,bab4.md statistical interpretation,statistical method,internal Phase 9 evidence,NOT_APPLICABLE,method recorded in evidence,none
+C009,bab4.md PyBullet platform,platform specification,none,CITATION_MISSING,not added without verified source,W9.1 source queue

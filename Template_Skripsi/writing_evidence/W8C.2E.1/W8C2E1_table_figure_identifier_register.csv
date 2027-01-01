@@ -1,0 +1,45 @@
+audit_id,type,number_or_label,caption_or_purpose,location,source_artifact,asset_status,production_dependency
+TAB001,table,Tabel 4.1,Parameter fisik model CLMR,bab4.md:17,configuration_snapshot.json,available data,none
+TAB002,table,Tabel 4.2,Struktur link dan joint URDF,bab4.md:38,URDF validation report,available data,none
+TAB003,table,Tabel 4.3,Parameter lingkungan dan integrasi numerik,bab4.md:70,configuration_snapshot.json,available data,none
+TAB004,table,Tabel 4.4,Verifikasi geometris dan struktural,bab4.md:99,validation reports,source report,source mapping
+TAB005,table,Tabel 4.5,Validasi statis dan dinamik,bab4.md:113,static/dynamic validation reports,source report,source mapping
+TAB006,table,Tabel 4.6,Ruang pencarian gain DLM,bab4.md:149,Phase 8 search artifacts,source report,none
+TAB007,table,Tabel 4.7,Hasil pencarian gain DLM,bab4.md:171,Phase 8 search artifacts,source report,none
+TAB008,table,Tabel 4.8,Solusi positif pole matching,bab4.md:246,Phase 8G pole matching,available data,none
+TAB009,table,Tabel 4.9,Waypoint strategy comparison,bab4.md:305,Phase 8 strategy evidence,available data,none
+TAB010,table,Tabel 4.10,Termination strategies,bab4.md:346,Phase 8J evidence,available data,none
+TAB011,table,Tabel 4.11,Nominal initial conditions,bab4.md:393,final configuration,available data,none
+TAB012,table,Tabel 4.12,Nominal validation results,bab4.md:407,nominal validation records,source records,none
+TAB013,table,Tabel 4.13,Monte Carlo randomization,bab4.md:453,final configuration,available data,none
+TAB014,table,Tabel 4.14,Rejection sampling accounting,bab4.md:482,Phase 9A.2 artifacts,source report,field audit
+TAB015,table,Tabel 4.15,Authoritative execution accounting,bab4.md:503,final_experimental_accounting.json,available data,none
+TAB016,table,Tabel 4.16,DLM descriptive statistics,bab4.md:534,final_controller_summary.csv,available data,none
+TAB017,table,Tabel 4.17,BSC descriptive statistics,bab4.md:564,final_controller_summary.csv,available data,none
+TAB018,table,Tabel 4.18,Geometric evaluation summary,bab4.md:580,final_binary_outcome_analysis.json,available data,none
+TAB019,table,Tabel 4.19,Primary paired statistics,bab4.md:609,final_primary_statistical_results.csv,available data,none
+TAB020,table,Tabel 4.20,Supplementary statistics,bab4.md:624,final_supplementary_statistical_results.csv,available data,none
+FIG001,figure,fig:model_clmr_urdf,CLMR URDF representation,bab4.md:54,URDF and meshes,not embedded,W9.2
+FIG002,figure,fig:frame_rear_axle,global/local frame and rear axle,bab4.md:56,coordinate definitions,not embedded,W9.2
+FIG003,figure,fig:arena_simulasi,arena geometry,bab4.md:68,arena geometry audit,not embedded,W9.2
+FIG004,figure,fig:validasi_dinamik_model,dynamic validation,bab4.md:128,pybullet dynamic report,not embedded,W9.2
+FIG005,figure,fig:alur_pencarian_gain,gain search workflow,bab4.md:183,Phase 8 artifacts,not embedded,W9.2
+FIG006,figure,fig:pole_matching_dlm_bsc,local poles,bab4.md:267,pole comparison artifacts,available historical asset,W9.2
+FIG007,figure,fig:strategi_dua_target,two-target strategy,bab4.md:431,final configuration,not embedded,W9.2
+FIG008,figure,fig:state_machine_strategi_parkir,parking state machine,bab4.md:433,runner implementation,not embedded,W9.2
+FIG009,figure,fig:konfirmasi_hold_nominal,confirmation and hold,bab4.md:435,nominal trajectory records,available historical data,W9.2
+FIG010,figure,fig:lintasan_nominal_strategi,nominal trajectories,bab4.md:437,nominal logs,not embedded,W9.2
+FIG011,figure,fig:sebaran_kondisi_awal_monte_carlo,accepted initial conditions,bab4.md:520,Monte Carlo manifest,not embedded,W9.2
+FIG012,figure,fig:distribusi_perturbasi_monte_carlo,perturbation distributions,bab4.md:522,Monte Carlo manifest,not embedded,W9.2
+FIG013,figure,fig:lintasan_dlm_monte_carlo,DLM paths,bab4.md:550,trajectory logs,not embedded,W9.2
+FIG014,figure,fig:distribusi_pose_dlm_monte_carlo,DLM pose distributions,bab4.md:552,metrics dataset,not embedded,W9.2
+FIG015,figure,fig:lintasan_bsc_monte_carlo,BSC paths,bab4.md:590,trajectory logs,not embedded,W9.2
+FIG016,figure,fig:distribusi_pose_bsc_monte_carlo,BSC pose distributions,bab4.md:592,metrics dataset,not embedded,W9.2
+FIG017,figure,fig:paired_pose_comparison_w6,paired pose comparison,bab4.md:713,consolidated dataset,not embedded,W9.2
+FIG018,figure,fig:supplementary_comparison_w6,supplementary metrics,bab4.md:715,supplementary results,not embedded,W9.2
+FIG019,figure,fig:success_comparison_w6,paired success comparison,bab4.md:717,binary analysis,not embedded,W9.2
+FIG020,figure,fig:tren_skenario_w7,scenario trends,bab4.md:782,scenario summary,not embedded,W9.2
+FIG021,figure,fig:lintasan_berpasangan_w7,paired trajectories,bab4.md:784,trajectory logs,not embedded,W9.2
+FIG022,figure,fig:error_polar_w7,polar errors,bab4.md:786,trajectory logs,signal availability check,W9.2
+FIG023,figure,fig:respons_aktuator_w7,actuator response,bab4.md:788,command/measured fields,signal availability check,W9.2
+FIG024,figure,fig:overlap_planar_w7,planar overlap,bab4.md:790,geometric evidence,not embedded,W9.2

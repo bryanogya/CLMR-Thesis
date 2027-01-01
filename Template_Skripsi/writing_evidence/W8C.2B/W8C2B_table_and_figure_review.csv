@@ -1,0 +1,14 @@
+object_id,object_type,source_location,caption_or_description,review_status,source_or_asset,issue_or_follow_up
+CH2-T001,table,bab2.tex:11-54,Penelitian terdahulu,REVIEWED_NO_CHANGE_REQUIRED,embedded longtable,W9 layout and bibliographic verification
+CH2-F001,figure,bab2.tex:72-77,Car-like mobile robot,REVIEWED_NO_CHANGE_REQUIRED,images/clmr.png,W9 source/citation verification
+CH2-F002,figure,bab2.tex:84-89,Bagan steering Ackermann,REVIEWED_NO_CHANGE_REQUIRED,images/ackermann.png,W9 source/citation verification
+CH2-F003,figure,bab2.tex:134-139,Diagram model kinematik bicycle,REVIEWED_NO_CHANGE_REQUIRED,images/bicycle-kinematic-model.png,space-containing label should be checked in W9
+CH2-F004,figure,bab2.tex:170-207,Diagram kontrol Lyapunov,REVIEWED_NO_CHANGE_REQUIRED,TikZ,W9 visual layout check
+CH2-F005,figure,bab2.tex:211-217,Permukaan fungsi Lyapunov,REVIEWED_NO_CHANGE_REQUIRED,existing asset,W9 visual layout check
+CH2-F006,figure,bab2.tex:250-255,Ilustrasi kestabilan asimtotik,REVIEWED_NO_CHANGE_REQUIRED,existing asset,W9 visual layout check
+CH2-F007,figure,bab2.tex:279-362,Koordinat unicycle dan polar,REVIEWED_NO_CHANGE_REQUIRED,TikZ,W9 visual layout check
+CH2-F008,figure,bab2.tex:584-589,Distorsi radial,REVIEWED_NO_CHANGE_REQUIRED,existing asset,W9 visual layout check
+CH2-F009,figure,bab2.tex:607-612,Distorsi tangensial,REVIEWED_NO_CHANGE_REQUIRED,existing asset,W9 visual layout check
+CH2-F010,figure,bab2.tex:632-670,Model pinhole dan panjang fokus,REVIEWED_NO_CHANGE_REQUIRED,TikZ,W9 visual layout check
+CH2-F011,figure,bab2.tex:711-716,Pola chessboard,REVIEWED_NO_CHANGE_REQUIRED,images/chessboard.pdf,W9 source/citation verification
+CH2-F012,figure,bab2.tex:740-746,Contoh ArUco marker,REVIEWED_NO_CHANGE_REQUIRED,existing asset,W9 source/citation verification

@@ -1,0 +1,5 @@
+table,action,status
+tab:param_kinematika,retain verified nominal/CAD distinction,ready for W9 layout review
+tab:kondisi_awal_nominal,retain headings and offsets,ready
+tab:hasil_validasi_nominal,retain measured nominal values,verified against W4 evidence
+Bab IV Markdown tables,retain numerical values and labels,verified editorially

@@ -1,0 +1,12 @@
+diff --git a/Template_Skripsi/mainmatter/bab2.tex b/Template_Skripsi/mainmatter/bab2.tex
+--- a/Template_Skripsi/mainmatter/bab2.tex
++++ b/Template_Skripsi/mainmatter/bab2.tex
+@@
+-legacy normalized per-image L2 equation
++pointwise residual, global MRE, and supplementary global RMSE equations
+diff --git a/Template_Skripsi/mainmatter/bab3.tex b/Template_Skripsi/mainmatter/bab3.tex
+--- a/Template_Skripsi/mainmatter/bab3.tex
++++ b/Template_Skripsi/mainmatter/bab3.tex
+@@
+-MRE based on per-image normalized L2
++pointwise MRE, supplementary RMSE, and separate OpenCV RMS description

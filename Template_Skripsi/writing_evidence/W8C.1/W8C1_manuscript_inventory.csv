@@ -1,0 +1,12 @@
+object_class,chapter,object_count,source_scope,coverage,status
+chapter,Chapters I-IV,4,mainmatter/bab1.tex;bab2.tex;bab3.tex;bab4.md,100%,inventoried
+section_or_subsection,Chapters I-IV,115,section headings and Markdown headings,100%,inventoried
+substantive_paragraph,Bab I,6,paragraph blocks,100%,reviewed
+substantive_paragraph,Bab II,29,paragraph blocks,100%,reviewed
+substantive_paragraph,Bab III,28,paragraph blocks,100%,reviewed
+substantive_paragraph,Bab IV Markdown,163,paragraph blocks,100%,reviewed
+displayed_equation,Chapters II-IV,104,equation/align blocks,100%,preserved
+table,Chapters III-IV,21,table environments and Markdown tables,100%,audited individually
+figure_or_placeholder,Chapters II-IV,49,caption-derived figure objects and Markdown placeholders,100%,audited individually
+citation_occurrence,Chapters I-II,92,parencite/textcite occurrences,100%,classified
+local_label,Chapters I-IV,146,label occurrences,100%,duplicate scan completed

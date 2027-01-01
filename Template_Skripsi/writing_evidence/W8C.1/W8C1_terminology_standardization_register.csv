@@ -1,0 +1,14 @@
+term,variants_observed,preferred_term,definition_or_translation,locations_corrected,remaining_exception
+controller,controller;pengendali,pengendali,technical actor in Indonesian prose,Bab I and selected Bab IV,retain in code-like field names
+accounting,accounting;rekapitulasi,rekapitulasi,execution-count reconciliation,Bab IV accounting prose,table title may retain accounting for traceability
+clearance,clearance;jarak bebas,clearance,geometric distance metric,Bab IV,English retained for established metric label
+containment,containment;footprint containment,containment footprint,footprint inside verified region,Bab IV,technical English retained in table fields
+hold,hold;interval hold,interval hold,post-trigger observation interval,Bab III-IV,hold retained as established term
+timeout,timeout;waktu habis,waktu habis,active maneuver limit reached,Bab IV,timeout retained in source fields
+waypoint,waypoint;titik target antara,titik target antara,intermediate target pose,Bab III-IV,waypoint retained in identifiers
+heading,heading;orientasi,orientasi,global robot heading,Bab II-IV,heading retained in cited field names
+offset,offset;pergeseran,offset,nominal orientation offset,Bab IV,offset retained in scenario labels
+trial,trial;eksekusi,eksekusi,one controller execution,selected Bab IV prose,trial retained in source identifiers
+robustness,robustness;ketahanan,ketahanan,response under condition variation,Bab II-IV,robustness retained in literature titles
+overdamped,overdamped;teredam lebih,overdamped,real distinct negative local poles,Bab IV,English retained with definition
+unsaturated,unsaturated;tanpa saturasi,tanpa saturasi,ideal control assumption,Bab IV,technical adjective retained where compact

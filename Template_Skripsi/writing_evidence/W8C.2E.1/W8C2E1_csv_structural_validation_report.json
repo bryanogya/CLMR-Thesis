@@ -1,0 +1,9 @@
+{
+  "historical_w8c2e_csv_files_checked": 12,
+  "historical_files_parseable": 12,
+  "historical_files_with_parser_failure": 0,
+  "confirmed_deficiency": "numerical table register was table-level rather than cell-level; parser validity did not establish semantic completeness",
+  "replacement_registers": ["W8C2E1_numerical_claim_verification_register.csv", "W8C2E1_numerical_table_cell_verification_register.csv"],
+  "validation_method": "PowerShell Import-Csv plus header/row-width inspection",
+  "status": "PASSED_WITH_DOCUMENTED_SEMANTIC_LIMITATIONS"
+}

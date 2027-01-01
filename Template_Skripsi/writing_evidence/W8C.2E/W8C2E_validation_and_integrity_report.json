@@ -1,0 +1,18 @@
+{
+  "status": "W8C2E_REQUIRES_USER_DECISION",
+  "manuscript_review": {"chapter1": {"reviewed": 21, "identified": 21}, "chapter2": {"prose_reviewed": 123, "prose_identified": 123, "equations_reviewed": 53, "equations_identified": 53}, "chapter3": {"line_units_reviewed": 236, "line_units_identified": 236, "basis": "line register, not semantic paragraphs"}, "chapter4": {"reviewed": 163, "identified": 163}},
+  "targeted_edits": 1,
+  "mre_equation_changed": false,
+  "tikz_diagrams_changed": false,
+  "protected_bab4_tex_unchanged": true,
+  "backup_hashes_verified": true,
+  "csv_json_static_validation": "PASSED: all W8C.2E CSV files parsed by Import-Csv and all JSON files parsed by ConvertFrom-Json",
+  "git_diff_check": "PASSED: git diff --check returned no whitespace errors",
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "new_hardware_experiments": 0,
+  "latex_compilations": 0,
+  "open_decisions": ["MRE formula/prose interpretation", "research schedule date confirmation"],
+  "external_literature_verification": "0% full-text verification; W9.1 required"
+}

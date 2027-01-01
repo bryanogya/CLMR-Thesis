@@ -1,0 +1,15 @@
+claim_id,chapter,location,claim,authoritative_source,source_field,verification,status,limitation
+N001,II,bab2:63,reported lateral errors 0.032 m and 0.038 m,Phase 8 literature cited by manuscript,Chenn2024,not independently remeasured,SOURCE_LINKED,citation full text pending W9.1
+N002,II,bab2:450,DLM gains 0.350 3.400 6.500,Phase 8I frozen baseline,configuration snapshot,verified,VERIFIED,
+N003,II,bab2:620,BSC gains 0.350 0.6036928768687413 3.1887074930959405,Phase 8I frozen baseline,configuration snapshot,verified,VERIFIED,
+N004,IV,4.2.1,robot and simulation parameters,final closure,configuration_snapshot.json,source-linked,SOURCE_LINKED,field-level audit retained
+N005,IV,4.2.2,pole matching values,final closure,thesis evidence reconciliation,verified,SOURCE_LINKED,local model only
+N006,IV,4.2.3,waypoint and termination parameters,final closure,configuration_snapshot.json,verified,SOURCE_LINKED,
+N007,IV,4.2.4,240 valid executions,final closure,final_experimental_accounting.json,valid_execution_count,verified,VERIFIED,one infrastructure launch separate
+N008,IV,4.2.4,120 paired trials,final closure,final_experimental_accounting.json,paired_trial_count,verified,VERIFIED,
+N009,IV,4.2.5,primary controller summaries,final closure,statistics/final_primary_statistical_results.csv,metric rows,source-linked,SOURCE_LINKED,reviewed without rerun
+N010,IV,4.2.5,supplementary summaries,final closure,statistics/final_supplementary_statistical_results.csv,metric rows,source-linked,SOURCE_LINKED,reviewed without rerun
+N011,IV,4.2.5,binary outcomes,final closure,statistics/final_binary_outcome_analysis.json,contingency tables,source-linked,SOURCE_LINKED,paired inference
+N012,IV,4.2.6,geometric interpretation,final closure,methodology/geometric_interpretation.md,qualified claims,source-linked,SOURCE_LINKED,planar sampled limitation
+N013,IV,4.2.6,engineering interpretation,final closure,methodology/final_engineering_interpretation.md,qualified claims,source-linked,SOURCE_LINKED,fixed scenario distribution
+N014,IV,4.2.6,original precision settling undefined,final closure,precision_position_settling_summary.json,undefined_count,verified,VERIFIED,not replaced by numeric value

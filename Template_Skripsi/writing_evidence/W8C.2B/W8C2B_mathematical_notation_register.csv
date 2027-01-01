@@ -1,0 +1,34 @@
+symbol_id,latex_symbol,definition_or_meaning,first_occurrence,unit,type_or_frame,subscript_convention,conflict_or_follow_up
+CH2-S001,$x,y$,global position,bab2.tex:141,m,scalar/global frame,none,verified
+CH2-S002,$\theta$,robot heading,bab2.tex:141,rad,scalar/global frame,none,verified
+CH2-S003,$v$,longitudinal velocity,bab2.tex:141,m/s,scalar/body longitudinal,none,verified
+CH2-S004,$\omega$,angular velocity,bab2.tex:405,rad/s,scalar,none,verified
+CH2-S005,$L$,wheelbase,bab2.tex:100,m,scalar,none,verified
+CH2-S006,$\delta$,virtual steering angle,bab2.tex:146,rad,scalar,virtual bicycle,none,verified
+CH2-S007,$\alpha_i,\alpha_o$,inner/outer wheel steering angles,bab2.tex:92,rad,scalars,inner/outer,verified
+CH2-S008,$B$,front track width in ideal geometry,bab2.tex:100,m,scalar,geometry,clarify against CAD terminology in W8C.2E
+CH2-S009,$R$,turning radius,bab2.tex:100,m,scalar,global geometry,none,verified
+CH2-S010,$x_d,y_d,\theta_d$,target pose,bab2.tex:405,m and rad,target frame,subscript d,verified
+CH2-S011,$x_e,y_e,\theta_e$,body-frame pose error,bab2.tex:394,m and rad,local body frame,subscript e,verified
+CH2-S012,$\rho$,radial pose error,bab2.tex:414,m,polar state,none,verified
+CH2-S013,$\alpha$,target-bearing error,bab2.tex:415,rad,polar state,none,verified
+CH2-S014,$\beta$,orientation-related error,bab2.tex:416,rad,polar state,none,verified
+CH2-S015,$z$,BSC auxiliary error,bab2.tex:484,rad,transformed state,none,verified
+CH2-S016,$k_\rho$,radial gain,bab2.tex:423,1/s,controller parameter,controller-specific suffix,verified
+CH2-S017,$k_\alpha$,DLM heading gain,bab2.tex:428,1/s,controller parameter,none,verified
+CH2-S018,$k_\beta,k_{\beta,B}$,orientation/auxiliary gains,bab2.tex:428 and 484,1/s,controller parameter,DLM/BSC distinction,verified
+CH2-S019,$k_z$,BSC auxiliary gain,bab2.tex:491,1/s,controller parameter,BSC,verified
+CH2-S020,$V,\dot V$,Lyapunov function and derivative,bab2.tex:219,dimensionless or derivative,mathematical,none,verified
+CH2-S021,$g(\alpha)$,trigonometric coupling term,bab2.tex:436,dimensionless,polar state,none,verified
+CH2-S022,$K$,camera intrinsic matrix,bab2.tex:529,dimensionless matrix,camera frame,none,verified
+CH2-S023,$R,T$,camera rotation and translation,bab2.tex:542,dimensionless and m,matrix/vector,extrinsic,verified
+CH2-S024,$H$,homography or planar transformation,bab2.tex:557,dimensionless matrix,arena/image,none,clarify terminology in W8C.2E
+CH2-S025,$e_p$,position error,bab2.tex:755,m,global/reference point,subscript p,verified
+CH2-S026,$e_\theta$,absolute orientation error,bab2.tex:763,rad,wrapped angular error,subscript theta,verified
+CH2-S027,$t_s$,settling time,bab2.tex:782,s,temporal metric,subscript s,verified with precision/acceptance distinction
+CH2-S028,$A_{lat}$,maximum lateral deviation,bab2.tex:821,m,global trajectory,lat,approved W8A.1 term
+CH2-S029,$d_\perp$,signed perpendicular deviation,bab2.tex:827,m,global arena frame,perpendicular,verified
+CH2-S030,$a_k,a_{max}$,sample acceleration and maximum,bab2.tex:845,m/s^2,discrete time,k/max,verified
+CH2-S031,$R_L$,ideal-to-actual path ratio,bab2.tex:873,dimensionless,path metric,L,verified; inverse historical field documented
+CH2-S032,$S_{ideal},S_{act}$,ideal and actual path lengths,bab2.tex:880,m,path metric,ideal/act,verified
+CH2-S033,$N$,sample or trial count,bab2.tex:730 and 885,integer,statistical/evaluation,none,context-dependent; W8C.2E review

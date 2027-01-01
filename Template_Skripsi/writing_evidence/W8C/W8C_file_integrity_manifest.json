@@ -1,0 +1,28 @@
+{
+  "repository": "E:/Kuliah/SMT 8/SKRIPSI_RECOVERY/06_WORKING_THESIS",
+  "branch": "writing/w8c",
+  "commit_before_edit": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "pre_edit_backups": {
+    "mainmatter/bab1.tex": "EBB443712FE856E755E123820E4644642FA6B9D6C0208548AFE1C3A8AB232134",
+    "mainmatter/bab2.tex": "B360642A5FD6C97CE780B9F98E4F124A6C9FF73CA7078CB4AC55380F9D3FEFFA",
+    "mainmatter/bab3.tex": "37E6307961C0FF51FD354CFDA188AE093B7E795084382EA169178C64C555DF74",
+    "mainmatter/bab4.md": "6292C1BF8E4A26FAE9FEC59F2CC7580DB409140EA78EEEF7722E14DC52FA60C3"
+  },
+  "current_manuscripts": {
+    "mainmatter/bab1.tex": "F6144DA3D76E88BFBC8C56AB38CBBE238629432B9DC5F77D3162F0D70B65CE36",
+    "mainmatter/bab2.tex": "275F3ECAA2D636093FFF174FA7D955AB5FFED67EB2E90D1CF6534D3F4233094D",
+    "mainmatter/bab3.tex": "26AFD57F879BECFFE3E8C96CA6BC980C2CDF87B5194C3DC1E95D6DE8AD105A0C",
+    "mainmatter/bab4.md": "7853224776663B38FB018880B7547B3DA46779C473499A69FEC8AAF41BB2A8CB"
+  },
+  "protected_files": {
+    "mainmatter/bab4.tex": "F502F39AD222B3D074F196AED0477CFE20C2A97D0AC7A96F3DC253522C077DAF"
+  },
+  "verification": {
+    "backup_hashes_verified": true,
+    "protected_hashes_verified": true,
+    "new_simulations": 0,
+    "new_pybullet_clients": 0,
+    "new_statistical_tests": 0,
+    "latex_compilations": 0
+  }
+}

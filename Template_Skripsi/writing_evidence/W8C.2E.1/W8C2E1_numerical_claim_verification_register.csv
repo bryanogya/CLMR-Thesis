@@ -1,0 +1,24 @@
+claim_id,section,location,manuscript_value,unit,authoritative_artifact,source_location,authoritative_value,precision,verification,correction
+NC001,4.2.1,bab4.md:25,0.27,m,final closure configuration_snapshot.json,wheelbase,0.269991 CAD value; 0.27 nominal,6 decimals,SOURCE_LINKED,none
+NC002,4.2.1,bab4.md:26,0.213921,m,final closure configuration_snapshot.json,front_track_width,0.213921,6 decimals,VERIFIED,none
+NC003,4.2.1,bab4.md:27,0.203849,m,final closure configuration_snapshot.json,rear_track_width,0.203849,6 decimals,VERIFIED,none
+NC004,4.2.1,bab4.md:31,1.751233,kg,final closure configuration_snapshot.json,total_mass,1.751233,6 decimals,VERIFIED,none
+NC005,4.2.2,bab4.md:214,0.350 3.400 6.500,,Phase 8I frozen baseline,controller gains,0.350;3.400;6.500,3 decimals,VERIFIED,none
+NC006,4.2.2,bab4.md:230,0.350 0.6036928768687413 3.1887074930959405,,Phase 8I frozen baseline,controller gains,as stated,16 decimals,VERIFIED,none
+NC007,4.2.3,bab4.md:300,(1.25 0.95 pi/2),m rad,final closure configuration_snapshot.json,goal1,as stated,2 decimals/SI,SOURCE_LINKED,none
+NC008,4.2.3,bab4.md:301,(1.25 1.10 pi/2),m rad,final closure configuration_snapshot.json,goal2,as stated,2 decimals/SI,SOURCE_LINKED,none
+NC009,4.2.3,bab4.md:330,0.15,m,final closure configuration_snapshot.json,transition_radius,0.15,2 decimals,VERIFIED,none
+NC010,4.2.3,bab4.md:350,0.01;0.10;5, m; m; deg,final closure configuration_snapshot.json,termination thresholds,as stated,2 decimals,VERIFIED,none
+NC011,4.2.3,bab4.md:360,1.0,s,final closure configuration_snapshot.json,confirmation_duration,1.0,1 decimal,VERIFIED,none
+NC012,4.2.3,bab4.md:365,2.0,s,final closure configuration_snapshot.json,holding_duration,2.0,1 decimal,VERIFIED,none
+NC013,4.2.4,bab4.md:450,12 groups x 10 trials,groups/trials,final closure final_experimental_accounting.json,scenario accounting,12 and 10,integer,VERIFIED,none
+NC014,4.2.4,bab4.md:450,120 paired / 240 executions, pairs/executions,final closure final_experimental_accounting.json,counts,120 and 240,integer,VERIFIED,none
+NC015,4.2.5,bab4.md:622,0.054234, p,final closure final_primary_statistical_results.csv,position pooled p,0.054234,6 decimals,SOURCE_LINKED,none
+NC016,4.2.5,bab4.md:622,0.108468, p Holm,final closure final_primary_statistical_results.csv,position pooled Holm,0.108468,6 decimals,SOURCE_LINKED,none
+NC017,4.2.5,bab4.md:622,0.015608, p,final closure stratified results,position stratified p,0.015608,6 decimals,SOURCE_LINKED,none
+NC018,4.2.5,bab4.md:622,0.031216, p Holm,final closure stratified results,position stratified Holm,0.031216,6 decimals,SOURCE_LINKED,none
+NC019,4.2.5,bab4.md:622,[-0.000864;0.000004],m,final closure primary statistical results,pooled CI,as stated,6 decimals,SOURCE_LINKED,none
+NC020,4.2.5,bab4.md:622,[-0.000742;-0.000123],m,final closure bootstrap results,bootstrap CI,as stated,6 decimals,SOURCE_LINKED,none
+NC021,4.2.6,bab4.md:735,120/120,executions,final closure binary outcome analysis,pose acceptance,120/120,integer,VERIFIED,not collision-free claim
+NC022,4.2.6,bab4.md:735,112/120,executions,final closure binary outcome analysis,DLM sampled avoidance,112/120,integer,VERIFIED,sampled planar only
+NC023,4.2.6,bab4.md:735,115/120,executions,final closure binary outcome analysis,BSC sampled avoidance,115/120,integer,VERIFIED,sampled planar only

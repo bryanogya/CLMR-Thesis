@@ -1,0 +1,15 @@
+equation_id,source,location,purpose,variables_or_units,assumptions,cross_chapter,status,issue
+E001,bab2.tex,bab2.tex:141,kinematika x,y,x,y m theta rad v m/s,model bicycle ideal,II-III-IV,VERIFIED,none
+E002,bab2.tex,bab2.tex:141,kinematika y,x,y m theta rad v m/s,model bicycle ideal,II-III-IV,VERIFIED,none
+E003,bab2.tex,bab2.tex:141,kinematika theta,theta rad v m/s L m delta rad,model bicycle ideal,II-III-IV,VERIFIED,none
+E004,bab2.tex,bab2.tex:155,kendala nonholonomik,x_dot y_dot theta, no lateral slip,II-III,VERIFIED,none
+E005,bab2.tex,bab2.tex:370,transformasi polar,rho alpha beta, rho>0 and angle wrapping,II-IV,VERIFIED,singularity documented
+E006,bab2.tex,bab2.tex:405,galat pose,x_e y_e theta_e,wrapped orientation,II-IV,VERIFIED,none
+E007,bab2.tex,bab2.tex:430,DLM control law,k_rho k_alpha k_beta,ideal unsaturated model,II-IV,VERIFIED,none
+E008,bab2.tex,bab2.tex:510,BSC control law,k_rho k_beta k_z,auxiliary z,II-IV,VERIFIED,none
+E009,bab2.tex,bab2.tex:590,local DLM polynomial,s and gains,small-error approximation,II-IV,VERIFIED,local only
+E010,bab2.tex,bab2.tex:620,local BSC polynomial,s and gains,small-error approximation,II-IV,VERIFIED,local only
+E011,bab2.tex,bab2.tex:681,path ratio,S_ideal S_actual,metric convention,II-III-IV,REQUIRES_USER_DECISION,field lineage audit
+E012,bab2.tex,bab2.tex:726,MRE,N and p_ij,hat p_ij,denominator and squared norm ambiguous,II-III,REQUIRES_USER_DECISION,do not silently change
+E013,bab4.md,bab4.md:645,combined settling time,seconds and 0.1 s samples,Goal 2 and complete hold,II-III-IV,VERIFIED,discrete observation
+E014,bab4.md,bab4.md:690,maximum lateral deviation,meters,rear axle and reference line,II-IV,VERIFIED,not oscillation metric

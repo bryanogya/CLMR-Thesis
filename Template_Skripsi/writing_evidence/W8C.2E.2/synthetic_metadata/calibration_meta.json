@@ -1,0 +1,44 @@
+{
+  "camera_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "chessboard_size": [
+    9,
+    6
+  ],
+  "square_size_mm": 25.0,
+  "mean_reprojection_error": 0.334995854037363,
+  "mean_reprojection_error_px": 0.5,
+  "rmse_reprojection_error_px": 0.5802298395176404,
+  "opencv_rms_reprojection_error_px": 0.25,
+  "valid_image_count": 1,
+  "total_point_count": 3,
+  "points_per_image": [
+    3
+  ],
+  "reprojection_error_definition": "global point-weighted mean Euclidean residual; RMSE is sqrt(mean squared 2D residual magnitude)",
+  "metric_schema_version": "2.0"
+}

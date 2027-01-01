@@ -1,0 +1,13 @@
+term_id,location,observed_term,standard_term,status,action
+TERM-001,bab1.tex:5,mobile robot,mobile robot,consistent,retain
+TERM-002,bab1.tex:5,CLMR,CLMR,defined by context,retain
+TERM-003,bab1.tex:5,differential drive,differential drive,consistent,retain
+TERM-004,bab1.tex:7,trajectory tracking,trajectory tracking,consistent,retain
+TERM-005,bab1.tex:7,path following,path following,consistent,retain
+TERM-006,bab1.tex:7,point stabilization,point stabilization,consistent,retain
+TERM-007,bab1.tex:9,BSC,Backstepping Controller,defined in context,retain
+TERM-008,bab1.tex:11,DLM,Direct Lyapunov Method,defined in context,retain
+TERM-009,bab1.tex:13,ArUco marker,ArUco marker,consistent,retain
+TERM-010,bab1.tex:45,deviasi lateral maksimum,deviasi lateral maksimum,approved W8A.1 term,retain
+TERM-011,bab1.tex:46,error posisi,galat posisi,minor mixed terminology,retain existing thesis usage; W8C.2E review
+TERM-012,bab1.tex:46,error orientasi,galat orientasi,minor mixed terminology,retain existing thesis usage; W8C.2E review

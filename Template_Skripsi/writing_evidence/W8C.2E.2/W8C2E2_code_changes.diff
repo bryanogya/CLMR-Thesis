@@ -1,0 +1,16 @@
+diff --git a/REAL/camera_calibration.py b/REAL/camera_calibration.py
+--- a/REAL/camera_calibration.py
++++ b/REAL/camera_calibration.py
+@@
+-error = cv2.norm(imgpoints[i], imgpoints2, cv2.NORM_L2) / len(imgpoints2)
++pointwise residual magnitudes are calculated for every two-dimensional point;
++global MRE, global RMSE, and legacy normalized L2 are recorded separately.
+@@
+-ret, mtx, dist, rvecs, tvecs = cv2.calibrateCamera(...)
++opencv_rms, mtx, dist, rvecs, tvecs = cv2.calibrateCamera(...)
+@@
+-"mean_reprojection_error": float(mean_err)
++"mean_reprojection_error": legacy value,
++"mean_reprojection_error_px": pointwise MRE,
++"rmse_reprojection_error_px": global RMSE,
++"opencv_rms_reprojection_error_px": opencv_rms

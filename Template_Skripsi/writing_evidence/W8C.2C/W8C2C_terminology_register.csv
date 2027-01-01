@@ -1,0 +1,24 @@
+term_id,location,observed_term,preferred_term,status,action
+TERM3-001,Chapter III,CLMR,Car-Like Mobile Robot (CLMR),consistent,retain
+TERM3-002,Chapter III,DLM,Direct Lyapunov Method (DLM),consistent,retain
+TERM3-003,Chapter III,BSC,Backstepping Controller (BSC),consistent,retain
+TERM3-004,Chapter III,point stabilization,point stabilization,consistent,retain
+TERM3-005,Chapter III,pose,pose,consistent,retain
+TERM3-006,Chapter III,heading,orientasi/heading,mixed,W8C.2E review
+TERM3-007,Chapter III,waypoint,titik bantu/waypoint,mixed,W8C.2E review
+TERM3-008,Chapter III,state feedback,umpan balik keadaan,defined by context,retain
+TERM3-009,Chapter III,steering,steering/kemudi,mixed,W8C.2E review
+TERM3-010,Chapter III,wheelbase,wheelbase,consistent,retain
+TERM3-011,Chapter III,track width,lebar jejak roda,consistent,retain
+TERM3-012,Chapter III,kingpin,jarak kingpin,consistent,retain
+TERM3-013,Chapter III,saturation,saturasi,consistent,retain
+TERM3-014,Chapter III,calibration,kalibrasi,consistent,retain
+TERM3-015,Chapter III,homography,homografi/homography,not used consistently,W8C.2E review
+TERM3-016,Chapter III,marker loss,kehilangan marker,consistent,retain
+TERM3-017,Chapter III,rejection sampling,rejection sampling,established term,retain
+TERM3-018,Chapter III,terminal confirmation,konfirmasi terminal,consistent,retain
+TERM3-019,Chapter III,hold,interval hold/interval tahan,mixed,W8C.2E review
+TERM3-020,Chapter III,timeout,waktu habis/timeout,mixed,W8C.2E review
+TERM3-021,Chapter III,clearance,clearance/jarak bebas,mixed,W8C.2E review
+TERM3-022,Chapter III,containment,containment/pengurungan,mixed,W8C.2E review
+TERM3-023,Chapter III,maximum lateral deviation,deviasi lateral maksimum,approved,retain

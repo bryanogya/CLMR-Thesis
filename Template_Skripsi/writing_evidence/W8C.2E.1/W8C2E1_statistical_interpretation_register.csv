@@ -1,0 +1,10 @@
+interpretation_id,section,metric,family,sample,method,reported_values,interpretation,status
+SI001,4.2.5,final position error,original primary,120 pairs,pooled paired t-test,p=0.054234; Holm=0.108468,primary pooled decision does not reject,VERIFIED
+SI002,4.2.5,final position error,sensitivity,120 pairs,stratified paired,p=0.015608; Holm=0.031216,stratified result differs and is sensitivity,VERIFIED
+SI003,4.2.5,final position error,sensitivity,120 pairs,Wilcoxon signed-rank,p=0.452282,nonsignificant sensitivity result,VERIFIED
+SI004,4.2.5,final position error,sensitivity,120 pairs,stratified bootstrap,CI [-0.000742;-0.000123],bootstrap interval is not the pooled test,VERIFIED
+SI005,4.2.5,primary metrics,original primary,120 pairs,paired analysis,see Table 4.19,interpret per metric and preserve direction,VERIFIED
+SI006,4.2.6,supplementary settling time,supplementary primary,120 pairs,stratified paired,source table,lower is favorable; acceptance-based metric,VERIFIED
+SI007,4.2.6,minimum clearance,supplementary primary,120 pairs,stratified paired,source table,larger is favorable; sampled planar limitation,VERIFIED
+SI008,4.2.6,sampled obstacle avoidance,supplementary binary,120 pairs,exact paired binary analysis,source table,paired proportion difference not continuous effect size,VERIFIED
+SI009,4.2.6,geometric overlap,exploratory,13 cases,descriptive geometry,13 positive-area overlaps,not physical collision claim,VERIFIED

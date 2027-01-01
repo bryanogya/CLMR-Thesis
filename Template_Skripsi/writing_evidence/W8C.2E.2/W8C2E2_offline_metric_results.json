@@ -1,0 +1,428 @@
+{
+  "status": "COMPLETED_METHOD_B_FIXED_INTRINSIC_RECONSTRUCTION",
+  "method": "fixed existing intrinsics and distortion; findChessboardCorners; solvePnP per image; projectPoints",
+  "source_images": "E:\\Kuliah\\SMT 8\\SKRIPSI\\REAL\\calib_images",
+  "calibration_parameters": "E:\\Kuliah\\SMT 8\\SKRIPSI\\REAL\\calib_output\\calibration.npz",
+  "valid_image_count": 50,
+  "total_point_count": 2700,
+  "valid_files": [
+    "calib_000.jpg",
+    "calib_001.jpg",
+    "calib_002.jpg",
+    "calib_003.jpg",
+    "calib_004.jpg",
+    "calib_005.jpg",
+    "calib_006.jpg",
+    "calib_007.jpg",
+    "calib_008.jpg",
+    "calib_009.jpg",
+    "calib_010.jpg",
+    "calib_011.jpg",
+    "calib_012.jpg",
+    "calib_013.jpg",
+    "calib_014.jpg",
+    "calib_015.jpg",
+    "calib_016.jpg",
+    "calib_017.jpg",
+    "calib_018.jpg",
+    "calib_019.jpg",
+    "calib_020.jpg",
+    "calib_021.jpg",
+    "calib_022.jpg",
+    "calib_023.jpg",
+    "calib_024.jpg",
+    "calib_025.jpg",
+    "calib_026.jpg",
+    "calib_027.jpg",
+    "calib_028.jpg",
+    "calib_029.jpg",
+    "calib_030.jpg",
+    "calib_031.jpg",
+    "calib_032.jpg",
+    "calib_033.jpg",
+    "calib_034.jpg",
+    "calib_035.jpg",
+    "calib_036.jpg",
+    "calib_037.jpg",
+    "calib_038.jpg",
+    "calib_039.jpg",
+    "calib_040.jpg",
+    "calib_041.jpg",
+    "calib_042.jpg",
+    "calib_043.jpg",
+    "calib_044.jpg",
+    "calib_045.jpg",
+    "calib_046.jpg",
+    "calib_047.jpg",
+    "calib_048.jpg",
+    "calib_049.jpg"
+  ],
+  "skipped_files": [],
+  "metrics": {
+    "mean_reprojection_error_px": 0.22642292156824415,
+    "rmse_reprojection_error_px": 0.6351692537533118,
+    "legacy_reprojection_error_px": 0.04277139531449478,
+    "valid_image_count": 50,
+    "total_point_count": 2700,
+    "points_per_image": [
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54
+    ],
+    "per_image": [
+      {
+        "point_count": 54,
+        "mre_px": 0.14082232637173692,
+        "rmse_px": 0.16044697036013983,
+        "legacy_error_px": 0.021834067119877724
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1518961590411554,
+        "rmse_px": 0.17435306523145352,
+        "legacy_error_px": 0.023726446939291764
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13664534731196204,
+        "rmse_px": 0.15441682328530942,
+        "legacy_error_px": 0.021013468041696
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.2136125242027004,
+        "rmse_px": 0.23707446784867847,
+        "legacy_error_px": 0.03226174873728435
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.17134866840447602,
+        "rmse_px": 0.19169740224022125,
+        "legacy_error_px": 0.026086712250311277
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.12292912198481344,
+        "rmse_px": 0.1392625144124888,
+        "legacy_error_px": 0.018951227811532547
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.14584540654112801,
+        "rmse_px": 0.1614894968255209,
+        "legacy_error_px": 0.021975937002296116
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1329885409490705,
+        "rmse_px": 0.14631227538446095,
+        "legacy_error_px": 0.019910578766528044
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.11989468543844634,
+        "rmse_px": 0.12906689833882173,
+        "legacy_error_px": 0.017563780200765725
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.10646955022841934,
+        "rmse_px": 0.12413988611565673,
+        "legacy_error_px": 0.0168932987616985
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1361922875281872,
+        "rmse_px": 0.14683862437023235,
+        "legacy_error_px": 0.0199822057910709
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.663286323549052,
+        "rmse_px": 0.8781679437873006,
+        "legacy_error_px": 0.1195035205971104
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.10650060952064432,
+        "rmse_px": 0.12218327064782052,
+        "legacy_error_px": 0.016627037121752074
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.11245289918560172,
+        "rmse_px": 0.13517537306049646,
+        "legacy_error_px": 0.018395038321587533
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.09965944721375021,
+        "rmse_px": 0.1135458217809553,
+        "legacy_error_px": 0.015451629210463155
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.2119579513556857,
+        "rmse_px": 0.24295425143123672,
+        "legacy_error_px": 0.03306188593590998
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.14853307173612937,
+        "rmse_px": 0.17435777975450711,
+        "legacy_error_px": 0.023727088504617425
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.5413903259248359,
+        "rmse_px": 1.2289740490128411,
+        "legacy_error_px": 0.16724218484464806
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.4386887541820531,
+        "rmse_px": 0.508254116408375,
+        "legacy_error_px": 0.06916462471498011
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13464968759637413,
+        "rmse_px": 0.1477341368338558,
+        "legacy_error_px": 0.020104069601858683
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1412032425246261,
+        "rmse_px": 0.16294165830808016,
+        "legacy_error_px": 0.02217355114987354
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.09992359024508536,
+        "rmse_px": 0.1143851783360729,
+        "legacy_error_px": 0.015565851170035285
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13772700510507108,
+        "rmse_px": 0.152086404761608,
+        "legacy_error_px": 0.0206963382489072
+      },
+      {
+        "point_count": 54,
+        "mre_px": 1.3049528156563635,
+        "rmse_px": 2.5583422919008307,
+        "legacy_error_px": 0.3481462890299718
+      },
+      {
+        "point_count": 54,
+        "mre_px": 1.881743042214462,
+        "rmse_px": 3.0578583700202215,
+        "legacy_error_px": 0.41612181734712334
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.20449866279221648,
+        "rmse_px": 0.2309936670559838,
+        "legacy_error_px": 0.03143425656119471
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.6126083733497539,
+        "rmse_px": 0.816194564360508,
+        "legacy_error_px": 0.11107001186202492
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.08511766272047756,
+        "rmse_px": 0.09610338983998905,
+        "legacy_error_px": 0.013078014869985902
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.11040763750175853,
+        "rmse_px": 0.1240272493574845,
+        "legacy_error_px": 0.0168779708403761
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.0899266605670568,
+        "rmse_px": 0.09940514720575216,
+        "legacy_error_px": 0.013527327136685656
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.09361680368854577,
+        "rmse_px": 0.10540762452597383,
+        "legacy_error_px": 0.01434416083819519
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.09949436908339482,
+        "rmse_px": 0.10986722366103872,
+        "legacy_error_px": 0.014951035412543313
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.10825133938858082,
+        "rmse_px": 0.12071568481911756,
+        "legacy_error_px": 0.016427323986526413
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.20267567511486642,
+        "rmse_px": 0.23316103644595162,
+        "legacy_error_px": 0.03172919817728074
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1407006913759935,
+        "rmse_px": 0.16053381384007803,
+        "legacy_error_px": 0.02184588502061863
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.19692505372237376,
+        "rmse_px": 0.23698896294741728,
+        "legacy_error_px": 0.03225011299402896
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13035485401256153,
+        "rmse_px": 0.1497973467689622,
+        "legacy_error_px": 0.020384836911483763
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1376241944142888,
+        "rmse_px": 0.15508209678981114,
+        "legacy_error_px": 0.02110400029866391
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1542834403488104,
+        "rmse_px": 0.1808537426228002,
+        "legacy_error_px": 0.024611077083249885
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.11534413150860662,
+        "rmse_px": 0.13056358023770429,
+        "legacy_error_px": 0.017767452809628062
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.12983671346664188,
+        "rmse_px": 0.14508356462663166,
+        "legacy_error_px": 0.019743372411075252
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.12452936305087967,
+        "rmse_px": 0.14177468399840995,
+        "legacy_error_px": 0.019293090791135083
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.11183445467906153,
+        "rmse_px": 0.126736691393206,
+        "legacy_error_px": 0.01724667920010751
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.10529236981757752,
+        "rmse_px": 0.12457332402937021,
+        "legacy_error_px": 0.01695228219079709
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.10746715771667183,
+        "rmse_px": 0.12595897483884907,
+        "legacy_error_px": 0.01714084538218029
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13336077676642497,
+        "rmse_px": 0.1483040659877554,
+        "legacy_error_px": 0.020181627136113687
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.12838370760004414,
+        "rmse_px": 0.1389243645792094,
+        "legacy_error_px": 0.018905211447746897
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.1156707312769918,
+        "rmse_px": 0.131564478158879,
+        "legacy_error_px": 0.017903657764710867
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.14742080861077042,
+        "rmse_px": 0.16507365871379123,
+        "legacy_error_px": 0.02246367965684015
+      },
+      {
+        "point_count": 54,
+        "mre_px": 0.13420706182602732,
+        "rmse_px": 0.15546610884505893,
+        "legacy_error_px": 0.021156257720354718
+      }
+    ],
+    "reprojection_error_definition": "global point-weighted mean Euclidean residual; RMSE is sqrt(mean squared 2D residual magnitude)",
+    "metric_schema_version": "2.0"
+  },
+  "not_exact_original_reproduction": true,
+  "calibrateCamera_executions": 0,
+  "camera_sessions": 0,
+  "production_artifacts_modified": false
+}

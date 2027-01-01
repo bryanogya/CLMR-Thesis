@@ -1,0 +1,4 @@
+*** Begin Patch
+*** Add File: E:/Kuliah/SMT 8/SKRIPSI_RECOVERY/06_WORKING_THESIS/Template_Skripsi/writing_evidence/W8C.2C/W8C2C_manuscript_changes.diff
++
+*** End Patch

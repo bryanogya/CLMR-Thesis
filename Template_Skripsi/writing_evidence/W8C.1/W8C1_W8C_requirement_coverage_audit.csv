@@ -1,0 +1,11 @@
+requirement_id,original_scope,actual_work,supporting_evidence,coverage,remaining_deficiency,action
+W8C-01,language refinement,reviewed Chapters I-IV and applied targeted corrections,W8C1 paragraph and change registers,COMPLETE,none,none
+W8C-02,terminology register,expanded cross-chapter terminology review,W8C1 terminology register,COMPLETE,some established English terms retained,review during W9 integration
+W8C-03,citation audit,individual claim classes and existing keys audited,W8C1 citation audit and literature register,PARTIALLY_COMPLETE,external full-text access not universal,W9.1 verification queue
+W8C-04,table audit,all 21 tables inventoried individually,W8C1 table audit,COMPLETE,layout decisions deferred,W9
+W8C-05,figure audit,all 47 figures/placeholders inventoried individually,W8C1 figure audit,COMPLETE,final assets not produced by design,W9
+W8C-06,pole matching redundancy,duplicate discussion consolidated in Bab IV Markdown,W8C1 chapter4 report and diff,COMPLETE,LaTeX integration pending,W9
+W8C-07,terminal redundancy,repeated terminal paragraphs consolidated while retaining behavior,W8C1 chapter4 report and diff,COMPLETE,LaTeX integration pending,W9
+W8C-08,scientific preservation,numerical and mathematical substance checked,W8C1 preservation audits,COMPLETE,manual compile still required,user
+W8C-09,static validation,labels,braces,environment and forbidden escape scans performed,W8C1 LaTeX report,PARTIALLY_COMPLETE,compilation-dependent warnings remain,W9/manual compile
+W8C-10,physical validation status,physical dependencies retained as open,W8C1 dependency register,DEFERRED_BY_DESIGN,hardware evidence unavailable,physical experiment

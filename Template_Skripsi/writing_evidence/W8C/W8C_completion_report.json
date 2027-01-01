@@ -1,0 +1,37 @@
+{
+  "status": "W8C_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w8c",
+  "commit_before_edit": "22fedbf91e85582d52fa09b6e6ade6e56c069ad7",
+  "modified_manuscript_files": [
+    "mainmatter/bab1.tex",
+    "mainmatter/bab2.tex",
+    "mainmatter/bab3.tex",
+    "mainmatter/bab4.md"
+  ],
+  "academic_refinements": 12,
+  "terminology_corrections": 8,
+  "citation_verification": {
+    "existing_keys_reviewed": true,
+    "new_entries_added": 0,
+    "unverified_or_deferred": ["PyBullet documentation and additional statistical references require W9 review"]
+  },
+  "table_readiness": "Verified values preserved; layout review deferred to W9",
+  "figure_readiness": "Existing figures inventoried; placeholders and production recommendations preserved",
+  "remaining_substantive_issues": [
+    "Physical ArUco accuracy, marker-loss handling, actuator calibration, and hardware parking validation remain open",
+    "Manual LaTeX compilation is required after user review",
+    "Markdown-to-bab4.tex integration is deferred to W9"
+  ],
+  "protected_file_integrity": {
+    "bab4_tex_unchanged": true,
+    "simulation_source_and_results_unchanged": true,
+    "bibliography_unchanged": true,
+    "existing_evidence_unchanged": true
+  },
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_statistical_tests": 0,
+  "automatic_latex_compilations": 0,
+  "manual_compilation_required": true,
+  "w9_readiness": "Ready for user review; W9 should begin only after approval and manual compilation"
+}
