@@ -1,0 +1,2 @@
+audit_id,scope,result,method,evidence,limitation
+DUP-001,67 cited keys,NO_CONFIRMED_DUPLICATES,normalized DOI/title + author/year/venue review; W9.1A duplicate title-year inventory cross-check,W9.1A/bibliography_inventory.csv; external_metadata_verification.csv,No duplicate is confirmed; no full-text identity review was performed for unresolved records.

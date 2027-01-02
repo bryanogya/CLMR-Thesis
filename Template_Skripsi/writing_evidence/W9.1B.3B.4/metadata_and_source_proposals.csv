@@ -1,0 +1,13 @@
+﻿key,current_issue,proposal,status
+Chaudhry2025,arXiv identity and no DOI,"Published DOI 10.1109/TASE.2025.3588584, IEEE TASE vol.22 2025; choose cited edition explicitly.",PROPOSAL_ONLY
+epon2024,DOI includes /FIGURES/17,"10.1007/s40799-023-00646-0; Čepon et al.; online 2023, issue 2024.",PROPOSAL_ONLY
+Kim2024,Local authors duplicate abbreviated/full names,"Use official Doyoung Kim, Jae Hwan Bong, Seongkyun Jeong from publisher after review.",PROPOSAL_ONLY
+GarridoJurado2014,Missing DOI,10.1016/j.patcog.2014.01.005,PROPOSAL_ONLY
+OpenCV2024a,Exact historical version ambiguous,"Official current tutorial identified; pin actual version and access date, not unverified 2024 date.",PROPOSAL_ONLY
+OpenCV2024b,Version not confirmed,Official 4.x API identified; pin installed/used version.,PROPOSAL_ONLY
+Mathworks2012,2012 revision not verified,Current official camera calibration page identified; use access date and document version if available.,PROPOSAL_ONLY
+Mathworks2012b,2012 revision not verified,"Current official evaluation page identified; use access date, avoid invented publication year.",PROPOSAL_ONLY
+calibio2026,Historical source ambiguity,Official generator identified; exact pattern and date still unknown.,PROPOSAL_ONLY
+Basler2024,Historical date not confirmed,Official vendor page located; use access date and verified publication date only.,PROPOSAL_ONLY
+Shipitko2018,Figures not verified,Author-linked record; inspect underlying full thesis and original attribution.,OPEN
+Bakti2016,PDF retrieval failed,Publisher identity confirmed; obtain lawful full text or alternative source for formula.,OPEN

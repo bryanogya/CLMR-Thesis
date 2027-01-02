@@ -1,0 +1,11 @@
+finding_id,figure_id,severity,finding_type,finding,status,recommended_next_step
+B2-F001,F001,MEDIUM,PROVENANCE,visual identity and reuse terms not independently verified,OPEN,verify source image and rights
+B2-F002,F002,MEDIUM,PROVENANCE,exact Ma2019 figure and permission not independently verified,OPEN,verify source figure and rights
+B2-F003,F003,MEDIUM,PROVENANCE,exact Gu2017 figure and permission not independently verified,OPEN,verify source figure and rights
+B2-F004,F011,MEDIUM,PROVENANCE,calibio2026 generator/version and terms not independently verified,OPEN,document generator provenance
+B2-F005,F012,MEDIUM,PROVENANCE,GarridoJurado2014 image match and rights not independently verified,OPEN,compare source or confirm independent authorship
+B2-F006,F015,MEDIUM,OWNERSHIP,diagram-pcs1.png ownership evidence absent,OPEN,user confirmation required
+B2-F007,F018,MEDIUM,OWNERSHIP,diagram-pcs.png ownership evidence absent,OPEN,user confirmation required
+B2-F008,F017,HIGH,IMPLEMENTATION,inspected aruco_tracker.py maps marker center to arena without marker-to-rear-axle transform,CONFIRMED,methodology/implementation decision required in later authorized phase
+B2-F009,F020,MEDIUM,ARCHITECTURE,physical software loop is described as planned and not experimentally validated,CONFIRMED_LIMITATION,retain qualification
+B2-F010,F005;F006;F008;F009,MEDIUM,PROVENANCE,restored source assets remain unverified for visual match and permission,OPEN,do not infer resolution from restoration decision

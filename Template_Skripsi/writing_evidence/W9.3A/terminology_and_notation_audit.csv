@@ -1,0 +1,10 @@
+audit_id,term_or_notation,locations,assessment,severity,evidence,recommendation
+TN-001,CLMR,"bab1-bab3",CONSISTENT,INFO,"Car-like mobile robot terminology is used consistently.","No change required."
+TN-002,"DLM and BSC","bab1-bab3",CONSISTENT,INFO,"Controller names and abbreviations are stable.","Retain definitions at first use."
+TN-003,"rho alpha beta","bab2.tex polar equations; bab3.tex controller method",CONSISTENT,INFO,"The polar variables and rear-axle reference agree across chapters.","Preserve notation."
+TN-004,"MRE and RMSE","bab2.tex calibration definitions; bab3.tex methodology",CONSISTENT,INFO,"Both use global pointwise residual aggregation in pixels, as established by W8C.2E.2.","Retain the distinction from OpenCV RMS."
+TN-005,"position and orientation acceptance","bab1.tex; bab3.tex; bab4.md",CONSISTENT,INFO,"Inclusive thesis acceptance thresholds are separated from the 0.01 m precision criterion.","Retain both definitions without conflation."
+TN-006,"sampling period","bab3.tex and bab4.md",CONSISTENT,INFO,"The 0.1 s controller/logging period is consistently reported.","No change required."
+TN-007,"Goal and target terminology","bab3.tex and bab4.md",MINOR_VARIATION,LOW,"Goal, target, and waypoint are used with the same operational meaning but not always the same wording.","Standardize wording only during editorial integration if desired."
+TN-008,"maximum lateral deviation","bab2.tex and bab4.md",CONSISTENT,INFO,"The metric is not presented as a direct oscillation or stability measure.","Preserve the geometric-quality interpretation."
+TN-009,"active timeout versus hold","bab3.tex and bab4.md",CONSISTENT,INFO,"The active 30 s budget is distinguished from the post-trigger 2 s hold.","No change required."

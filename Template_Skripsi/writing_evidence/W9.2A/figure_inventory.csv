@@ -1,0 +1,25 @@
+figure_id,chapter,source_file,line_range,label,asset_paths,caption,citation_keys,figure_class,usage_status
+F001,II,bab2.tex,72-77,fig:car-like_mr,images/clmr.png,"Car-like mobile robot",JetsonHacks2018,EXTERNAL,CURRENT
+F002,II,bab2.tex,84-89,fig:ackermann_steer,images/ackermann.png,"Bagan steering Ackermann",Ma2019,EXTERNAL,CURRENT
+F003,II,bab2.tex,134-139,fig:bicycle kinematic,images/bicycle-kinematic-model.png,"Diagram model kinematik bicycle",Gu2017,EXTERNAL,CURRENT
+F004,II,bab2.tex,170-207,fig:lyapunov_control,TikZ,"Blok diagram Lyapunov-based control untuk point stabilization",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F005,II,bab2.tex,211-216,fig:lyapunov_graph,images/lyapunov_graph.png,"Ilustrasi bentuk umum fungsi Lyapunov",Hilhorst2015,EXTERNAL,CURRENT
+F006,II,bab2.tex,250-255,fig:asymptotic_stability,images/asymptotic.eps,"Ilustrasi stabilitas asimtotik",Azizi2021,EXTERNAL,CURRENT
+F007,II,bab2.tex,279-362,fig:unicycle_complete_polar,TikZ,"Diagram koordinat posisi dan orientasi robot relatif terhadap titik tujuan",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F008,II,bab2.tex,599-604,fig:rad-dist,images/rad-dist.png,"Ilustrasi distorsi radial",Shipitko2018,EXTERNAL,CURRENT
+F009,II,bab2.tex,622-627,fig:tang-dist,images/tang-dist.png,"Ilustrasi penyebab mekanis terjadinya distorsi tangensial",Shipitko2018,EXTERNAL,CURRENT
+F010,II,bab2.tex,647-685,fig:pinhole_focal,TikZ,"Ilustrasi kesebangunan segitiga untuk perhitungan panjang fokus",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F011,II,bab2.tex,726-731,fig:chessboard,images/chessboard.pdf,"Chessboard Pattern untuk kalibrasi",calibio2026,EXTERNAL,CURRENT
+F012,II,bab2.tex,772-777,fig:contoh_aruco,images/contoh_aruco.png,"Contoh ArUco marker",GarridoJurado2014,EXTERNAL,CURRENT
+F013,III,bab3.tex,34-81,fig:flowchart_penelitian,TikZ,"Diagram alir prosedur penelitian",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F014,III,bab3.tex,93-116,fig:robot_umum,"images/iso-dim-nobg.png;images/samping-dim-nobg.png","Desain robot (a) Tampak isometrik (b) Tampak samping",,CAD_DERIVED,CURRENT
+F015,III,bab3.tex,157-162,fig:kinematic model,images/diagram-pcs1.png,"Ilustrasi bicycle kinematic model pada car-like mobile robot",,AUTHOR_CREATED_OR_UNVERIFIED,CURRENT
+F016,III,bab3.tex,228-305,fig:setup_3d_iso,TikZ,"Ilustrasi pengaturan kamera dan area kerja robot",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F017,III,bab3.tex,321-398,fig:alur_aruco,TikZ,"Diagram alir pemrosesan citra untuk deteksi pose robot",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F018,III,bab3.tex,425-430,fig:error_model,images/diagram-pcs.png,"Ilustrasi error model posisi robot dalam koordinat polar (rho, alpha, beta)",,AUTHOR_CREATED_OR_UNVERIFIED,CURRENT
+F019,III,bab3.tex,656-690,fig:blok-sistem,TikZ,"Blok diagram implementasi sistem kontrol CLMR",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F020,III,bab3.tex,706-798,fig:software_architecture,TikZ,"Diagram blok arsitektur perangkat lunak dan aliran data sistem",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F021,III,bab3.tex,811-870,fig:flowchart_parking,TikZ,"Diagram alir algoritma parkir dengan evaluasi target",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F022,III,bab3.tex,921-997,fig:skenario_1_dual,TikZ,"Visualisasi skenario 1",,AUTHOR_CREATED_DIAGRAM,CURRENT
+F023,III,bab3.tex,1005-1068,fig:skenario_2_offset,TikZ,"Visualisasi skenario 2",,AUTHOR_CREATED_DIAGRAM,CURRENT
+

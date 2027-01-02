@@ -1,0 +1,4 @@
+finding_id,chapter,location,finding,severity,recommended_action,status
+COV-001,I-III,all cited claim occurrences,Full-text source alignment remains unverified,HIGH,Verify each source in W9.1B,OPEN
+COV-002,III,"camera calibration, homography, Monte Carlo methodology",Some methodological claims have no citation occurrence in Chapter III,MEDIUM,Assess citation need and add only verified sources,OPEN
+COV-003,II,MRE/RMSE definitions,Definitions are implementation-consistent; source attribution still requires full-text audit,MEDIUM,Verify OpenCV and calibration references,OPEN

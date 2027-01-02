@@ -1,0 +1,15 @@
+﻿id,severity,scope,finding,recommended_disposition
+LOC01,HIGH,MAP-0015,GPS-only attribution incorrect and signed component means treated as magnitude/general accuracy.,"Correct receiver, metric and scope."
+LOC02,HIGH,MAP-0092,Wiech mean-position and angle bounds unsupported as stated.,Use actual uncertainties and conditions; distinguish own data.
+LOC03,HIGH,AC-0071,Brown-Conrady coordinate units need normalization for OpenCV model.,Correct notation before assigning production coefficients.
+LOC04,HIGH,Architecture,Potential marker height/parallax and rear axle reference mismatch.,Read-only verify actual geometry before any correction.
+LOC05,HIGH,Architecture,Physical odometry excluded in snapshot; stale architecture descriptions possible.,Audit current repo separately; no assumption of bridging.
+LOC06,MEDIUM,MAP-0069,Joon onboard approach does not support overhead setup.,Use Wiech/design-specific wording.
+LOC07,MEDIUM,MAP-0074/75/78,Historical claim boundaries misaligned with citation targets.,Keep mapping IDs and record corrected targets.
+LOC08,MEDIUM,MAP-0087/88,Pixel residual not independent world accuracy; legacy aggregation differs.,Retain W8 metric definitions.
+LOC09,MEDIUM,MAP-0089/90,General comparative lighting claim unsupported; Kim not direct PnP algorithm evidence.,Qualify and add official PnP documentation.
+LOC10,MEDIUM,MAP-0079/81/84/91,Local image provenance not verifiable.,Check files and source/rights.
+LOC11,MEDIUM,MAP-0082,Bakti equation not verified.,Confirm full text or cite defensible alternative.
+LOC12,MEDIUM,Bibliography,"DOI, author duplicates, publication dates and documentation versions need review.","Proposals only, no BibTeX changes."
+LOC13,MEDIUM,MAP-0031,Literature-wide novelty not established by one source.,Narrow to actual comparison.
+LOC14,MEDIUM,AC-0069,Chaudhry caption/prose coefficient sign discrepancy.,Use explicit forward coordinate mapping.

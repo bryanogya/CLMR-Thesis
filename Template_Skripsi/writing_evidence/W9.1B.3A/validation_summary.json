@@ -1,0 +1,44 @@
+{
+  "status": "W9_1B3A_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "verification_date": "2027-01-02",
+  "input_zip_sha256": "ffd772d6a6019010fc6edeeea5e59a4cc58dc44d0f1106e8fa44d1127acb9a19",
+  "priority_count": 28,
+  "historical_count": 16,
+  "ambiguous_count": 6,
+  "previous_open_count": 3,
+  "target_union_count": 40,
+  "cited_union_count": 33,
+  "uncited_union_count": 7,
+  "priority_access_counts": {
+    "FULL_DOCUMENT_TEXT_RETRIEVABLE": 18,
+    "PUBLIC_WEB_DOCUMENT_RETRIEVABLE": 5,
+    "FULLTEXT_CANDIDATE_NOT_ACCESSED": 1,
+    "ABSTRACT_OR_INDEXED_ABSTRACT_ONLY": 3,
+    "ACCESS_BLOCKED_OR_NO_FULLTEXT": 1
+  },
+  "all_access_counts": {
+    "FULL_DOCUMENT_TEXT_RETRIEVABLE": 24,
+    "ACCESS_BLOCKED_OR_NO_FULLTEXT": 3,
+    "FULLTEXT_CANDIDATE_NOT_ACCESSED": 1,
+    "ABSTRACT_OR_INDEXED_ABSTRACT_ONLY": 4,
+    "PUBLIC_WEB_DOCUMENT_RETRIEVABLE": 6,
+    "IDENTITY_UNRESOLVED": 2
+  },
+  "identified_ambiguous_documents": 6,
+  "historical_version_unknown": [
+    "Mathworks2012",
+    "Mathworks2012b",
+    "OpenCV2024a",
+    "calibio2026"
+  ],
+  "previous_open_document_text_accessible": 3,
+  "claims_read": 90,
+  "citation_commands_read": 92,
+  "mappings_read": 99,
+  "claim_alignment_completed": 0,
+  "downloaded_pdf_files": 0,
+  "source_access_method": "Web search and web document extraction; not local PDF downloads; full document route exposed indexed text, not exhaustive reading",
+  "protected_integrity": "Input ZIP SHA-256 unchanged; no repository/manuscript/bibliography/code/evidence edit; repository working tree not accessible",
+  "git_diff_check": "NOT_APPLICABLE_NO_REPOSITORY",
+  "csv_validation": "PASS"
+}

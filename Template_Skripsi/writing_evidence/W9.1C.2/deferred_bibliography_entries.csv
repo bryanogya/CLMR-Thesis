@@ -1,0 +1,7 @@
+"citation_key","deferred_action","reason","next_phase"
+"Niu2024","Verify candidate DOI 10.23919/ACC60939.2024.10644196 against publisher record","Evidence identifies candidate but does not establish publisher confirmation","W9.1C.3 or approved metadata follow-up"
+"Hassani2020","Confirm publisher metadata and full text","IEEE full text remained inaccessible in reviewed evidence","W9.1C.3"
+"Tang2025","Verify full publication metadata and comparator details","Only abstract-level quantitative evidence available","W9.1C.3"
+"OpenCV2024a/OpenCV2024b","Confirm historical documentation date if required","Version 4.13.0 is verified but 2024 historical date is not","User decision or later documentation audit"
+"Mathworks2012/2012b","Confirm original revision dates","Current pages are accessible but 2012 dates are not established","User decision or later documentation audit"
+"Basler2024/calibio2026","Confirm publication/update date","Live pages do not establish the cited year","User decision or later documentation audit"

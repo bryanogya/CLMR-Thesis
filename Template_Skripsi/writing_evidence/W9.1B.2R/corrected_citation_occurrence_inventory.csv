@@ -1,0 +1,686 @@
+occurrence_id,chapter,line_start,line_end,command,citation_keys,claim_id,claim_text,paragraph_context
+CMD-0001,bab1.tex,5,5,parencite,Lin2023,AC-0001,CLMR dipilih dalam penelitian ini karena konfigurasi kemudinya menyerupai kendaraan beroda dan memiliki batasan gerak nonholonomik yang relevan untuk dikaji pada manuver parkir.,"Dalam industri logistik dan manufaktur modern, penggunaan \textit{mobile robot} telah menjadi komponen penting dalam otomasi proses pemindahan dan penyimpanan di gudang, pabrik, dan pusat distribusi \parencite{Lin2023}. CLMR dipilih dalam penelitian ini karena konfigurasi kemudinya menyerupai kendaraan beroda dan memiliki batasan gerak nonholonomik yang relevan untuk dikaji pada manuver parkir. Berbeda dari robot \textit{differential drive}, CLMR mengatur arah gerak melalui roda kemudi sehingga karakteristik radius putar, orientasi bodi, dan kebutuhan ruang manuver perlu dipertimbangkan secara khusus. Perbedaan tersebut merupakan dasar pemilihan sistem, bukan klaim bahwa CLMR selalu lebih unggul dalam stabilitas, efisiensi energi, kapasitas muatan, atau kemampuan manuver. Pada area sempit seperti slot \textit{docking}, \textit{charging station}, atau area penyimpanan, ketidakakuratan pose akhir dapat meningkatkan waktu manuver dan risiko kontak dengan infrastruktur \parencite{Zotou2024,Hong2024}. Oleh karena itu, akurasi posisi dan orientasi akhir menjadi fokus evaluasi pada manuver parkir CLMR dengan batasan gerak nonholonomik \parencite{Schumann2025}."
+CMD-0002,bab1.tex,5,5,parencite,Zotou2024;Hong2024,AC-0002,"Pada area sempit seperti slot \textit{docking}, \textit{charging station}, atau area penyimpanan, ketidakakuratan pose akhir dapat meningkatkan waktu manuver dan risiko kontak dengan infrastruktur \parencite{Zotou2024,Hong2024}.","Dalam industri logistik dan manufaktur modern, penggunaan \textit{mobile robot} telah menjadi komponen penting dalam otomasi proses pemindahan dan penyimpanan di gudang, pabrik, dan pusat distribusi \parencite{Lin2023}. CLMR dipilih dalam penelitian ini karena konfigurasi kemudinya menyerupai kendaraan beroda dan memiliki batasan gerak nonholonomik yang relevan untuk dikaji pada manuver parkir. Berbeda dari robot \textit{differential drive}, CLMR mengatur arah gerak melalui roda kemudi sehingga karakteristik radius putar, orientasi bodi, dan kebutuhan ruang manuver perlu dipertimbangkan secara khusus. Perbedaan tersebut merupakan dasar pemilihan sistem, bukan klaim bahwa CLMR selalu lebih unggul dalam stabilitas, efisiensi energi, kapasitas muatan, atau kemampuan manuver. Pada area sempit seperti slot \textit{docking}, \textit{charging station}, atau area penyimpanan, ketidakakuratan pose akhir dapat meningkatkan waktu manuver dan risiko kontak dengan infrastruktur \parencite{Zotou2024,Hong2024}. Oleh karena itu, akurasi posisi dan orientasi akhir menjadi fokus evaluasi pada manuver parkir CLMR dengan batasan gerak nonholonomik \parencite{Schumann2025}."
+CMD-0003,bab1.tex,5,5,parencite,Schumann2025,AC-0003,"Oleh karena itu, akurasi posisi dan orientasi akhir menjadi fokus evaluasi pada manuver parkir CLMR dengan batasan gerak nonholonomik \parencite{Schumann2025}.","Dalam industri logistik dan manufaktur modern, penggunaan \textit{mobile robot} telah menjadi komponen penting dalam otomasi proses pemindahan dan penyimpanan di gudang, pabrik, dan pusat distribusi \parencite{Lin2023}. CLMR dipilih dalam penelitian ini karena konfigurasi kemudinya menyerupai kendaraan beroda dan memiliki batasan gerak nonholonomik yang relevan untuk dikaji pada manuver parkir. Berbeda dari robot \textit{differential drive}, CLMR mengatur arah gerak melalui roda kemudi sehingga karakteristik radius putar, orientasi bodi, dan kebutuhan ruang manuver perlu dipertimbangkan secara khusus. Perbedaan tersebut merupakan dasar pemilihan sistem, bukan klaim bahwa CLMR selalu lebih unggul dalam stabilitas, efisiensi energi, kapasitas muatan, atau kemampuan manuver. Pada area sempit seperti slot \textit{docking}, \textit{charging station}, atau area penyimpanan, ketidakakuratan pose akhir dapat meningkatkan waktu manuver dan risiko kontak dengan infrastruktur \parencite{Zotou2024,Hong2024}. Oleh karena itu, akurasi posisi dan orientasi akhir menjadi fokus evaluasi pada manuver parkir CLMR dengan batasan gerak nonholonomik \parencite{Schumann2025}."
+CMD-0004,bab1.tex,7,7,parencite,Chenn2024,AC-0004,"Penelitian terdahulu menunjukkan bahwa NMPC untuk \textit{trajectory tracking} dapat mencapai galat lateral dan orientasi yang kecil \parencite{Chenn2024}, sedangkan penelitian lain menggabungkan optimasi lintasan dan beberapa sensor untuk sistem parkir \parencite{Duong2025}.","Kompleksitas manuver akibat batasan gerak mekanik tersebut menjadi tantangan ketika sistem parkir otomatis CLMR diimplementasikan di lingkungan \textit{indoor} tanpa bantuan GPS. Oleh karena itu, diperlukan strategi kontrol yang sesuai dengan tujuan manuver dan informasi pose yang tersedia. \textit{Trajectory tracking} mengatur gerak agar mengikuti lintasan referensi, sedangkan \textit{path following} berfokus pada lintasan geometris tanpa harus mengikuti parameter waktu tertentu. \textit{Point stabilization} dipilih dalam penelitian ini karena tujuan evaluasi menekankan pencapaian satu pose akhir yang ditentukan. Pendekatan tersebut tidak menyatakan bahwa \textit{trajectory tracking} atau \textit{path following} selalu lebih rendah; ketiganya menyelesaikan tujuan kendali yang berbeda. Penelitian terdahulu menunjukkan bahwa NMPC untuk \textit{trajectory tracking} dapat mencapai galat lateral dan orientasi yang kecil \parencite{Chenn2024}, sedangkan penelitian lain menggabungkan optimasi lintasan dan beberapa sensor untuk sistem parkir \parencite{Duong2025}. Fokus penelitian ini adalah membandingkan regulasi pose akhir berbasis DLM dan BSC pada domain simulasi yang telah ditentukan."
+CMD-0005,bab1.tex,7,7,parencite,Duong2025,AC-0004,"Penelitian terdahulu menunjukkan bahwa NMPC untuk \textit{trajectory tracking} dapat mencapai galat lateral dan orientasi yang kecil \parencite{Chenn2024}, sedangkan penelitian lain menggabungkan optimasi lintasan dan beberapa sensor untuk sistem parkir \parencite{Duong2025}.","Kompleksitas manuver akibat batasan gerak mekanik tersebut menjadi tantangan ketika sistem parkir otomatis CLMR diimplementasikan di lingkungan \textit{indoor} tanpa bantuan GPS. Oleh karena itu, diperlukan strategi kontrol yang sesuai dengan tujuan manuver dan informasi pose yang tersedia. \textit{Trajectory tracking} mengatur gerak agar mengikuti lintasan referensi, sedangkan \textit{path following} berfokus pada lintasan geometris tanpa harus mengikuti parameter waktu tertentu. \textit{Point stabilization} dipilih dalam penelitian ini karena tujuan evaluasi menekankan pencapaian satu pose akhir yang ditentukan. Pendekatan tersebut tidak menyatakan bahwa \textit{trajectory tracking} atau \textit{path following} selalu lebih rendah; ketiganya menyelesaikan tujuan kendali yang berbeda. Penelitian terdahulu menunjukkan bahwa NMPC untuk \textit{trajectory tracking} dapat mencapai galat lateral dan orientasi yang kecil \parencite{Chenn2024}, sedangkan penelitian lain menggabungkan optimasi lintasan dan beberapa sensor untuk sistem parkir \parencite{Duong2025}. Fokus penelitian ini adalah membandingkan regulasi pose akhir berbasis DLM dan BSC pada domain simulasi yang telah ditentukan."
+CMD-0006,bab1.tex,9,9,parencite,Wu2025,AC-0005,\textit{Point stabilization} merancang hukum kontrol agar galat posisi dan orientasi terhadap pose target berkurang sesuai asumsi model \parencite{Wu2025}.,"Mengetahui karakteristik tersebut, berbagai penelitian telah mengembangkan pendekatan kontrol nonlinear untuk sistem dengan \textit{nonholonomic constraint} dalam menyelesaikan masalah \textit{pose regulation}. \textit{Point stabilization} merancang hukum kontrol agar galat posisi dan orientasi terhadap pose target berkurang sesuai asumsi model \parencite{Wu2025}. Salah satu pendekatan adalah BSC, yang menyusun kendali secara bertahap dan rekursif melalui \textit{virtual control} \parencite{Dumitrascu2011,Rabbani2021}. BSC telah digunakan pada skenario \textit{trajectory tracking} dengan beberapa bentuk lintasan \parencite{Hassani2020}. Formulasi rekursif dapat menghasilkan persamaan yang lebih panjang dan membutuhkan pengelolaan parameter serta implementasi yang cermat; pernyataan ini merupakan pertimbangan metodologis, bukan klaim bahwa BSC pasti lebih sulit dihitung atau dituning secara \textit{real-time}. Beban komputasi dan kesulitan tuning tidak diukur sebagai variabel terpisah dalam penelitian ini."
+CMD-0007,bab1.tex,9,9,parencite,Dumitrascu2011;Rabbani2021,AC-0006,"Salah satu pendekatan adalah BSC, yang menyusun kendali secara bertahap dan rekursif melalui \textit{virtual control} \parencite{Dumitrascu2011,Rabbani2021}.","Mengetahui karakteristik tersebut, berbagai penelitian telah mengembangkan pendekatan kontrol nonlinear untuk sistem dengan \textit{nonholonomic constraint} dalam menyelesaikan masalah \textit{pose regulation}. \textit{Point stabilization} merancang hukum kontrol agar galat posisi dan orientasi terhadap pose target berkurang sesuai asumsi model \parencite{Wu2025}. Salah satu pendekatan adalah BSC, yang menyusun kendali secara bertahap dan rekursif melalui \textit{virtual control} \parencite{Dumitrascu2011,Rabbani2021}. BSC telah digunakan pada skenario \textit{trajectory tracking} dengan beberapa bentuk lintasan \parencite{Hassani2020}. Formulasi rekursif dapat menghasilkan persamaan yang lebih panjang dan membutuhkan pengelolaan parameter serta implementasi yang cermat; pernyataan ini merupakan pertimbangan metodologis, bukan klaim bahwa BSC pasti lebih sulit dihitung atau dituning secara \textit{real-time}. Beban komputasi dan kesulitan tuning tidak diukur sebagai variabel terpisah dalam penelitian ini."
+CMD-0008,bab1.tex,9,9,parencite,Hassani2020,AC-0007,BSC telah digunakan pada skenario \textit{trajectory tracking} dengan beberapa bentuk lintasan \parencite{Hassani2020}.,"Mengetahui karakteristik tersebut, berbagai penelitian telah mengembangkan pendekatan kontrol nonlinear untuk sistem dengan \textit{nonholonomic constraint} dalam menyelesaikan masalah \textit{pose regulation}. \textit{Point stabilization} merancang hukum kontrol agar galat posisi dan orientasi terhadap pose target berkurang sesuai asumsi model \parencite{Wu2025}. Salah satu pendekatan adalah BSC, yang menyusun kendali secara bertahap dan rekursif melalui \textit{virtual control} \parencite{Dumitrascu2011,Rabbani2021}. BSC telah digunakan pada skenario \textit{trajectory tracking} dengan beberapa bentuk lintasan \parencite{Hassani2020}. Formulasi rekursif dapat menghasilkan persamaan yang lebih panjang dan membutuhkan pengelolaan parameter serta implementasi yang cermat; pernyataan ini merupakan pertimbangan metodologis, bukan klaim bahwa BSC pasti lebih sulit dihitung atau dituning secara \textit{real-time}. Beban komputasi dan kesulitan tuning tidak diukur sebagai variabel terpisah dalam penelitian ini."
+CMD-0009,bab1.tex,11,11,parencite,Li2024,AC-0008,Pendekatan ini merancang hukum kontrol secara langsung dari kandidat fungsi Lyapunov yang didefinisikan terhadap \textit{error} posisi dan orientasi \parencite{Li2024}.,"Selain BSC, metode lain yang dapat digunakan untuk menyelesaikan masalah tersebut adalah perancangan kontrol secara langsung menggunakan metode Lyapunov, yang disebut \textit{Direct Lyapunov Method} (DLM). Pendekatan ini merancang hukum kontrol secara langsung dari kandidat fungsi Lyapunov yang didefinisikan terhadap \textit{error} posisi dan orientasi \parencite{Li2024}. Strategi ini telah diterapkan pada sistem \textit{wheeled mobile robot} (WMR) untuk masalah \textit{point stabilization} dan \textit{trajectory tracking} dengan merancang hukum kontrol sehingga turunan fungsi Lyapunov bernilai negatif dan kestabilan sistem dapat dibuktikan secara asimtotik \parencite{Petrov2025}. Pada penelitian yang menggunakan teori kestabilan Lyapunov untuk mengatasi waktu konvergensi yang relatif lambat pada proses \textit{point stabilization} WMR, hasil simulasi menunjukkan bahwa waktu konvergensi \textit{error} posisi dapat dicapai sekitar 20 s, sedangkan metode pembanding memerlukan sekitar 30 s untuk mencapai kondisi mendekati nol. Respons sudut orientasi juga konvergen lebih cepat, yaitu sekitar 12 s dibandingkan sekitar 20 s pada metode pembanding. Pada respons kecepatan sudut, metode usulan memiliki deviasi maksimum yang lebih besar namun mencapai kondisi stabil sekitar 22 s, lebih cepat dibandingkan metode pembanding yang memerlukan sekitar 35 s. Secara keseluruhan, metode usulan mempercepat waktu konvergensi sekitar 8 hingga 15 s pada beberapa variabel utama \parencite{Wu2025}."
+CMD-0010,bab1.tex,11,11,parencite,Petrov2025,AC-0009,Strategi ini telah diterapkan pada sistem \textit{wheeled mobile robot} (WMR) untuk masalah \textit{point stabilization} dan \textit{trajectory tracking} dengan merancang hukum kontrol sehingga turunan fungsi Lyapunov bernilai negatif dan kestabilan sistem dapat dibuktikan secara asimtotik \parencite{Petrov2025}.,"Selain BSC, metode lain yang dapat digunakan untuk menyelesaikan masalah tersebut adalah perancangan kontrol secara langsung menggunakan metode Lyapunov, yang disebut \textit{Direct Lyapunov Method} (DLM). Pendekatan ini merancang hukum kontrol secara langsung dari kandidat fungsi Lyapunov yang didefinisikan terhadap \textit{error} posisi dan orientasi \parencite{Li2024}. Strategi ini telah diterapkan pada sistem \textit{wheeled mobile robot} (WMR) untuk masalah \textit{point stabilization} dan \textit{trajectory tracking} dengan merancang hukum kontrol sehingga turunan fungsi Lyapunov bernilai negatif dan kestabilan sistem dapat dibuktikan secara asimtotik \parencite{Petrov2025}. Pada penelitian yang menggunakan teori kestabilan Lyapunov untuk mengatasi waktu konvergensi yang relatif lambat pada proses \textit{point stabilization} WMR, hasil simulasi menunjukkan bahwa waktu konvergensi \textit{error} posisi dapat dicapai sekitar 20 s, sedangkan metode pembanding memerlukan sekitar 30 s untuk mencapai kondisi mendekati nol. Respons sudut orientasi juga konvergen lebih cepat, yaitu sekitar 12 s dibandingkan sekitar 20 s pada metode pembanding. Pada respons kecepatan sudut, metode usulan memiliki deviasi maksimum yang lebih besar namun mencapai kondisi stabil sekitar 22 s, lebih cepat dibandingkan metode pembanding yang memerlukan sekitar 35 s. Secara keseluruhan, metode usulan mempercepat waktu konvergensi sekitar 8 hingga 15 s pada beberapa variabel utama \parencite{Wu2025}."
+CMD-0011,bab1.tex,11,11,parencite,Wu2025,AC-0010,"Secara keseluruhan, metode usulan mempercepat waktu konvergensi sekitar 8 hingga 15 s pada beberapa variabel utama \parencite{Wu2025}.","Selain BSC, metode lain yang dapat digunakan untuk menyelesaikan masalah tersebut adalah perancangan kontrol secara langsung menggunakan metode Lyapunov, yang disebut \textit{Direct Lyapunov Method} (DLM). Pendekatan ini merancang hukum kontrol secara langsung dari kandidat fungsi Lyapunov yang didefinisikan terhadap \textit{error} posisi dan orientasi \parencite{Li2024}. Strategi ini telah diterapkan pada sistem \textit{wheeled mobile robot} (WMR) untuk masalah \textit{point stabilization} dan \textit{trajectory tracking} dengan merancang hukum kontrol sehingga turunan fungsi Lyapunov bernilai negatif dan kestabilan sistem dapat dibuktikan secara asimtotik \parencite{Petrov2025}. Pada penelitian yang menggunakan teori kestabilan Lyapunov untuk mengatasi waktu konvergensi yang relatif lambat pada proses \textit{point stabilization} WMR, hasil simulasi menunjukkan bahwa waktu konvergensi \textit{error} posisi dapat dicapai sekitar 20 s, sedangkan metode pembanding memerlukan sekitar 30 s untuk mencapai kondisi mendekati nol. Respons sudut orientasi juga konvergen lebih cepat, yaitu sekitar 12 s dibandingkan sekitar 20 s pada metode pembanding. Pada respons kecepatan sudut, metode usulan memiliki deviasi maksimum yang lebih besar namun mencapai kondisi stabil sekitar 22 s, lebih cepat dibandingkan metode pembanding yang memerlukan sekitar 35 s. Secara keseluruhan, metode usulan mempercepat waktu konvergensi sekitar 8 hingga 15 s pada beberapa variabel utama \parencite{Wu2025}."
+CMD-0012,bab1.tex,13,13,parencite,Stefanoni2025,AC-0011,"Namun, penggunaan GPS pada lingkungan \textit{indoor} tidak mampu menyediakan informasi pose yang akurat karena sinyal satelit mengalami pelemahan, pantulan pada dinding dan struktur bangunan, serta sering terhalang oleh material konstruksi \parencite{Stefanoni2025}.","Untuk mendukung penerapan \textit{point stabilization control}, dibutuhkan sistem lokalisasi yang mampu memberikan estimasi pose secara akurat di area pergudangan \textit{indoor}. Namun, penggunaan GPS pada lingkungan \textit{indoor} tidak mampu menyediakan informasi pose yang akurat karena sinyal satelit mengalami pelemahan, pantulan pada dinding dan struktur bangunan, serta sering terhalang oleh material konstruksi \parencite{Stefanoni2025}. Eksperimen lokalisasi GPS pada lingkungan \textit{indoor} menunjukkan bahwa estimasi posisi menjadi tidak akurat dan tidak stabil akibat pelemahan sinyal dan efek \textit{multipath}, dengan rata-rata kesalahan posisi sekitar 99 m pada arah timur, 35 m pada arah utara, dan hingga 395 m pada arah vertikal sehingga tidak memenuhi kebutuhan presisi untuk navigasi robot di ruang tertutup \parencite{He2017}. Kondisi ini menyebabkan kesalahan estimasi posisi yang besar dan tidak stabil sehingga tidak memenuhi kebutuhan presisi untuk manuver parkir pada ruang sempit. Oleh karena itu, diperlukan metode alternatif untuk sistem lokalisasi di lingkungan \textit{indoor}. Untuk mengatasi keterbatasan tersebut, berbagai penelitian mengembangkan sistem lokalisasi berbasis visual dengan memanfaatkan \textit{fiducial marker} seperti ArUco \textit{marker} untuk mengestimasi posisi dan orientasi robot secara \textit{real-time}. Pada penelitian ini, estimasi posisi dan orientasi robot dilakukan menggunakan ArUco \textit{marker} yang diamati melalui kamera \textit{overhead}; ArUco merupakan sumber utama estimasi pose fisik, bukan sumber koreksi bagi sensor pose lain. Hasil penelitian terdahulu mengenai ArUco hanya digunakan sebagai rujukan metodologis dan tidak dianggap sebagai hasil kalibrasi sistem ini \parencite{Wiech2019}. Arsitektur fisik yang direncanakan tidak menggunakan GPS, LiDAR, encoder roda, maupun odometri."
+CMD-0013,bab1.tex,13,13,parencite,He2017,AC-0012,"Eksperimen lokalisasi GPS pada lingkungan \textit{indoor} menunjukkan bahwa estimasi posisi menjadi tidak akurat dan tidak stabil akibat pelemahan sinyal dan efek \textit{multipath}, dengan rata-rata kesalahan posisi sekitar 99 m pada arah timur, 35 m pada arah utara, dan hingga 395 m pada arah vertikal sehingga tidak memenuhi kebutuhan presisi untuk navigasi robot di ruang tertutup \parencite{He2017}.","Untuk mendukung penerapan \textit{point stabilization control}, dibutuhkan sistem lokalisasi yang mampu memberikan estimasi pose secara akurat di area pergudangan \textit{indoor}. Namun, penggunaan GPS pada lingkungan \textit{indoor} tidak mampu menyediakan informasi pose yang akurat karena sinyal satelit mengalami pelemahan, pantulan pada dinding dan struktur bangunan, serta sering terhalang oleh material konstruksi \parencite{Stefanoni2025}. Eksperimen lokalisasi GPS pada lingkungan \textit{indoor} menunjukkan bahwa estimasi posisi menjadi tidak akurat dan tidak stabil akibat pelemahan sinyal dan efek \textit{multipath}, dengan rata-rata kesalahan posisi sekitar 99 m pada arah timur, 35 m pada arah utara, dan hingga 395 m pada arah vertikal sehingga tidak memenuhi kebutuhan presisi untuk navigasi robot di ruang tertutup \parencite{He2017}. Kondisi ini menyebabkan kesalahan estimasi posisi yang besar dan tidak stabil sehingga tidak memenuhi kebutuhan presisi untuk manuver parkir pada ruang sempit. Oleh karena itu, diperlukan metode alternatif untuk sistem lokalisasi di lingkungan \textit{indoor}. Untuk mengatasi keterbatasan tersebut, berbagai penelitian mengembangkan sistem lokalisasi berbasis visual dengan memanfaatkan \textit{fiducial marker} seperti ArUco \textit{marker} untuk mengestimasi posisi dan orientasi robot secara \textit{real-time}. Pada penelitian ini, estimasi posisi dan orientasi robot dilakukan menggunakan ArUco \textit{marker} yang diamati melalui kamera \textit{overhead}; ArUco merupakan sumber utama estimasi pose fisik, bukan sumber koreksi bagi sensor pose lain. Hasil penelitian terdahulu mengenai ArUco hanya digunakan sebagai rujukan metodologis dan tidak dianggap sebagai hasil kalibrasi sistem ini \parencite{Wiech2019}. Arsitektur fisik yang direncanakan tidak menggunakan GPS, LiDAR, encoder roda, maupun odometri."
+CMD-0014,bab1.tex,13,13,parencite,Wiech2019,AC-0013,Hasil penelitian terdahulu mengenai ArUco hanya digunakan sebagai rujukan metodologis dan tidak dianggap sebagai hasil kalibrasi sistem ini \parencite{Wiech2019}.,"Untuk mendukung penerapan \textit{point stabilization control}, dibutuhkan sistem lokalisasi yang mampu memberikan estimasi pose secara akurat di area pergudangan \textit{indoor}. Namun, penggunaan GPS pada lingkungan \textit{indoor} tidak mampu menyediakan informasi pose yang akurat karena sinyal satelit mengalami pelemahan, pantulan pada dinding dan struktur bangunan, serta sering terhalang oleh material konstruksi \parencite{Stefanoni2025}. Eksperimen lokalisasi GPS pada lingkungan \textit{indoor} menunjukkan bahwa estimasi posisi menjadi tidak akurat dan tidak stabil akibat pelemahan sinyal dan efek \textit{multipath}, dengan rata-rata kesalahan posisi sekitar 99 m pada arah timur, 35 m pada arah utara, dan hingga 395 m pada arah vertikal sehingga tidak memenuhi kebutuhan presisi untuk navigasi robot di ruang tertutup \parencite{He2017}. Kondisi ini menyebabkan kesalahan estimasi posisi yang besar dan tidak stabil sehingga tidak memenuhi kebutuhan presisi untuk manuver parkir pada ruang sempit. Oleh karena itu, diperlukan metode alternatif untuk sistem lokalisasi di lingkungan \textit{indoor}. Untuk mengatasi keterbatasan tersebut, berbagai penelitian mengembangkan sistem lokalisasi berbasis visual dengan memanfaatkan \textit{fiducial marker} seperti ArUco \textit{marker} untuk mengestimasi posisi dan orientasi robot secara \textit{real-time}. Pada penelitian ini, estimasi posisi dan orientasi robot dilakukan menggunakan ArUco \textit{marker} yang diamati melalui kamera \textit{overhead}; ArUco merupakan sumber utama estimasi pose fisik, bukan sumber koreksi bagi sensor pose lain. Hasil penelitian terdahulu mengenai ArUco hanya digunakan sebagai rujukan metodologis dan tidak dianggap sebagai hasil kalibrasi sistem ini \parencite{Wiech2019}. Arsitektur fisik yang direncanakan tidak menggunakan GPS, LiDAR, encoder roda, maupun odometri."
+CMD-0015,bab2.tex,30,30,textcite,Wu2025,AC-0014,"PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}.","\begingroup
+\setstretch{1}
+\fontsize{12pt}{12pt}\selectfont % ukuran huruf 10 pt, spasi 1.2x (spasi tunggal)
+\vspace{-0.5em}
+\begin{longtable}{|c
+		|>{\centering\arraybackslash}p{2.5cm}
+		|>{\centering\arraybackslash}p{2cm}
+		|>{\centering\arraybackslash}p{3.3cm}
+		|>{\centering\arraybackslash}p{3.4cm}|}
+	\caption{Penelitian terdahulu}
+	\label{tab:review} \\
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endfirsthead
+	
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endhead
+	
+	% 1. PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}. 
+	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+	\\ \hline
+	
+	% 3. RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}. & Menemukan parameter optimal ($k_1=6,58$, $k_2=2,09$, $k_3=1,3$) yang meminimalkan \textit{error} postur dan membuat posisi konvergen ke nol pada lintasan sinusoidal, elipsoidal, dan sirkular.
+	\\ \hline
+	
+	% 4. PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}. & Pengujian divalidasi dengan analisis Monte Carlo yang terbukti stabil dengan menghasilkan rata-rata \textit{error} jarak lateral sangat kecil, yaitu $0,032$ m pada manuver parkir paralel dan $0,038$ m pada parkir vertikal. 
+	\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+	\\ \hline
+	
+\end{longtable}
+\endgroup"
+CMD-0016,bab2.tex,35,35,textcite,Li2024,AC-0015,"& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator.","\begingroup
+\setstretch{1}
+\fontsize{12pt}{12pt}\selectfont % ukuran huruf 10 pt, spasi 1.2x (spasi tunggal)
+\vspace{-0.5em}
+\begin{longtable}{|c
+		|>{\centering\arraybackslash}p{2.5cm}
+		|>{\centering\arraybackslash}p{2cm}
+		|>{\centering\arraybackslash}p{3.3cm}
+		|>{\centering\arraybackslash}p{3.4cm}|}
+	\caption{Penelitian terdahulu}
+	\label{tab:review} \\
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endfirsthead
+	
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endhead
+	
+	% 1. PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}. 
+	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+	\\ \hline
+	
+	% 3. RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}. & Menemukan parameter optimal ($k_1=6,58$, $k_2=2,09$, $k_3=1,3$) yang meminimalkan \textit{error} postur dan membuat posisi konvergen ke nol pada lintasan sinusoidal, elipsoidal, dan sirkular.
+	\\ \hline
+	
+	% 4. PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}. & Pengujian divalidasi dengan analisis Monte Carlo yang terbukti stabil dengan menghasilkan rata-rata \textit{error} jarak lateral sangat kecil, yaitu $0,032$ m pada manuver parkir paralel dan $0,038$ m pada parkir vertikal. 
+	\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+	\\ \hline
+	
+\end{longtable}
+\endgroup"
+CMD-0017,bab2.tex,40,40,textcite,Hassani2020,AC-0016,"RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}.","\begingroup
+\setstretch{1}
+\fontsize{12pt}{12pt}\selectfont % ukuran huruf 10 pt, spasi 1.2x (spasi tunggal)
+\vspace{-0.5em}
+\begin{longtable}{|c
+		|>{\centering\arraybackslash}p{2.5cm}
+		|>{\centering\arraybackslash}p{2cm}
+		|>{\centering\arraybackslash}p{3.3cm}
+		|>{\centering\arraybackslash}p{3.4cm}|}
+	\caption{Penelitian terdahulu}
+	\label{tab:review} \\
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endfirsthead
+	
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endhead
+	
+	% 1. PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}. 
+	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+	\\ \hline
+	
+	% 3. RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}. & Menemukan parameter optimal ($k_1=6,58$, $k_2=2,09$, $k_3=1,3$) yang meminimalkan \textit{error} postur dan membuat posisi konvergen ke nol pada lintasan sinusoidal, elipsoidal, dan sirkular.
+	\\ \hline
+	
+	% 4. PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}. & Pengujian divalidasi dengan analisis Monte Carlo yang terbukti stabil dengan menghasilkan rata-rata \textit{error} jarak lateral sangat kecil, yaitu $0,032$ m pada manuver parkir paralel dan $0,038$ m pada parkir vertikal. 
+	\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+	\\ \hline
+	
+\end{longtable}
+\endgroup"
+CMD-0018,bab2.tex,46,46,textcite,Chenn2024,AC-0017,"PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}.","\begingroup
+\setstretch{1}
+\fontsize{12pt}{12pt}\selectfont % ukuran huruf 10 pt, spasi 1.2x (spasi tunggal)
+\vspace{-0.5em}
+\begin{longtable}{|c
+		|>{\centering\arraybackslash}p{2.5cm}
+		|>{\centering\arraybackslash}p{2cm}
+		|>{\centering\arraybackslash}p{3.3cm}
+		|>{\centering\arraybackslash}p{3.4cm}|}
+	\caption{Penelitian terdahulu}
+	\label{tab:review} \\
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endfirsthead
+	
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endhead
+	
+	% 1. PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}. 
+	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+	\\ \hline
+	
+	% 3. RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}. & Menemukan parameter optimal ($k_1=6,58$, $k_2=2,09$, $k_3=1,3$) yang meminimalkan \textit{error} postur dan membuat posisi konvergen ke nol pada lintasan sinusoidal, elipsoidal, dan sirkular.
+	\\ \hline
+	
+	% 4. PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}. & Pengujian divalidasi dengan analisis Monte Carlo yang terbukti stabil dengan menghasilkan rata-rata \textit{error} jarak lateral sangat kecil, yaitu $0,032$ m pada manuver parkir paralel dan $0,038$ m pada parkir vertikal. 
+	\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+	\\ \hline
+	
+\end{longtable}
+\endgroup"
+CMD-0019,bab2.tex,51,51,textcite,Wiech2019,AC-0018,"\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}.","\begingroup
+\setstretch{1}
+\fontsize{12pt}{12pt}\selectfont % ukuran huruf 10 pt, spasi 1.2x (spasi tunggal)
+\vspace{-0.5em}
+\begin{longtable}{|c
+		|>{\centering\arraybackslash}p{2.5cm}
+		|>{\centering\arraybackslash}p{2cm}
+		|>{\centering\arraybackslash}p{3.3cm}
+		|>{\centering\arraybackslash}p{3.4cm}|}
+	\caption{Penelitian terdahulu}
+	\label{tab:review} \\
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endfirsthead
+	
+	\hline
+	\textbf{No.} & \textbf{Judul} & \textbf{Penulis (Tahun)} & \textbf{Metode} & \textbf{Hasil} \\ 
+	\hline
+	\endhead
+	
+	% 1. PALING RELEVAN: Metode Point Stabilization (Landasan Teori Utama)
+	1 & \textit{A Control Strategy for Point Stabilization and Trajectory Tracking of Wheeled Mobile Robots}
+	& \textcite{Wu2025}
+	& Kontrol berbasis Lyapunov untuk \textit{Point stabilization} dan \textit{trajectory tracking}. 
+	& Mencapai d = 0,001 m dalam 43,1 s, mengurangi jarak tempuh 7,53\%, serta membuat \textit{error} posisi dan \textit{heading} konvergen ke nol secara asimtotik.
+	\\ \hline
+	
+	2 & \textit{Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque} & \textcite{Li2024} & Perancangan kontrol nonlinear berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. & Membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik serta menjaga sinyal kontrol kecepatan linier maksimum 1,6 m/s, kecepatan sudut maksimum 5,1 rad/s, serta batas torsi aktuator 3,3 Nm dan 51 Nm melalui validasi simulasi numerik.
+	\\ \hline
+	
+	% 3. RELEVAN: Fokus ke ArUco + EKF
+	3 & \textit{Backstepping tracking control for nonholonomic mobile robot}
+	& \textcite{Hassani2020}
+	& Pendekatan kontrol kinematik dan dinamik menggunakan \textit{backstepping controller} yang dioptimasi dengan \textit{Genetic Algorithm} (GA) untuk \textit{trajectory tracking}. & Menemukan parameter optimal ($k_1=6,58$, $k_2=2,09$, $k_3=1,3$) yang meminimalkan \textit{error} postur dan membuat posisi konvergen ke nol pada lintasan sinusoidal, elipsoidal, dan sirkular.
+	\\ \hline
+	
+	% 4. PEMBANDING: Metode Tracking (Untuk menunjukkan bedanya dengan Stabilization)
+	4 & \textit{Path Tracking Controller Design of Automated Parking Systems via NMPC with an Instructible Solution} 
+	& \textcite{Chenn2024}
+	& Perancangan pengendali \textit{nonlinear model predictive control} (NMPC) berbasis Lyapunov yang diintegrasikan dengan solusi instruksional dari metode \textit{feedback} roda belakang yang dimodifikasi (RF-LNMPC) untuk \textit{trajectory tracking}. & Pengujian divalidasi dengan analisis Monte Carlo yang terbukti stabil dengan menghasilkan rata-rata \textit{error} jarak lateral sangat kecil, yaitu $0,032$ m pada manuver parkir paralel dan $0,038$ m pada parkir vertikal. 
+	\\ \hline
+	
+	% Referensi Lokalisasi
+	5 & \textit{Overhead vision system for testing swarms and groups of wheeled robots} & \textcite{Wiech2019} & Pengujian akurasi estimasi posisi dan orientasi dengan ArUco \textit{marker} tunggal dan konfigurasi kamera \textit{overhead}. & Mendapatkan \textit{error} posisi di bawah 5 cm dan orientasi sebesar 0,02 rad atau $1,15^{\circ}$.
+	\\ \hline
+	
+\end{longtable}
+\endgroup"
+CMD-0020,bab2.tex,57,57,textcite,Wu2025,AC-0019,textcite{Wu2025} menggunakan kontrol berbasis Lyapunov untuk \textit{point stabilization} dan \textit{trajectory tracking} pada WMR.,"\textcite{Wu2025} menggunakan kontrol berbasis Lyapunov untuk \textit{point stabilization} dan \textit{trajectory tracking} pada WMR. Hukum kontrol dirancang dari kandidat fungsi Lyapunov sehingga turunan fungsi bernilai negatif dan \textit{error} posisi serta \textit{heading} konvergen secara asimtotik. Hasil simulasi menunjukkan jarak akhir $d = 0,001$ m dalam 43,1 s dan jarak tempuh berkurang 7,53\%. Pendekatan ini kuat secara teoritis karena memberikan jaminan kestabilan. Namun penelitian ini belum mempertimbangkan keterbatasan aktuator secara eksplisit dan belum mengintegrasikan sistem lokalisasi nyata pada skenario \textit{indoor} terbatas. Hal ini menunjukkan adanya celah pada integrasi antara kontrol stabilisasi presisi tinggi dan sistem estimasi pose yang robust di ruang sempit. Oleh karena itu, penelitian ini mengusulkan integrasi \textit{point stabilization control} berbasis Lyapunov dengan sistem lokalisasi visual berbasis \textit{fiducial marker} untuk meningkatkan akurasi pose akhir."
+CMD-0021,bab2.tex,59,59,textcite,Li2024,AC-0020,textcite{Li2024} merancang kontrol nonlinier berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator.,"\textcite{Li2024} merancang kontrol nonlinier berbasis fungsi Lyapunov untuk stabilisasi dan \textit{trajectory tracking} WMR nonholonomik dengan batasan kecepatan dan torsi aktuator. Penelitian ini membuktikan konvergensi \textit{error} posisi dan orientasi ke nol secara asimtotik melalui simulasi numerik, dengan batas kecepatan linier maksimum 1,6 m/s, kecepatan sudut 5,1 rad/s, serta batas torsi 3,3 Nm dan 51 Nm. Kelebihannya terletak pada pertimbangan \textit{constraint} aktuator secara eksplisit sehingga lebih realistis untuk implementasi fisik. Namun fokus penelitian masih pada aspek dinamika dan batas aktuator, belum pada presisi manuver parkir di ruang sempit berbasis sistem lokalisasi visual. Keterbatas penelitian ini terdapat pada kebutuhan sistem yang stabil secara dinamik sekaligus presisi secara spasial di lingkungan \textit{indoor}. Penelitian ini mengadaptasi prinsip kestabilan tersebut dengan fokus pada akurasi posisi akhir pada prototipe skala kecil."
+CMD-0022,bab2.tex,61,61,textcite,Hassani2020,AC-0021,"textcite{Hassani2020} menerapkan BSC pada model kinematik dan dinamik robot nonholonomik, kemudian mengoptimasi parameter menggunakan GA.","\textcite{Hassani2020} menerapkan BSC pada model kinematik dan dinamik robot nonholonomik, kemudian mengoptimasi parameter menggunakan GA. Parameter optimal $k_1 = 6,58$, $k_2 = 2,09$, dan $k_3 = 1,3$ mampu meminimalkan \textit{error} postur pada lintasan sinusoidal, elipsoidal, dan sirkular hingga konvergen ke nol. Pendekatan ini efektif untuk \textit{trajectory tracking} dengan proses penalaan parameter berbasis optimasi. Namun metode ini memerlukan proses optimasi tambahan yang meningkatkan kompleksitas komputasi dan tidak secara spesifik menargetkan akurasi posisi akhir pada manuver parkir statis. Aspek belum dibahas dari penelitian ini ada pada kebutuhan metode yang lebih langsung menargetkan titik akhir tanpa ketergantungan pada optimasi heuristik. Penelitian ini memilih pendekatan \textit{point stabilization} berbasis Lyapunov untuk menyederhanakan struktur kontrol dan menekankan presisi pose akhir."
+CMD-0023,bab2.tex,63,63,textcite,Chenn2024,AC-0022,textcite{Chenn2024} mengembangkan NMPC berbasis Lyapunov yang diintegrasikan dengan modifikasi \textit{rear feedback} untuk \textit{trajectory tracking} pada sistem parkir otomatis.,"\textcite{Chenn2024} mengembangkan NMPC berbasis Lyapunov yang diintegrasikan dengan modifikasi \textit{rear feedback} untuk \textit{trajectory tracking} pada sistem parkir otomatis. Validasi melalui analisis Monte Carlo menunjukkan rata-rata \textit{error} lateral sebesar 0,032 m pada parkir paralel dan 0,038 m pada parkir vertikal. NMPC mampu menangani batasan sistem secara eksplisit dan menghasilkan performa pelacakan yang presisi. Namun, pendekatan tersebut menggunakan optimasi berulang pada setiap horizon prediksi; konsekuensi beban komputasinya pada prototipe tertentu bergantung pada konfigurasi dan tidak diukur dalam penelitian ini. Penelitian ini tidak melakukan pembandingan beban komputasi antarpengendali, sehingga pemilihan metode Lyapunov langsung didasarkan pada kesesuaian formulasi dengan tujuan \textit{point stabilization}, bukan pada klaim keunggulan komputasi."
+CMD-0024,bab2.tex,65,65,textcite,Wiech2019,AC-0023,textcite{Wiech2019} menguji sistem visi \textit{overhead} menggunakan ArUco \textit{marker} untuk mengestimasi posisi dan orientasi kelompok robot beroda.,"\textcite{Wiech2019} menguji sistem visi \textit{overhead} menggunakan ArUco \textit{marker} untuk mengestimasi posisi dan orientasi kelompok robot beroda. Sistem menghasilkan \textit{error} posisi di bawah 5 cm dan \textit{error} orientasi sekitar 0{,}02 rad. Pendekatan ini menunjukkan bahwa ArUco dapat digunakan sebagai sumber pose absolut di lingkungan \textit{indoor} tanpa GPS. Namun konfigurasi kamera \textit{overhead} membutuhkan instalasi tetap dan infrastruktur tambahan di atas area kerja. Sistem ini kurang fleksibel untuk prototipe mandiri tanpa instalasi permanen. Permasalahan yang belum terjawab adalah cara merancang sistem lokalisasi visual yang tetap akurat tanpa konfigurasi yang kompleks. Penelitian ini mengadaptasi ArUco sebagai sumber utama estimasi pose fisik untuk mendukung \textit{point stabilization control} pada ruang terbatas."
+CMD-0025,bab2.tex,67,67,parencite,Wu2025;Li2024;Hassani2020,AC-0024,"eberapa penelitian menunjukkan bahwa metode kontrol nonlinier seperti BSC dan pendekatan berbasis fungsi Lyapunov mampu menjamin kestabilan sistem WMR serta konvergensi \textit{error} posisi dan orientasi secara asimtotik \parencite{Wu2025,Li2024,Hassani2020}.","Beberapa penelitian menunjukkan bahwa metode kontrol nonlinier seperti BSC dan pendekatan berbasis fungsi Lyapunov mampu menjamin kestabilan sistem WMR serta konvergensi \textit{error} posisi dan orientasi secara asimtotik \parencite{Wu2025,Li2024,Hassani2020}. Penelitian lain mengembangkan NMPC untuk meningkatkan performa \textit{trajectory tracking} pada manuver parkir otomatis, namun pendekatan tersebut berfokus pada pelacakan lintasan sehingga tidak secara khusus menargetkan konvergensi \textit{error} pose akhir pada satu titik tujuan \parencite{Chenn2024}. Namun sebagian besar penelitian tersebut masih berfokus pada perancangan kontrol atau pelacakan lintasan tanpa integrasi dengan sistem lokalisasi yang akurat pada lingkungan \textit{indoor}. Di sisi lain, lokalisasi visual berbasis ArUco \textit{marker} mampu memberikan estimasi pose dengan presisi tinggi \parencite{Wiech2019}, tetapi belum diintegrasikan dengan strategi \textit{point stabilization}. Oleh karena itu, penelitian ini mengusulkan \textit{point stabilization control} berbasis metode Lyapunov yang diintegrasikan dengan lokalisasi visual berbasis ArUco \textit{marker} serta dibandingkan dengan metode BSC."
+CMD-0026,bab2.tex,67,67,parencite,Chenn2024,AC-0025,"Penelitian lain mengembangkan NMPC untuk meningkatkan performa \textit{trajectory tracking} pada manuver parkir otomatis, namun pendekatan tersebut berfokus pada pelacakan lintasan sehingga tidak secara khusus menargetkan konvergensi \textit{error} pose akhir pada satu titik tujuan \parencite{Chenn2024}.","Beberapa penelitian menunjukkan bahwa metode kontrol nonlinier seperti BSC dan pendekatan berbasis fungsi Lyapunov mampu menjamin kestabilan sistem WMR serta konvergensi \textit{error} posisi dan orientasi secara asimtotik \parencite{Wu2025,Li2024,Hassani2020}. Penelitian lain mengembangkan NMPC untuk meningkatkan performa \textit{trajectory tracking} pada manuver parkir otomatis, namun pendekatan tersebut berfokus pada pelacakan lintasan sehingga tidak secara khusus menargetkan konvergensi \textit{error} pose akhir pada satu titik tujuan \parencite{Chenn2024}. Namun sebagian besar penelitian tersebut masih berfokus pada perancangan kontrol atau pelacakan lintasan tanpa integrasi dengan sistem lokalisasi yang akurat pada lingkungan \textit{indoor}. Di sisi lain, lokalisasi visual berbasis ArUco \textit{marker} mampu memberikan estimasi pose dengan presisi tinggi \parencite{Wiech2019}, tetapi belum diintegrasikan dengan strategi \textit{point stabilization}. Oleh karena itu, penelitian ini mengusulkan \textit{point stabilization control} berbasis metode Lyapunov yang diintegrasikan dengan lokalisasi visual berbasis ArUco \textit{marker} serta dibandingkan dengan metode BSC."
+CMD-0027,bab2.tex,67,67,parencite,Wiech2019,AC-0026,"Di sisi lain, lokalisasi visual berbasis ArUco \textit{marker} mampu memberikan estimasi pose dengan presisi tinggi \parencite{Wiech2019}, tetapi belum diintegrasikan dengan strategi \textit{point stabilization}.","Beberapa penelitian menunjukkan bahwa metode kontrol nonlinier seperti BSC dan pendekatan berbasis fungsi Lyapunov mampu menjamin kestabilan sistem WMR serta konvergensi \textit{error} posisi dan orientasi secara asimtotik \parencite{Wu2025,Li2024,Hassani2020}. Penelitian lain mengembangkan NMPC untuk meningkatkan performa \textit{trajectory tracking} pada manuver parkir otomatis, namun pendekatan tersebut berfokus pada pelacakan lintasan sehingga tidak secara khusus menargetkan konvergensi \textit{error} pose akhir pada satu titik tujuan \parencite{Chenn2024}. Namun sebagian besar penelitian tersebut masih berfokus pada perancangan kontrol atau pelacakan lintasan tanpa integrasi dengan sistem lokalisasi yang akurat pada lingkungan \textit{indoor}. Di sisi lain, lokalisasi visual berbasis ArUco \textit{marker} mampu memberikan estimasi pose dengan presisi tinggi \parencite{Wiech2019}, tetapi belum diintegrasikan dengan strategi \textit{point stabilization}. Oleh karena itu, penelitian ini mengusulkan \textit{point stabilization control} berbasis metode Lyapunov yang diintegrasikan dengan lokalisasi visual berbasis ArUco \textit{marker} serta dibandingkan dengan metode BSC."
+CMD-0028,bab2.tex,71,71,parencite,Tamakloe2025,AC-0027,Pernyataan ini tidak dimaksudkan sebagai klaim keunggulan universal terhadap jenis robot lain \parencite{Tamakloe2025}.,"\section{\textit{Car-Like Mobile Robot} (CLMR)}
+CLMR seperti pada Gambar \ref{fig:car-like_mr} merupakan kategori khusus dari \textit{mobile robot} yang mengadopsi mekanisme \textit{steering} Ackermann, serupa dengan struktur kendaraan penumpang konvensional. Berbeda dengan robot tipe \textit{differential drive} yang dapat berputar di tempat, CLMR memiliki batasan kinematik nonholonomik yang membatasi pergerakan lateral dan menghasilkan radius putar minimum. Karakteristik tersebut merupakan konsekuensi desain yang relevan untuk manuver parkir: konfigurasi roda dan bodi dapat mendukung gerak terarah, tetapi juga membatasi ruang manuver. Pernyataan ini tidak dimaksudkan sebagai klaim keunggulan universal terhadap jenis robot lain \parencite{Tamakloe2025}. Model kinematika CLMR umumnya direpresentasikan sebagai \textit{bicycle model} yang menyederhanakan pasangan roda depan dan belakang menjadi sepasang roda virtual di tengah sumbu, dengan kendala nonholonomik yang membatasi kecepatan lateral \parencite{Shen2024}.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{images/clmr.png}
+		\caption{\textit{Car-like mobile robot} \parencite{JetsonHacks2018}}
+		\label{fig:car-like_mr}
+	\end{figure}"
+CMD-0029,bab2.tex,71,71,parencite,Shen2024,AC-0028,"Model kinematika CLMR umumnya direpresentasikan sebagai \textit{bicycle model} yang menyederhanakan pasangan roda depan dan belakang menjadi sepasang roda virtual di tengah sumbu, dengan kendala nonholonomik yang membatasi kecepatan lateral \parencite{Shen2024}.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{images/clmr.png}
+		\caption{\textit{Car-like mobile robot} \parencite{JetsonHacks2018}}
+		\label{fig:car-like_mr}
+	\end{figure}","\section{\textit{Car-Like Mobile Robot} (CLMR)}
+CLMR seperti pada Gambar \ref{fig:car-like_mr} merupakan kategori khusus dari \textit{mobile robot} yang mengadopsi mekanisme \textit{steering} Ackermann, serupa dengan struktur kendaraan penumpang konvensional. Berbeda dengan robot tipe \textit{differential drive} yang dapat berputar di tempat, CLMR memiliki batasan kinematik nonholonomik yang membatasi pergerakan lateral dan menghasilkan radius putar minimum. Karakteristik tersebut merupakan konsekuensi desain yang relevan untuk manuver parkir: konfigurasi roda dan bodi dapat mendukung gerak terarah, tetapi juga membatasi ruang manuver. Pernyataan ini tidak dimaksudkan sebagai klaim keunggulan universal terhadap jenis robot lain \parencite{Tamakloe2025}. Model kinematika CLMR umumnya direpresentasikan sebagai \textit{bicycle model} yang menyederhanakan pasangan roda depan dan belakang menjadi sepasang roda virtual di tengah sumbu, dengan kendala nonholonomik yang membatasi kecepatan lateral \parencite{Shen2024}.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{images/clmr.png}
+		\caption{\textit{Car-like mobile robot} \parencite{JetsonHacks2018}}
+		\label{fig:car-like_mr}
+	\end{figure}"
+CMD-0030,bab2.tex,75,75,parencite,JetsonHacks2018,AC-0029,"Model kinematika CLMR umumnya direpresentasikan sebagai \textit{bicycle model} yang menyederhanakan pasangan roda depan dan belakang menjadi sepasang roda virtual di tengah sumbu, dengan kendala nonholonomik yang membatasi kecepatan lateral \parencite{Shen2024}.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{images/clmr.png}
+		\caption{\textit{Car-like mobile robot} \parencite{JetsonHacks2018}}
+		\label{fig:car-like_mr}
+	\end{figure}","\section{\textit{Car-Like Mobile Robot} (CLMR)}
+CLMR seperti pada Gambar \ref{fig:car-like_mr} merupakan kategori khusus dari \textit{mobile robot} yang mengadopsi mekanisme \textit{steering} Ackermann, serupa dengan struktur kendaraan penumpang konvensional. Berbeda dengan robot tipe \textit{differential drive} yang dapat berputar di tempat, CLMR memiliki batasan kinematik nonholonomik yang membatasi pergerakan lateral dan menghasilkan radius putar minimum. Karakteristik tersebut merupakan konsekuensi desain yang relevan untuk manuver parkir: konfigurasi roda dan bodi dapat mendukung gerak terarah, tetapi juga membatasi ruang manuver. Pernyataan ini tidak dimaksudkan sebagai klaim keunggulan universal terhadap jenis robot lain \parencite{Tamakloe2025}. Model kinematika CLMR umumnya direpresentasikan sebagai \textit{bicycle model} yang menyederhanakan pasangan roda depan dan belakang menjadi sepasang roda virtual di tengah sumbu, dengan kendala nonholonomik yang membatasi kecepatan lateral \parencite{Shen2024}.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{images/clmr.png}
+		\caption{\textit{Car-like mobile robot} \parencite{JetsonHacks2018}}
+		\label{fig:car-like_mr}
+	\end{figure}"
+CMD-0031,bab2.tex,79,79,parencite,Tang2025,AC-0030,"Pendekatan \textit{Model Predictive Control} (MPC) berbasis \textit{Deep Koopman Operator} menunjukkan peningkatan performa yang signifikan dengan menurunkan \textit{tracking error} sebesar 46,03\% dan mengurangi jumlah \textit{triggering times} lebih dari 59,8\% dibandingkan MPC standar \parencite{Tang2025}.","Dalam beberapa tahun terakhir, penelitian pada \textit{car-like mobile robot} semakin mengarah pada pengembangan algoritma kontrol prediktif dan berbasis data untuk meningkatkan akurasi \textit{trajectory tracking} di bawah keterbatasan sistem nyata. Pendekatan \textit{Model Predictive Control} (MPC) berbasis \textit{Deep Koopman Operator} menunjukkan peningkatan performa yang signifikan dengan menurunkan \textit{tracking error} sebesar 46,03\% dan mengurangi jumlah \textit{triggering times} lebih dari 59,8\% dibandingkan MPC standar \parencite{Tang2025}. Model \textit{Deep Koopman} juga menghasilkan nilai \textit{root mean square error} (RMSE) sebesar 0,12, lebih rendah dibandingkan model \textit{Koopman} konvensional sebesar 0,44 dan model linearisasi lokal sebesar 1,65. Pada pengujian lintasan melingkar, \textit{error} maksimum sumbu X dan Y berhasil ditekan dari 0,1354 m dan 0,1991 m menjadi 0,0333 m dan 0,0724 m. Selain itu, waktu optimasi komputasi berkurang dari 31{,}986 ms pada MPC standar menjadi sekitar 1,580 -- 2,885 ms pada metode yang diusulkan. Pada skenario manuver parkir otomatis di ruang sempit, pendekatan NMPC berbasis Lyapunov menghasilkan rata-rata \textit{error} lateral sebesar 0,032 m pada parkir paralel dan 0,038 m pada parkir vertikal \parencite{Chenn2024}. Hasil tersebut menunjukkan bahwa metode prediktif modern mampu mencapai akurasi orde sentimeter pada manuver kompleks, meskipun tetap memerlukan proses optimasi berulang pada setiap horizon prediksi. Kondisi ini menunjukkan perlunya pendekatan kontrol yang lebih sederhana secara komputasi namun tetap mampu menjamin kestabilan dan akurasi pose akhir pada lingkungan terbatas."
+CMD-0032,bab2.tex,79,79,parencite,Chenn2024,AC-0031,"Pada skenario manuver parkir otomatis di ruang sempit, pendekatan NMPC berbasis Lyapunov menghasilkan rata-rata \textit{error} lateral sebesar 0,032 m pada parkir paralel dan 0,038 m pada parkir vertikal \parencite{Chenn2024}.","Dalam beberapa tahun terakhir, penelitian pada \textit{car-like mobile robot} semakin mengarah pada pengembangan algoritma kontrol prediktif dan berbasis data untuk meningkatkan akurasi \textit{trajectory tracking} di bawah keterbatasan sistem nyata. Pendekatan \textit{Model Predictive Control} (MPC) berbasis \textit{Deep Koopman Operator} menunjukkan peningkatan performa yang signifikan dengan menurunkan \textit{tracking error} sebesar 46,03\% dan mengurangi jumlah \textit{triggering times} lebih dari 59,8\% dibandingkan MPC standar \parencite{Tang2025}. Model \textit{Deep Koopman} juga menghasilkan nilai \textit{root mean square error} (RMSE) sebesar 0,12, lebih rendah dibandingkan model \textit{Koopman} konvensional sebesar 0,44 dan model linearisasi lokal sebesar 1,65. Pada pengujian lintasan melingkar, \textit{error} maksimum sumbu X dan Y berhasil ditekan dari 0,1354 m dan 0,1991 m menjadi 0,0333 m dan 0,0724 m. Selain itu, waktu optimasi komputasi berkurang dari 31{,}986 ms pada MPC standar menjadi sekitar 1,580 -- 2,885 ms pada metode yang diusulkan. Pada skenario manuver parkir otomatis di ruang sempit, pendekatan NMPC berbasis Lyapunov menghasilkan rata-rata \textit{error} lateral sebesar 0,032 m pada parkir paralel dan 0,038 m pada parkir vertikal \parencite{Chenn2024}. Hasil tersebut menunjukkan bahwa metode prediktif modern mampu mencapai akurasi orde sentimeter pada manuver kompleks, meskipun tetap memerlukan proses optimasi berulang pada setiap horizon prediksi. Kondisi ini menunjukkan perlunya pendekatan kontrol yang lebih sederhana secara komputasi namun tetap mampu menjamin kestabilan dan akurasi pose akhir pada lingkungan terbatas."
+CMD-0033,bab2.tex,82,82,parencite,Kang2025,AC-0032,"Prinsip utamanya adalah memastikan perpanjangan sumbu roda depan kiri, roda depan kanan, dan sumbu roda belakang bertemu pada satu titik, disebut pusat rotasi sesaat \textit{Instantaneous Center of Rotation} (ICR) \parencite{Kang2025}.","\subsection{Mekanisme \textit{Steering} Ackermann}
+\textit{Steering} Ackermann adalah konfigurasi geometri standar yang diterapkan pada CLMR untuk mengurangi slip roda saat kendaraan berbelok. Prinsip utamanya adalah memastikan perpanjangan sumbu roda depan kiri, roda depan kanan, dan sumbu roda belakang bertemu pada satu titik, disebut pusat rotasi sesaat \textit{Instantaneous Center of Rotation} (ICR) \parencite{Kang2025}. Roda bagian dalam diatur dengan sudut kemudi lebih besar daripada roda bagian luar agar lintasan sesuai."
+CMD-0034,bab2.tex,87,87,parencite,Ma2019,AC-0033,"begin{figure}[H]
+	\centering
+	\includegraphics[width=0.55\textwidth]{images/ackermann.png}
+	\caption{\textit{Bagan \textit{steering} Ackermann} \parencite{Ma2019}}
+	\label{fig:ackermann_steer}
+\end{figure}
+Berdasarkan Gambar \ref{fig:ackermann_steer}, sudut kemudi roda depan bagian dalam dan luar terhadap radius lintasan $R$ dapat dinyatakan pada Persamaan \ref{eq:alpha_i} dan \ref{eq:alpha_o}.
+\begin{equation}
+	\tan(\alpha_i) = \frac{L}{R - \frac{B}{2}}
+	\label{eq:alpha_i}
+\end{equation}","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.55\textwidth]{images/ackermann.png}
+	\caption{\textit{Bagan \textit{steering} Ackermann} \parencite{Ma2019}}
+	\label{fig:ackermann_steer}
+\end{figure}
+Berdasarkan Gambar \ref{fig:ackermann_steer}, sudut kemudi roda depan bagian dalam dan luar terhadap radius lintasan $R$ dapat dinyatakan pada Persamaan \ref{eq:alpha_i} dan \ref{eq:alpha_o}.
+\begin{equation}
+	\tan(\alpha_i) = \frac{L}{R - \frac{B}{2}}
+	\label{eq:alpha_i}
+\end{equation}"
+CMD-0035,bab2.tex,107,107,parencite,Zhang2024,AC-0034,Geometri ini memungkinkan setiap roda mengikuti lintasan lengkung unik tanpa menimbulkan gaya gesek lateral berlebihan yang dapat menurunkan akurasi estimasi posisi robot \parencite{Zhang2024}.,"Untuk penyederhanaan kinematika, sistem Ackermann dapat direpresentasikan dengan \textit{bicycle model} menggunakan sudut kemudi ekuivalen $\alpha_c$ yang ditunjukkan pada Persamaan \ref{eq:alpha_c}.
+\begin{equation}
+	\tan(\alpha_c) = \frac{L}{R}
+	\label{eq:alpha_c}
+\end{equation}
+di mana $\alpha_c$ digunakan untuk merepresentasikan perilaku \textit{steering} Ackermann secara sederhana dalam perhitungan kinematika robot. Geometri ini memungkinkan setiap roda mengikuti lintasan lengkung unik tanpa menimbulkan gaya gesek lateral berlebihan yang dapat menurunkan akurasi estimasi posisi robot \parencite{Zhang2024}."
+CMD-0036,bab2.tex,132,132,parencite,Freire2022,AC-0035,Pendekatan ini banyak diterapkan pada berbagai studi perencanaan lintasan dan kontrol robot otonom karena menawarkan kompromi yang baik antara kesederhanaan formulasi dan ketepatan representasi gerakan \parencite{Niu2024}.,"Model kinematika robot digunakan untuk merepresentasikan hubungan antara pergerakan robot dengan variabel kontrol seperti kecepatan linier dan sudut kemudi. Model yang digunakan dalam penelitian ini merepresentasikan mekanisme \textit{steering} Ackermann melalui pendekatan \textit{kinematic bicycle model}. Model ini berfungsi sebagai dasar dalam merancang algoritma kontrol agar robot dapat bergerak menuju posisi dan orientasi yang diinginkan secara stabil. Pada robot beroda, salah satu model yang paling banyak digunakan adalah \textit{kinematic bicycle model}, karena mampu menggambarkan dinamika gerak robot secara sederhana namun tetap merepresentasikan karakteristik sistem \textit{steering} yang umum digunakan pada robot darat \parencite{Freire2022}. Pendekatan ini banyak diterapkan pada berbagai studi perencanaan lintasan dan kontrol robot otonom karena menawarkan kompromi yang baik antara kesederhanaan formulasi dan ketepatan representasi gerakan \parencite{Niu2024}."
+CMD-0037,bab2.tex,132,132,parencite,Niu2024,AC-0035,Pendekatan ini banyak diterapkan pada berbagai studi perencanaan lintasan dan kontrol robot otonom karena menawarkan kompromi yang baik antara kesederhanaan formulasi dan ketepatan representasi gerakan \parencite{Niu2024}.,"Model kinematika robot digunakan untuk merepresentasikan hubungan antara pergerakan robot dengan variabel kontrol seperti kecepatan linier dan sudut kemudi. Model yang digunakan dalam penelitian ini merepresentasikan mekanisme \textit{steering} Ackermann melalui pendekatan \textit{kinematic bicycle model}. Model ini berfungsi sebagai dasar dalam merancang algoritma kontrol agar robot dapat bergerak menuju posisi dan orientasi yang diinginkan secara stabil. Pada robot beroda, salah satu model yang paling banyak digunakan adalah \textit{kinematic bicycle model}, karena mampu menggambarkan dinamika gerak robot secara sederhana namun tetap merepresentasikan karakteristik sistem \textit{steering} yang umum digunakan pada robot darat \parencite{Freire2022}. Pendekatan ini banyak diterapkan pada berbagai studi perencanaan lintasan dan kontrol robot otonom karena menawarkan kompromi yang baik antara kesederhanaan formulasi dan ketepatan representasi gerakan \parencite{Niu2024}."
+CMD-0038,bab2.tex,137,137,parencite,Gu2017,AC-0036,"begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/bicycle-kinematic-model.png}
+	\caption{Diagram model kinematik \textit{bicycle} \parencite{Gu2017}}
+	\label{fig:bicycle kinematic}
+\end{figure}","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/bicycle-kinematic-model.png}
+	\caption{Diagram model kinematik \textit{bicycle} \parencite{Gu2017}}
+	\label{fig:bicycle kinematic}
+\end{figure}"
+CMD-0039,bab2.tex,141,141,parencite,Ghosn2024,AC-0037,Variabel kontrol berupa kecepatan linier dan sudut kemudi digunakan untuk mengatur pergerakan sistem \parencite{Ghosn2024}.,"Dalam model ini, robot direpresentasikan sebagai satu kesatuan dengan sepasang roda virtual, di mana roda depan mengatur arah \textit{steering} dan roda belakang mengikuti lintasan seperti yang direpresentasikan pada Gambar \ref{fig:bicycle kinematic}. Variabel kontrol berupa kecepatan linier dan sudut kemudi digunakan untuk mengatur pergerakan sistem \parencite{Ghosn2024}. Persamaan kinematika untuk \textit{bicycle model} dengan penggerak roda belakang dinyatakan dalam Persamaan \ref{eq:bicycle}.
+\begin{equation}
+	\begin{aligned}
+		\dot{x} &= v \cos \theta \\
+		\dot{y} &= v \sin \theta \\
+		\dot{\theta} &= \frac{v}{L} \tan \delta
+	\end{aligned}
+	\label{eq:bicycle}
+\end{equation}
+dengan $(x, y)$ adalah koordinat posisi \textit{rear-axle midpoint} pada kerangka arena global, $\theta$ adalah sudut orientasi sumbu longitudinal robot terhadap sumbu $X$ global, $v$ adalah kecepatan linear sepanjang sumbu longitudinal, $\delta$ adalah sudut kemudi virtual roda depan, dan $L$ adalah \textit{wheelbase}. Kerangka tubuh lokal robot menggunakan sumbu $x_b$ ke arah depan, $y_b$ ke arah kiri, dan $z_b$ ke arah atas. Titik tengah sumbu roda belakang dipilih sebagai titik referensi karena konsisten dengan model \textit{bicycle} dan berbeda dari posisi pusat massa pada model benda tegar. Model ini memiliki batasan gerak nonholonomik yang dinyatakan dalam persamaan \ref{eq:nonholonomic}, yang menunjukkan bahwa robot tidak dapat bergerak ke arah lateral tanpa adanya perubahan orientasi longitudinal."
+CMD-0040,bab2.tex,161,161,parencite,Jia2023,AC-0038,"Pendekatan hibrida yang mengintegrasikan LiDAR dan visi komputer menggunakan algoritma deteksi objek YOLOv7 terbukti mampu mengenali stasiun pengisian di lingkungan manufaktur yang kompleks, mengatasi keterbatasan sensor visual saat kondisi pencahayaan minim, sekaligus mempertahankan akurasi jarak tinggi melalui data \textit{point cloud} dari LiDAR \parencite{Jia2023}.","\section{Sistem Parkir Otomatis pada \textit{Car-Like Mobile Robot}}
+Sistem parkir otomatis merupakan komponen krusial dalam operasional WMR, terutama untuk memastikan keberlanjutan misi jangka panjang melalui pengisian daya otonom. Proses ini menuntut presisi tinggi dalam penentuan posisi relatif antara robot dan stasiun pengisian. Penelitian terbaru menunjukkan pergeseran fokus dari metode berbasis sensor tunggal menuju fusi multi-sensor yang lebih \textit{robust}. Pendekatan hibrida yang mengintegrasikan LiDAR dan visi komputer menggunakan algoritma deteksi objek YOLOv7 terbukti mampu mengenali stasiun pengisian di lingkungan manufaktur yang kompleks, mengatasi keterbatasan sensor visual saat kondisi pencahayaan minim, sekaligus mempertahankan akurasi jarak tinggi melalui data \textit{point cloud} dari LiDAR \parencite{Jia2023}. Untuk meningkatkan stabilitas manuver saat mendekati stasiun, strategi kontrol impedansi adaptif memungkinkan robot menyesuaikan kekakuan mekanisnya secara dinamis saat terjadi kontak fisik dengan mekanisme \textit{docking}, sehingga meminimalkan risiko kerusakan akibat benturan \parencite{Chen2024}."
+CMD-0041,bab2.tex,161,161,parencite,Chen2024,AC-0039,"Untuk meningkatkan stabilitas manuver saat mendekati stasiun, strategi kontrol impedansi adaptif memungkinkan robot menyesuaikan kekakuan mekanisnya secara dinamis saat terjadi kontak fisik dengan mekanisme \textit{docking}, sehingga meminimalkan risiko kerusakan akibat benturan \parencite{Chen2024}.","\section{Sistem Parkir Otomatis pada \textit{Car-Like Mobile Robot}}
+Sistem parkir otomatis merupakan komponen krusial dalam operasional WMR, terutama untuk memastikan keberlanjutan misi jangka panjang melalui pengisian daya otonom. Proses ini menuntut presisi tinggi dalam penentuan posisi relatif antara robot dan stasiun pengisian. Penelitian terbaru menunjukkan pergeseran fokus dari metode berbasis sensor tunggal menuju fusi multi-sensor yang lebih \textit{robust}. Pendekatan hibrida yang mengintegrasikan LiDAR dan visi komputer menggunakan algoritma deteksi objek YOLOv7 terbukti mampu mengenali stasiun pengisian di lingkungan manufaktur yang kompleks, mengatasi keterbatasan sensor visual saat kondisi pencahayaan minim, sekaligus mempertahankan akurasi jarak tinggi melalui data \textit{point cloud} dari LiDAR \parencite{Jia2023}. Untuk meningkatkan stabilitas manuver saat mendekati stasiun, strategi kontrol impedansi adaptif memungkinkan robot menyesuaikan kekakuan mekanisnya secara dinamis saat terjadi kontak fisik dengan mekanisme \textit{docking}, sehingga meminimalkan risiko kerusakan akibat benturan \parencite{Chen2024}."
+CMD-0042,bab2.tex,163,163,parencite,Romanov2021,AC-0040,"Algoritma \textit{docking} untuk robot berkinematika diferensial membagi proses parkir menjadi beberapa segmen lintasan, di mana setiap segmen memiliki parameter koreksi orientasi spesifik untuk meminimalkan \textit{error} lateral \parencite{Romanov2021}.","Dalam konteks algoritma kontrol untuk pendekatan akhir, tren riset saat ini mengarah pada teknik yang mampu menangani ketidakpastian posisi secara \textit{real-time}. Algoritma \textit{docking} untuk robot berkinematika diferensial membagi proses parkir menjadi beberapa segmen lintasan, di mana setiap segmen memiliki parameter koreksi orientasi spesifik untuk meminimalkan \textit{error} lateral \parencite{Romanov2021}. Untuk robot modular yang dapat berkoneksi satu sama lain, pendekatan berbasis \textit{vision-based servoing} menggunakan \textit{fiducial marker} seperti AprilTag atau ArUco semakin populer karena efisiensi komputasinya. Penggunaan kamera \textit{omnidirectional} yang dikombinasikan dengan algoritma pelacakan visual memungkinkan robot mendeteksi target \textit{docking} dari berbagai sudut kedatangan tanpa perlu manuver orientasi awal yang rumit \parencite{Patruno2024}. Integrasi antara persepsi visual canggih dan kontrol gerak adaptif menjadi kunci keberhasilan sistem parkir otonom di lingkungan industri yang dinamis."
+CMD-0043,bab2.tex,163,163,parencite,Patruno2024,AC-0041,Penggunaan kamera \textit{omnidirectional} yang dikombinasikan dengan algoritma pelacakan visual memungkinkan robot mendeteksi target \textit{docking} dari berbagai sudut kedatangan tanpa perlu manuver orientasi awal yang rumit \parencite{Patruno2024}.,"Dalam konteks algoritma kontrol untuk pendekatan akhir, tren riset saat ini mengarah pada teknik yang mampu menangani ketidakpastian posisi secara \textit{real-time}. Algoritma \textit{docking} untuk robot berkinematika diferensial membagi proses parkir menjadi beberapa segmen lintasan, di mana setiap segmen memiliki parameter koreksi orientasi spesifik untuk meminimalkan \textit{error} lateral \parencite{Romanov2021}. Untuk robot modular yang dapat berkoneksi satu sama lain, pendekatan berbasis \textit{vision-based servoing} menggunakan \textit{fiducial marker} seperti AprilTag atau ArUco semakin populer karena efisiensi komputasinya. Penggunaan kamera \textit{omnidirectional} yang dikombinasikan dengan algoritma pelacakan visual memungkinkan robot mendeteksi target \textit{docking} dari berbagai sudut kedatangan tanpa perlu manuver orientasi awal yang rumit \parencite{Patruno2024}. Integrasi antara persepsi visual canggih dan kontrol gerak adaptif menjadi kunci keberhasilan sistem parkir otonom di lingkungan industri yang dinamis."
+CMD-0044,bab2.tex,166,166,parencite,Petrov2025,AC-0042,\textit{Controllability} menyatakan kemampuan sistem untuk dipindahkan dari suatu keadaan awal menuju keadaan tujuan tertentu dalam ruang keadaan melalui kombinasi sinyal kendali yang diberikan pada aktuator.,"Perancangan sistem kontrol untuk robot dengan batasan nonholonomik membutuhkan pendekatan matematis yang lebih kompleks dibanding teori kontrol linear konvensional. Pada CLMR, linearisasi sistem di sekitar titik kesetimbangan sering kali menghilangkan sifat \textit{controllability} yang penting \parencite{Petrov2025}. \textit{Controllability} menyatakan kemampuan sistem untuk dipindahkan dari suatu keadaan awal menuju keadaan tujuan tertentu dalam ruang keadaan melalui kombinasi sinyal kendali yang diberikan pada aktuator. Jika sifat ini hilang, sistem tidak dapat diarahkan menuju keadaan yang diinginkan menggunakan model linear tersebut \parencite{Alwan2024}. Keterbatasan ini dijelaskan oleh Teorema Brockett, yang menyatakan bahwa sistem nonholonomik tidak dapat distabilkan secara asimtotik menuju satu titik tetap menggunakan \textit{smooth time-invariant feedback} \parencite{DeLuca1998}. Akibatnya, metode kontrol linear standar seperti PID tidak memadai untuk masalah \textit{point stabilization}. Untuk itu, pendekatan berbasis Teori Lyapunov dipilih karena mampu menangani ketidaklinearan sistem secara langsung."
+CMD-0045,bab2.tex,166,166,parencite,Alwan2024,AC-0043,"Keterbatasan ini dijelaskan oleh Teorema Brockett, yang menyatakan bahwa sistem nonholonomik tidak dapat distabilkan secara asimtotik menuju satu titik tetap menggunakan \textit{smooth time-invariant feedback} \parencite{DeLuca1998}.","Perancangan sistem kontrol untuk robot dengan batasan nonholonomik membutuhkan pendekatan matematis yang lebih kompleks dibanding teori kontrol linear konvensional. Pada CLMR, linearisasi sistem di sekitar titik kesetimbangan sering kali menghilangkan sifat \textit{controllability} yang penting \parencite{Petrov2025}. \textit{Controllability} menyatakan kemampuan sistem untuk dipindahkan dari suatu keadaan awal menuju keadaan tujuan tertentu dalam ruang keadaan melalui kombinasi sinyal kendali yang diberikan pada aktuator. Jika sifat ini hilang, sistem tidak dapat diarahkan menuju keadaan yang diinginkan menggunakan model linear tersebut \parencite{Alwan2024}. Keterbatasan ini dijelaskan oleh Teorema Brockett, yang menyatakan bahwa sistem nonholonomik tidak dapat distabilkan secara asimtotik menuju satu titik tetap menggunakan \textit{smooth time-invariant feedback} \parencite{DeLuca1998}. Akibatnya, metode kontrol linear standar seperti PID tidak memadai untuk masalah \textit{point stabilization}. Untuk itu, pendekatan berbasis Teori Lyapunov dipilih karena mampu menangani ketidaklinearan sistem secara langsung."
+CMD-0046,bab2.tex,166,166,parencite,DeLuca1998,AC-0044,"Akibatnya, metode kontrol linear standar seperti PID tidak memadai untuk masalah \textit{point stabilization}.","Perancangan sistem kontrol untuk robot dengan batasan nonholonomik membutuhkan pendekatan matematis yang lebih kompleks dibanding teori kontrol linear konvensional. Pada CLMR, linearisasi sistem di sekitar titik kesetimbangan sering kali menghilangkan sifat \textit{controllability} yang penting \parencite{Petrov2025}. \textit{Controllability} menyatakan kemampuan sistem untuk dipindahkan dari suatu keadaan awal menuju keadaan tujuan tertentu dalam ruang keadaan melalui kombinasi sinyal kendali yang diberikan pada aktuator. Jika sifat ini hilang, sistem tidak dapat diarahkan menuju keadaan yang diinginkan menggunakan model linear tersebut \parencite{Alwan2024}. Keterbatasan ini dijelaskan oleh Teorema Brockett, yang menyatakan bahwa sistem nonholonomik tidak dapat distabilkan secara asimtotik menuju satu titik tetap menggunakan \textit{smooth time-invariant feedback} \parencite{DeLuca1998}. Akibatnya, metode kontrol linear standar seperti PID tidak memadai untuk masalah \textit{point stabilization}. Untuk itu, pendekatan berbasis Teori Lyapunov dipilih karena mampu menangani ketidaklinearan sistem secara langsung."
+CMD-0047,bab2.tex,168,168,parencite,Li2023,AC-0045,"eori Lyapunov, khususnya DLM, memberikan dasar untuk menganalisis kestabilan sistem tanpa perlu mencari solusi eksplisit dari persamaan diferensialnya \parencite{Li2023}.","Teori Lyapunov, khususnya DLM, memberikan dasar untuk menganalisis kestabilan sistem tanpa perlu mencari solusi eksplisit dari persamaan diferensialnya \parencite{Li2023}. Konsep dasarnya menggunakan sebuah fungsi skalar energi semu, $V(x)$, yang merepresentasikan ukuran kesalahan sistem dari titik target. Jika fungsi ini memenuhi syarat definit positif dan turun sesuai asumsi analisis, maka sifat kestabilan atau konvergensi dapat diturunkan pada domain yang dinyatakan; kesimpulan tersebut tidak otomatis berlaku pada sistem tersaturasi dan hibrida \parencite{Wu2025}. Implementasi hukum kontrol berbasis Lyapunov ini dapat divisualisasikan melalui blok diagram pada Gambar \ref{fig:lyapunov_control}, yang menunjukkan alur dari \textit{error} posisi, evaluasi fungsi Lyapunov, hingga aksi kontrol ke robot."
+CMD-0048,bab2.tex,168,168,parencite,Wu2025,AC-0046,"Jika fungsi ini memenuhi syarat definit positif dan turun sesuai asumsi analisis, maka sifat kestabilan atau konvergensi dapat diturunkan pada domain yang dinyatakan; kesimpulan tersebut tidak otomatis berlaku pada sistem tersaturasi dan hibrida \parencite{Wu2025}.","Teori Lyapunov, khususnya DLM, memberikan dasar untuk menganalisis kestabilan sistem tanpa perlu mencari solusi eksplisit dari persamaan diferensialnya \parencite{Li2023}. Konsep dasarnya menggunakan sebuah fungsi skalar energi semu, $V(x)$, yang merepresentasikan ukuran kesalahan sistem dari titik target. Jika fungsi ini memenuhi syarat definit positif dan turun sesuai asumsi analisis, maka sifat kestabilan atau konvergensi dapat diturunkan pada domain yang dinyatakan; kesimpulan tersebut tidak otomatis berlaku pada sistem tersaturasi dan hibrida \parencite{Wu2025}. Implementasi hukum kontrol berbasis Lyapunov ini dapat divisualisasikan melalui blok diagram pada Gambar \ref{fig:lyapunov_control}, yang menunjukkan alur dari \textit{error} posisi, evaluasi fungsi Lyapunov, hingga aksi kontrol ke robot."
+CMD-0049,bab2.tex,214,214,parencite,Hilhorst2015,AC-0047,"begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/lyapunov_graph.png}
+	\caption{Ilustrasi bentuk umum fungsi Lyapunov \parencite{Hilhorst2015}}
+	\label{fig:lyapunov_graph}
+\end{figure}
+Bentuk umum fungsi Lyapunov $V(x)$ dapat diilustrasikan sebagai permukaan tiga dimensi yang menyerupai mangkuk (positif definit), seperti ditunjukkan pada Gambar \ref{fig:lyapunov_graph}.","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/lyapunov_graph.png}
+	\caption{Ilustrasi bentuk umum fungsi Lyapunov \parencite{Hilhorst2015}}
+	\label{fig:lyapunov_graph}
+\end{figure}
+Bentuk umum fungsi Lyapunov $V(x)$ dapat diilustrasikan sebagai permukaan tiga dimensi yang menyerupai mangkuk (positif definit), seperti ditunjukkan pada Gambar \ref{fig:lyapunov_graph}. Titik terendah pada permukaan tersebut mewakili kondisi kesetimbangan stabil sistem dengan nilai \textit{error} adalah nol. Semakin jauh posisi sistem dari titik kesetimbangan, nilai fungsi Lyapunov meningkat, menandakan besarnya ""energi"" atau kesalahan sistem. Tanda panah putih mengilustrasikan aliran gerakan sistem yang terus menurun menuju titik terendah. Visualisasi ini membantu memahami prinsip dasar bahwa kontrol bertujuan untuk terus meminimalkan nilai energi tersebut, sehingga robot secara otomatis dan asimtotik konvergen menuju posisi stabilnya \parencite{Hilhorst2015}."
+CMD-0050,bab2.tex,217,217,parencite,Hilhorst2015,AC-0048,"Visualisasi ini membantu memahami prinsip dasar bahwa kontrol bertujuan untuk terus meminimalkan nilai energi tersebut, sehingga robot secara otomatis dan asimtotik konvergen menuju posisi stabilnya \parencite{Hilhorst2015}.","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/lyapunov_graph.png}
+	\caption{Ilustrasi bentuk umum fungsi Lyapunov \parencite{Hilhorst2015}}
+	\label{fig:lyapunov_graph}
+\end{figure}
+Bentuk umum fungsi Lyapunov $V(x)$ dapat diilustrasikan sebagai permukaan tiga dimensi yang menyerupai mangkuk (positif definit), seperti ditunjukkan pada Gambar \ref{fig:lyapunov_graph}. Titik terendah pada permukaan tersebut mewakili kondisi kesetimbangan stabil sistem dengan nilai \textit{error} adalah nol. Semakin jauh posisi sistem dari titik kesetimbangan, nilai fungsi Lyapunov meningkat, menandakan besarnya ""energi"" atau kesalahan sistem. Tanda panah putih mengilustrasikan aliran gerakan sistem yang terus menurun menuju titik terendah. Visualisasi ini membantu memahami prinsip dasar bahwa kontrol bertujuan untuk terus meminimalkan nilai energi tersebut, sehingga robot secara otomatis dan asimtotik konvergen menuju posisi stabilnya \parencite{Hilhorst2015}."
+CMD-0051,bab2.tex,219,219,parencite,Sontag1998,AC-0049,"Fungsi ini berperan sebagai representasi energi sistem dan harus memenuhi kondisi dasar di sekitar titik kesetimbangan sebagaimana dinyatakan pada Persamaan \ref{eq:lyapunov_basic} \parencite{Sontag1998}.
+\begin{subequations}
+	\label{eq:lyapunov_basic}
+	\begin{align}
+		V(0) &= 0 \label{eq:lyap_zero}\\
+		V(x) &> 0, \quad \forall x \ne 0 \label{eq:lyap_pos}\\
+		\dot V(x) &\le 0 \label{eq:lyap_stable}\\
+		\dot V(x) &< 0 \label{eq:lyap_asym}
+	\end{align}
+\end{subequations}","Secara matematis, kestabilan sistem nonlinear dapat dianalisis dengan menggunakan fungsi kandidat Lyapunov $V(x)$. Fungsi ini berperan sebagai representasi energi sistem dan harus memenuhi kondisi dasar di sekitar titik kesetimbangan sebagaimana dinyatakan pada Persamaan \ref{eq:lyapunov_basic} \parencite{Sontag1998}.
+\begin{subequations}
+	\label{eq:lyapunov_basic}
+	\begin{align}
+		V(0) &= 0 \label{eq:lyap_zero}\\
+		V(x) &> 0, \quad \forall x \ne 0 \label{eq:lyap_pos}\\
+		\dot V(x) &\le 0 \label{eq:lyap_stable}\\
+		\dot V(x) &< 0 \label{eq:lyap_asym}
+	\end{align}
+\end{subequations}"
+CMD-0052,bab2.tex,233,233,parencite,Moorthy2023,AC-0050,"Suatu titik kesetimbangan dikatakan stabil secara asimtotik apabila memenuhi dua kondisi: (1) \textit{stable}, yang berarti jika robot dimulai dekat titik target, ia akan tetap berada di dekatnya; dan (2) \textit{attractive}, yang berarti seiring berjalannya waktu ($t \to \infty$), \textit{error} posisi dan orientasi akan menuju nol \parencite{Moorthy2023}.","Dalam aplikasi parkir otomatis, kestabilan yang hanya terbatas pada suatu area belum memadai. Analisis ideal dapat menargetkan kestabilan asimtotik agar \textit{error} posisi dan orientasi konvergen ke nol, tetapi jaminan tersebut harus dikaitkan dengan domain dan asumsi model yang digunakan. Suatu titik kesetimbangan dikatakan stabil secara asimtotik apabila memenuhi dua kondisi: (1) \textit{stable}, yang berarti jika robot dimulai dekat titik target, ia akan tetap berada di dekatnya; dan (2) \textit{attractive}, yang berarti seiring berjalannya waktu ($t \to \infty$), \textit{error} posisi dan orientasi akan menuju nol \parencite{Moorthy2023}."
+CMD-0053,bab2.tex,244,244,parencite,Shahab2025,AC-0051,"Pertidaksamaan \ref{eq:pos_definite} menjamin bahwa $V(x)$ terdefinisi dengan baik dan terbatas (\textit{bounded}), sedangkan kondisi ideal pada Pertidaksamaan \ref{eq:negative} menjamin penurunan energi yang cukup cepat untuk memastikan konvergensi asimtotik secara langsung \parencite{Shahab2025}.","Secara matematis, kestabilan asimtotik mutlak sering dibuktikan dengan menggunakan fungsi batas kelas $\mathcal{K}$ ($\alpha(\cdot)$). Fungsi Lyapunov $V(x)$ harus memenuhi pertidaksamaan \ref{eq:pos_definite} dan \ref{eq:negative}.
+\begin{equation}
+	\alpha_1(\|x\|) \le V(x) \le \alpha_2(\|x\|)
+	\label{eq:pos_definite}
+\end{equation}
+\begin{equation}
+	\dot{V}(x) \le -\alpha_3(\|x\|)
+	\label{eq:negative}
+\end{equation}
+dengan $\alpha_1(\cdot), \alpha_2(\cdot)$, dan $\alpha_3(\cdot)$ merupakan fungsi kelas $\mathcal{K}$, yaitu fungsi skalar kontinu yang bernilai nol pada titik asal ($\alpha(0) = 0$) dan bersifat monoton naik secara ketat. Pertidaksamaan \ref{eq:pos_definite} menjamin bahwa $V(x)$ terdefinisi dengan baik dan terbatas (\textit{bounded}), sedangkan kondisi ideal pada Pertidaksamaan \ref{eq:negative} menjamin penurunan energi yang cukup cepat untuk memastikan konvergensi asimtotik secara langsung \parencite{Shahab2025}."
+CMD-0054,bab2.tex,248,248,parencite,Khalil2002,AC-0052,"Dengan menentukan himpunan tersebut dan menunjukkan bahwa solusi yang memenuhi kondisi tersebut adalah titik kesetimbangan sistem, maka dapat dibuktikan bahwa keadaan sistem akan konvergen secara asimtotik menuju titik kesetimbangan \parencite{Khalil2002}.","Untuk menganalisis konvergensi sistem pada kondisi tersebut digunakan \textit{LaSalle's Invariance Principle}. Prinsip ini menyatakan bahwa trajektori sistem akan menuju himpunan invarian terbesar yang memenuhi kondisi $\dot{V}(x) = 0$. Dengan menentukan himpunan tersebut dan menunjukkan bahwa solusi yang memenuhi kondisi tersebut adalah titik kesetimbangan sistem, maka dapat dibuktikan bahwa keadaan sistem akan konvergen secara asimtotik menuju titik kesetimbangan \parencite{Khalil2002}."
+CMD-0055,bab2.tex,253,253,parencite,Azizi2021,AC-0053,"begin{figure}[h]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/asymptotic.eps}
+	\caption{Ilustrasi stabilitas asimtotik \parencite{Azizi2021}}
+	\label{fig:asymptotic_stability}
+\end{figure}","\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.45\textwidth]{images/asymptotic.eps}
+	\caption{Ilustrasi stabilitas asimtotik \parencite{Azizi2021}}
+	\label{fig:asymptotic_stability}
+\end{figure}"
+CMD-0056,bab2.tex,257,257,parencite,Han2024,AC-0054,"Kestabilan asimtotik menjamin bahwa untuk setiap keadaan awal yang berada dalam radius $\delta$, lintasan sistem tidak akan keluar dari batas toleransi ($\epsilon$) dan akhirnya akan konvergen ke $\bar{x}$ seiring bertambahnya waktu \parencite{Han2024}.","Perilaku konvergensi asimtotik sistem divisualisasikan pada Gambar \ref{fig:asymptotic_stability}. Lingkaran luar dengan radius $\delta$ mewakili batas toleransi awal, sedangkan lingkaran dalam mewakili kedekatan lintasan ($x(t)$) terhadap titik kesetimbangan ($\bar{x}$). Kestabilan asimtotik menjamin bahwa untuk setiap keadaan awal yang berada dalam radius $\delta$, lintasan sistem tidak akan keluar dari batas toleransi ($\epsilon$) dan akhirnya akan konvergen ke $\bar{x}$ seiring bertambahnya waktu \parencite{Han2024}. Karakteristik ini sangat krusial dalam skenario parkir untuk memastikan robot tidak hanya berhenti di sekitar area parkir, tetapi benar-benar presisi pada koordinat dan orientasi yang diinginkan meskipun terdapat gangguan kecil \parencite{Hosseinnajad2024}."
+CMD-0057,bab2.tex,257,257,parencite,Hosseinnajad2024,AC-0055,"Karakteristik ini sangat krusial dalam skenario parkir untuk memastikan robot tidak hanya berhenti di sekitar area parkir, tetapi benar-benar presisi pada koordinat dan orientasi yang diinginkan meskipun terdapat gangguan kecil \parencite{Hosseinnajad2024}.","Perilaku konvergensi asimtotik sistem divisualisasikan pada Gambar \ref{fig:asymptotic_stability}. Lingkaran luar dengan radius $\delta$ mewakili batas toleransi awal, sedangkan lingkaran dalam mewakili kedekatan lintasan ($x(t)$) terhadap titik kesetimbangan ($\bar{x}$). Kestabilan asimtotik menjamin bahwa untuk setiap keadaan awal yang berada dalam radius $\delta$, lintasan sistem tidak akan keluar dari batas toleransi ($\epsilon$) dan akhirnya akan konvergen ke $\bar{x}$ seiring bertambahnya waktu \parencite{Han2024}. Karakteristik ini sangat krusial dalam skenario parkir untuk memastikan robot tidak hanya berhenti di sekitar area parkir, tetapi benar-benar presisi pada koordinat dan orientasi yang diinginkan meskipun terdapat gangguan kecil \parencite{Hosseinnajad2024}."
+CMD-0058,bab2.tex,407,407,parencite,Widyotriatmo2024;Andreev2023,AC-0056,"Kondisi tersebut menunjukkan bahwa energi sistem akan terus menurun sehingga \textit{state error} sistem secara bertahap bergerak menuju titik kesetimbangan \parencite{Widyotriatmo2024, Andreev2023}.","Kestabilan sistem pada permasalahan \textit{point stabilization} umumnya dianalisis menggunakan teori Lyapunov. Pada pendekatan ini, sebuah fungsi kandidat Lyapunov $V$ dirancang agar bersifat positif definit, sementara turunan waktunya $\dot{V}$ bersifat negatif semi-definit. Kondisi tersebut menunjukkan bahwa energi sistem akan terus menurun sehingga \textit{state error} sistem secara bertahap bergerak menuju titik kesetimbangan \parencite{Widyotriatmo2024, Andreev2023}."
+CMD-0059,bab2.tex,451,451,parencite,Dumitrascu2011,AC-0057,"section{\textit{Backstepping Control} (BSC)}
+BSC merupakan salah satu pendekatan kontrol nonlinier yang dirancang secara bertahap (rekursif) dengan memecah sistem yang kompleks menjadi beberapa sub-sistem dengan orde yang lebih rendah \parencite{Dumitrascu2011}.","\section{\textit{Backstepping Control} (BSC)}
+BSC merupakan salah satu pendekatan kontrol nonlinier yang dirancang secara bertahap (rekursif) dengan memecah sistem yang kompleks menjadi beberapa sub-sistem dengan orde yang lebih rendah \parencite{Dumitrascu2011}. Metode ini dikembangkan berdasarkan teori kestabilan Lyapunov dan banyak digunakan untuk merancang pengendali pada sistem yang memiliki struktur \textit{strict feedback}. Proses perancangan dilakukan secara bertahap sehingga kestabilan setiap sub-sistem dapat dijamin melalui fungsi Lyapunov, yang pada akhirnya memastikan kestabilan sistem secara keseluruhan. Pada aplikasi mobile robot, metode ini sering digunakan untuk mengatasi batasan nonholonomik kendaraan dan menjaga kestabilan sistem, terutama pada permasalahan \textit{trajectory tracking}. Secara umum, metode BSC diterapkan pada sistem nonlinier yang dapat dinyatakan pada Persamaan \ref{eq:dotx1} dan \ref{eq:dotx2}.
+\begin{equation}
+	\dot{x}_1 = f_1(x_1) + g_1(x_1)x_2
+	\label{eq:dotx1}
+\end{equation}
+\begin{equation}
+	\dot{x}_2 = f_2(x_1,x_2) + g_2(x_1,x_2)u
+	\label{eq:dotx2}
+\end{equation}
+dengan $x_1$ dan $x_2$ merupakan variabel keadaan sistem, sedangkan $u$ merupakan sinyal kontrol. Fungsi $f_1(\cdot)$ dan $f_2(\cdot)$ merepresentasikan dinamika sistem nonlinier, sementara $g_1(\cdot)$ dan $g_2(\cdot)$ merupakan fungsi penguat pada sistem."
+CMD-0060,bab2.tex,478,478,parencite,Hassani2020,AC-0058,Penerapan BSC pada model kinematik dan dinamik robot nonholonomik telah dilakukan dengan mengoptimasi parameter menggunakan GA \parencite{Hassani2020}.,"Dalam perkembangannya, metode BSC telah banyak diimplementasikan dan dimodifikasi untuk berbagai skenario manuver navigasi robot. Penerapan BSC pada model kinematik dan dinamik robot nonholonomik telah dilakukan dengan mengoptimasi parameter menggunakan GA \parencite{Hassani2020}. Parameter optimal $k_1 = 6,58$, $k_2 = 2,09$, dan $k_3 = 1,3$ mampu meminimalkan \textit{error} postur pada lintasan sinusoidal, elipsoidal, dan sirkular hingga konvergen ke nol. Pendekatan ini efektif untuk \textit{trajectory tracking} dengan proses penalaan parameter berbasis optimasi \parencite{Hassani2020}. Namun, metode ini memerlukan proses optimasi tambahan yang meningkatkan kompleksitas komputasi dan tidak secara spesifik menargetkan akurasi posisi akhir pada manuver parkir statis. Aspek yang belum dibahas dari penelitian tersebut adalah kebutuhan terhadap metode yang mampu secara langsung menargetkan titik akhir tanpa ketergantungan pada optimasi heuristik. Oleh karena itu, penelitian ini memilih pendekatan \textit{point stabilization} berbasis Lyapunov untuk menyederhanakan struktur kontrol dan menekankan presisi pose akhir."
+CMD-0061,bab2.tex,478,478,parencite,Hassani2020,AC-0059,Pendekatan ini efektif untuk \textit{trajectory tracking} dengan proses penalaan parameter berbasis optimasi \parencite{Hassani2020}.,"Dalam perkembangannya, metode BSC telah banyak diimplementasikan dan dimodifikasi untuk berbagai skenario manuver navigasi robot. Penerapan BSC pada model kinematik dan dinamik robot nonholonomik telah dilakukan dengan mengoptimasi parameter menggunakan GA \parencite{Hassani2020}. Parameter optimal $k_1 = 6,58$, $k_2 = 2,09$, dan $k_3 = 1,3$ mampu meminimalkan \textit{error} postur pada lintasan sinusoidal, elipsoidal, dan sirkular hingga konvergen ke nol. Pendekatan ini efektif untuk \textit{trajectory tracking} dengan proses penalaan parameter berbasis optimasi \parencite{Hassani2020}. Namun, metode ini memerlukan proses optimasi tambahan yang meningkatkan kompleksitas komputasi dan tidak secara spesifik menargetkan akurasi posisi akhir pada manuver parkir statis. Aspek yang belum dibahas dari penelitian tersebut adalah kebutuhan terhadap metode yang mampu secara langsung menargetkan titik akhir tanpa ketergantungan pada optimasi heuristik. Oleh karena itu, penelitian ini memilih pendekatan \textit{point stabilization} berbasis Lyapunov untuk menyederhanakan struktur kontrol dan menekankan presisi pose akhir."
+CMD-0062,bab2.tex,480,480,parencite,He2023,AC-0060,Algoritma adaptif \textit{Double Q-backstepping} yang diintegrasikan dengan \textit{reinforcement learning} telah diusulkan untuk meningkatkan kemampuan adaptasi BSC pada berbagai manuver lintasan \textit{mobile robot} \parencite{He2023}.,"Selain itu, beberapa penelitian terbaru juga terus mencoba mengembangkan BSC untuk meningkatkan ketahanannya terhadap gangguan eksternal di dunia nyata. Algoritma adaptif \textit{Double Q-backstepping} yang diintegrasikan dengan \textit{reinforcement learning} telah diusulkan untuk meningkatkan kemampuan adaptasi BSC pada berbagai manuver lintasan \textit{mobile robot} \parencite{He2023}. Di sisi lain, penggabungan metode \textit{backstepping} dengan \textit{sliding mode control} (SMC) juga dikembangkan untuk mempercepat waktu konvergensi \textit{error} pelacakan lintasan \parencite{Zhang2024}. Meskipun modifikasi mutakhir tersebut berhasil meningkatkan performa adaptasi sistem, arsitektur kontrolnya menjadi lebih kompleks. Pada penelitian ini, kompleksitas tersebut diperlakukan sebagai pertimbangan metodologis; beban komputasi relatif dan efisiensi mikrokontroler tidak diukur sebagai variabel pembanding. Oleh karena itu, pemilihan DLM didasarkan pada kesesuaian formulasi dengan tujuan \textit{point stabilization}, bukan pada klaim keunggulan komputasi."
+CMD-0063,bab2.tex,480,480,parencite,Zhang2024,AC-0061,"Di sisi lain, penggabungan metode \textit{backstepping} dengan \textit{sliding mode control} (SMC) juga dikembangkan untuk mempercepat waktu konvergensi \textit{error} pelacakan lintasan \parencite{Zhang2024}.","Selain itu, beberapa penelitian terbaru juga terus mencoba mengembangkan BSC untuk meningkatkan ketahanannya terhadap gangguan eksternal di dunia nyata. Algoritma adaptif \textit{Double Q-backstepping} yang diintegrasikan dengan \textit{reinforcement learning} telah diusulkan untuk meningkatkan kemampuan adaptasi BSC pada berbagai manuver lintasan \textit{mobile robot} \parencite{He2023}. Di sisi lain, penggabungan metode \textit{backstepping} dengan \textit{sliding mode control} (SMC) juga dikembangkan untuk mempercepat waktu konvergensi \textit{error} pelacakan lintasan \parencite{Zhang2024}. Meskipun modifikasi mutakhir tersebut berhasil meningkatkan performa adaptasi sistem, arsitektur kontrolnya menjadi lebih kompleks. Pada penelitian ini, kompleksitas tersebut diperlakukan sebagai pertimbangan metodologis; beban komputasi relatif dan efisiensi mikrokontroler tidak diukur sebagai variabel pembanding. Oleh karena itu, pemilihan DLM didasarkan pada kesesuaian formulasi dengan tujuan \textit{point stabilization}, bukan pada klaim keunggulan komputasi."
+CMD-0064,bab2.tex,518,518,parencite,Joon2023,AC-0062,"Dalam penelitian ini, kamera diletakkan pada posisi \textit{overhead} (tegak lurus menghadap ke bawah) untuk memantau area kerja CLMR secara menyeluruh, termasuk ArUco \textit{marker} yang digunakan sebagai \textit{landmark} \parencite{Joon2023}.","Kamera adalah alat optik yang berfungsi untuk menangkap objek dalam bentuk gambar melalui proses proyeksi cahaya pada sistem lensa. Dalam penelitian ini, kamera diletakkan pada posisi \textit{overhead} (tegak lurus menghadap ke bawah) untuk memantau area kerja CLMR secara menyeluruh, termasuk ArUco \textit{marker} yang digunakan sebagai \textit{landmark} \parencite{Joon2023}."
+CMD-0065,bab2.tex,520,520,parencite,Silva2025,AC-0063,"Kalibrasi kamera adalah sebuah langkah matematis yang dilakukan untuk mengestimasi dan memastikan dua jenis parameter utama, yaitu parameter intrinsik dan ekstrinsik \parencite{Silva2025}.","Sebagai sensor visual, kamera membutuhkan proses kalibrasi agar gambar yang ditangkap dapat diterjemahkan menjadi ukuran jarak dan koordinat fisik yang presisi. Kalibrasi kamera adalah sebuah langkah matematis yang dilakukan untuk mengestimasi dan memastikan dua jenis parameter utama, yaitu parameter intrinsik dan ekstrinsik \parencite{Silva2025}. Parameter intrinsik merupakan karakteristik internal yang menentukan bagaimana cahaya melewati lensa dan diproyeksikan menjadi piksel gambar digital. Parameter ini mencakup panjang fokus ($f_x, f_y$), pusat optik ($c_x, c_y$), serta koefisien distorsi lensa. Sebagai contoh, kalibrasi intrinsik diperlukan untuk mengoreksi distorsi radial (efek \textit{fisheye} atau mata ikan), di mana objek berupa garis lurus di dunia nyata justru terlihat melengkung pada pinggiran gambar \parencite{Yin2024}."
+CMD-0066,bab2.tex,520,520,parencite,Yin2024,AC-0064,"Sebagai contoh, kalibrasi intrinsik diperlukan untuk mengoreksi distorsi radial (efek \textit{fisheye} atau mata ikan), di mana objek berupa garis lurus di dunia nyata justru terlihat melengkung pada pinggiran gambar \parencite{Yin2024}.","Sebagai sensor visual, kamera membutuhkan proses kalibrasi agar gambar yang ditangkap dapat diterjemahkan menjadi ukuran jarak dan koordinat fisik yang presisi. Kalibrasi kamera adalah sebuah langkah matematis yang dilakukan untuk mengestimasi dan memastikan dua jenis parameter utama, yaitu parameter intrinsik dan ekstrinsik \parencite{Silva2025}. Parameter intrinsik merupakan karakteristik internal yang menentukan bagaimana cahaya melewati lensa dan diproyeksikan menjadi piksel gambar digital. Parameter ini mencakup panjang fokus ($f_x, f_y$), pusat optik ($c_x, c_y$), serta koefisien distorsi lensa. Sebagai contoh, kalibrasi intrinsik diperlukan untuk mengoreksi distorsi radial (efek \textit{fisheye} atau mata ikan), di mana objek berupa garis lurus di dunia nyata justru terlihat melengkung pada pinggiran gambar \parencite{Yin2024}."
+CMD-0067,bab2.tex,522,522,parencite,Konecny2024;Silva2025,AC-0065,"edangkan parameter ekstrinsik merupakan parameter yang mendeskripsikan \textit{pose} (posisi dan orientasi fisik) kamera terhadap sistem koordinat referensi di dunia nyata, misalnya relatif terhadap pusat badan robot \parencite{Konecny2024, Silva2025}.","Sedangkan parameter ekstrinsik merupakan parameter yang mendeskripsikan \textit{pose} (posisi dan orientasi fisik) kamera terhadap sistem koordinat referensi di dunia nyata, misalnya relatif terhadap pusat badan robot \parencite{Konecny2024, Silva2025}. Parameter ekstrinsik ini terdiri dari matriks rotasi ($R$) dan vektor translasi ($T$). Matriks rotasi ($R$) adalah matriks berukuran $3 \times 3$ yang mendefinisikan kemiringan sudut atau orientasi kamera terhadap sumbu tiga dimensi (seperti sudut \textit{pitch, yaw}, dan \textit{roll}). Di sisi lain, vektor translasi ($T$) adalah vektor berukuran $3 \times 1$ yang menyatakan jarak pergeseran titik pusat kamera dalam sumbu X, Y, dan Z dari titik referensi (titik nol) dunia nyata. Sebagai contoh praktis, apabila sebuah kamera dipasang sejauh 50 cm di atas tanah dan ditundukkan 30 derajat ke arah bawah, parameter matriks rotasi dan vektor translasi inilah yang merepresentasikan kondisi fisik pemasangan tersebut ke dalam perhitungan matematika."
+CMD-0068,bab2.tex,525,525,parencite,Silva2025,AC-0066,"Secara matematis, representasi matriks ini berfungsi untuk memetakan sistem koordinat dunia $(X_w, Y_w, Z_w)$ ke dalam sistem koordinat piksel $(u, v)$ melalui serangkaian transformasi linear \parencite{Zhou2020}.","Hubungan antara titik 3D di dunia nyata dan proyeksi 2D pada citra dimodelkan menggunakan prinsip kamera \textit{pinhole} yang direpresentasikan dalam bentuk matriks. Model ini menyederhanakan proses pembentukan bayangan optik dengan mengasumsikan bahwa berkas cahaya dari objek merambat lurus melewati titik pusat proyeksi (\textit{optical center}) sebelum jatuh ke bidang sensor \parencite{Silva2025}. Secara matematis, representasi matriks ini berfungsi untuk memetakan sistem koordinat dunia $(X_w, Y_w, Z_w)$ ke dalam sistem koordinat piksel $(u, v)$ melalui serangkaian transformasi linear \parencite{Zhou2020}. Transformasi tersebut mengintegrasikan parameter ekstrinsik, yang mendefinisikan posisi dan orientasi kamera di ruang 3D, dengan parameter intrinsik yang mencakup karakteristik internal optik seperti panjang fokus dan titik utama citra."
+CMD-0069,bab2.tex,525,525,parencite,Zhou2020,AC-0067,"Transformasi tersebut mengintegrasikan parameter ekstrinsik, yang mendefinisikan posisi dan orientasi kamera di ruang 3D, dengan parameter intrinsik yang mencakup karakteristik internal optik seperti panjang fokus dan titik utama citra.","Hubungan antara titik 3D di dunia nyata dan proyeksi 2D pada citra dimodelkan menggunakan prinsip kamera \textit{pinhole} yang direpresentasikan dalam bentuk matriks. Model ini menyederhanakan proses pembentukan bayangan optik dengan mengasumsikan bahwa berkas cahaya dari objek merambat lurus melewati titik pusat proyeksi (\textit{optical center}) sebelum jatuh ke bidang sensor \parencite{Silva2025}. Secara matematis, representasi matriks ini berfungsi untuk memetakan sistem koordinat dunia $(X_w, Y_w, Z_w)$ ke dalam sistem koordinat piksel $(u, v)$ melalui serangkaian transformasi linear \parencite{Zhou2020}. Transformasi tersebut mengintegrasikan parameter ekstrinsik, yang mendefinisikan posisi dan orientasi kamera di ruang 3D, dengan parameter intrinsik yang mencakup karakteristik internal optik seperti panjang fokus dan titik utama citra."
+CMD-0070,bab2.tex,579,579,parencite,Basler2024;Chaudhry2025,AC-0068,"Terdapat dua jenis distorsi utama yang perlu diperhatikan dan dikoreksi melalui kalibrasi, yakni distorsi radial dan distorsi tangensial \parencite{Basler2024, Chaudhry2025}.","Meskipun menggunakan sudut pandang tegak lurus, lensa kamera tetap memiliki ketidaksempurnaan optik bawaan pabrik. Terdapat dua jenis distorsi utama yang perlu diperhatikan dan dikoreksi melalui kalibrasi, yakni distorsi radial dan distorsi tangensial \parencite{Basler2024, Chaudhry2025}."
+CMD-0071,bab2.tex,582,582,parencite,Chaudhry2025,AC-0069,"Berdasarkan Gambar \ref{fig:rad-dist}, kondisi \textit{no distortion} merepresentasikan citra ideal berupa grid persegi yang sempurna.","Distorsi radial merupakan cacat optik yang menyebabkan garis lurus pada dunia nyata tampak melengkung pada citra digital, yang umumnya terjadi akibat bentuk fisik lensa yang cembung (seperti lensa sudut lebar atau \textit{wide-angle}) \parencite{Chaudhry2025}. Berdasarkan Gambar \ref{fig:rad-dist}, kondisi \textit{no distortion} merepresentasikan citra ideal berupa grid persegi yang sempurna. Namun pada kenyataannya, lensa dapat menghasilkan distorsi \textit{barrel} (barel), di mana garis-garis grid melengkung cembung ke arah luar menjauhi pusat gambar. Sebaliknya, distorsi \textit{pincushion} (bantal) menyebabkan garis-garis grid melengkung cekung ke arah dalam menuju pusat gambar."
+CMD-0072,bab2.tex,587,587,parencite,Shipitko2018,AC-0070,"begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/rad-dist.png}
+	\caption{Ilustrasi distorsi radial \parencite{Shipitko2018}}
+	\label{fig:rad-dist}
+\end{figure}","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/rad-dist.png}
+	\caption{Ilustrasi distorsi radial \parencite{Shipitko2018}}
+	\label{fig:rad-dist}
+\end{figure}"
+CMD-0073,bab2.tex,605,605,parencite,Chaudhry2025,AC-0071,"Akibat kemiringan lensa tersebut, objek yang seharusnya sejajar akan terlihat miring atau bergeser perspektifnya pada hasil foto \parencite{Chaudhry2025}.","\begin{equation}
+	r = \sqrt{x^2 + y^2}
+	\label{eq:jarak_gambar}
+\end{equation}
+Pada persamaan tersebut, $(x, y)$ adalah koordinat piksel ideal jika tidak ada distorsi, sedangkan $(x_{distorsi}, y_{distorsi})$ adalah koordinat piksel aktual yang melengkung pada citra. Variabel $r$ merupakan jarak Euclidean dari titik tersebut ke titik pusat optik gambar yang didapatkan dari Persamaan \ref{eq:jarak_gambar}. Sementara itu, $k_1, k_2$, dan $k_3$ adalah koefisien distorsi radial. Nilai dari ketiga koefisien ini tidak diketahui dari awal, melainkan didapatkan sebagai hasil \textit{output} dari komputasi algoritma kalibrasi kamera.
+Selain kelengkungan lensa, cacat mekanis pada perakitan kamera juga dapat menimbulkan distorsi tangensial. Seperti yang diilustrasikan pada Gambar \ref{fig:tang-dist}, distorsi ini terjadi ketika fisik lensa kaca tidak dipasang sejajar secara sempurna (paralel) dengan bidang sensor gambar. Akibat kemiringan lensa tersebut, objek yang seharusnya sejajar akan terlihat miring atau bergeser perspektifnya pada hasil foto \parencite{Chaudhry2025}."
+CMD-0074,bab2.tex,610,610,parencite,Shipitko2018,AC-0072,"begin{figure}[H]
+	\centering
+	\includegraphics[width=0.6\textwidth]{images/tang-dist.png}
+	\caption{Ilustrasi penyebab mekanis terjadinya distorsi tangensial \parencite{Shipitko2018}}
+	\label{fig:tang-dist}
+\end{figure}","\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.6\textwidth]{images/tang-dist.png}
+	\caption{Ilustrasi penyebab mekanis terjadinya distorsi tangensial \parencite{Shipitko2018}}
+	\label{fig:tang-dist}
+\end{figure}"
+CMD-0075,bab2.tex,684,684,parencite,Bakti2016,AC-0073,"anjang fokus ini selanjutnya dapat dikonversi ke satuan milimeter dengan memanfaatkan informasi ukuran fisik lebar sensor kamera menggunakan Persamaan \ref{eq:konversi_fokal} \parencite{Bakti2016}.
+\begin{equation}
+	f_m = \frac{f_p \cdot W_s}{W_i}
+	\label{eq:konversi_fokal}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $f_m$ : panjang fokus kamera (mm)
+	\item $f_p$ : panjang fokus kamera (pixel)
+	\item $W_s$ : lebar sensor kamera (mm)
+	\item $W_i$ : lebar gambar (pixel) 
+\end{enumerate}","Panjang fokus ini selanjutnya dapat dikonversi ke satuan milimeter dengan memanfaatkan informasi ukuran fisik lebar sensor kamera menggunakan Persamaan \ref{eq:konversi_fokal} \parencite{Bakti2016}.
+\begin{equation}
+	f_m = \frac{f_p \cdot W_s}{W_i}
+	\label{eq:konversi_fokal}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $f_m$ : panjang fokus kamera (mm)
+	\item $f_p$ : panjang fokus kamera (pixel)
+	\item $W_s$ : lebar sensor kamera (mm)
+	\item $W_i$ : lebar gambar (pixel) 
+\end{enumerate}"
+CMD-0076,bab2.tex,709,709,parencite,OpenCV2024a,AC-0074,Metode ini bekerja dengan cara mendeteksi titik sudut pertemuan antara kotak hitam dan putih sebagai titik referensi koordinat \parencite{OpenCV2024a}.,"\subsubsection{Metode \textit{Chessboard}}
+Metode \textit{chessboard} merupakan teknik kalibrasi standar yang memanfaatkan pola persegi hitam-putih yang teratur. Metode ini bekerja dengan cara mendeteksi titik sudut pertemuan antara kotak hitam dan putih sebagai titik referensi koordinat \parencite{OpenCV2024a}."
+CMD-0077,bab2.tex,714,714,parencite,calibio2026,AC-0075,"begin{figure}[h]
+	\centering
+	\includegraphics[width=0.6\textwidth]{images/chessboard.pdf}
+	\caption{\textit{Chessboard Pattern} untuk kalibrasi \parencite{calibio2026}}
+	\label{fig:chessboard}
+\end{figure}","\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.6\textwidth]{images/chessboard.pdf}
+	\caption{\textit{Chessboard Pattern} untuk kalibrasi \parencite{calibio2026}}
+	\label{fig:chessboard}
+\end{figure}"
+CMD-0078,bab2.tex,718,718,parencite,OpenCV2024a,AC-0076,"Karena ukuran fisik kotak papan catur diketahui, algoritma dapat membandingkan koordinat titik sudut pada citra 2D dengan koordinat dunia 3D yang sebenarnya \parencite{OpenCV2024a}.","Algoritma kalibrasi membutuhkan serangkaian gambar papan catur yang diambil dari berbagai sudut orientasi dan jarak. Karena ukuran fisik kotak papan catur diketahui, algoritma dapat membandingkan koordinat titik sudut pada citra 2D dengan koordinat dunia 3D yang sebenarnya \parencite{OpenCV2024a}. Dari perbandingan ini, parameter intrinsik (fokus, pusat optik) dan koefisien distorsi dapat dihitung untuk memetakan dunia 3D ke bidang citra secara akurat \parencite{OpenCV2024b}."
+CMD-0079,bab2.tex,718,718,parencite,OpenCV2024b,AC-0077,"Dari perbandingan ini, parameter intrinsik (fokus, pusat optik) dan koefisien distorsi dapat dihitung untuk memetakan dunia 3D ke bidang citra secara akurat \parencite{OpenCV2024b}.","Algoritma kalibrasi membutuhkan serangkaian gambar papan catur yang diambil dari berbagai sudut orientasi dan jarak. Karena ukuran fisik kotak papan catur diketahui, algoritma dapat membandingkan koordinat titik sudut pada citra 2D dengan koordinat dunia 3D yang sebenarnya \parencite{OpenCV2024a}. Dari perbandingan ini, parameter intrinsik (fokus, pusat optik) dan koefisien distorsi dapat dihitung untuk memetakan dunia 3D ke bidang citra secara akurat \parencite{OpenCV2024b}."
+CMD-0080,bab2.tex,721,721,parencite,Mathworks2012,AC-0078,"subsubsection{\textit{Mean Reprojection Error} (MRE)}
+\textit{Reprojection error} adalah parameter kuantitatif untuk mengukur seberapa presisi parameter kalibrasi yang dihasilkan \parencite{Mathworks2012}.","\subsubsection{\textit{Mean Reprojection Error} (MRE)}
+\textit{Reprojection error} adalah parameter kuantitatif untuk mengukur seberapa presisi parameter kalibrasi yang dihasilkan \parencite{Mathworks2012}. Nilai ini merepresentasikan jarak Euclidean antara titik fitur yang dideteksi pada citra kalibrasi dengan titik dunia yang diproyeksikan kembali ke bidang citra menggunakan parameter kamera hasil kalibrasi \parencite{Mathworks2012b}."
+CMD-0081,bab2.tex,721,721,parencite,Mathworks2012b,AC-0079,Nilai ini merepresentasikan jarak Euclidean antara titik fitur yang dideteksi pada citra kalibrasi dengan titik dunia yang diproyeksikan kembali ke bidang citra menggunakan parameter kamera hasil kalibrasi \parencite{Mathworks2012b}.,"\subsubsection{\textit{Mean Reprojection Error} (MRE)}
+\textit{Reprojection error} adalah parameter kuantitatif untuk mengukur seberapa presisi parameter kalibrasi yang dihasilkan \parencite{Mathworks2012}. Nilai ini merepresentasikan jarak Euclidean antara titik fitur yang dideteksi pada citra kalibrasi dengan titik dunia yang diproyeksikan kembali ke bidang citra menggunakan parameter kamera hasil kalibrasi \parencite{Mathworks2012b}."
+CMD-0082,bab2.tex,756,756,parencite,epon2024,AC-0080,Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}.,"\section{ArUco \textit{Marker}}
+ArUco \textit{marker} adalah penanda visual berbentuk persegi dengan pola biner unik yang digunakan untuk estimasi pose objek secara presisi menggunakan kamera monokular. Marker ini terdiri dari batas hitam tebal dan matriks biner internal yang berfungsi sebagai ID pengenal. Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}. Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}. Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks. Kamera dipasang untuk memantau area operasional, sementara \textit{marker} diletakkan pada robot (atau sebaliknya, \textit{marker} di lingkungan dan kamera di robot). Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}. Tingkat akurasi ini dicapai melalui serangkaian algoritma pemrosesan citra digital yang secara spesifik mendeteksi empat titik sudut marker untuk mengestimasi \textit{pose} objek di ruang 3D. Secara rinci, citra yang ditangkap oleh kamera akan melalui tahap segmentasi dengan \textit{adaptive thresholding} dan ekstraksi kontur untuk menemukan bentuk persegi panjang dari \textit{marker} tersebut. Setelah area \textit{marker} direpresentasikan dalam bentuk biner, sistem akan mengekstraksi kode di dalamnya dan mencocokkannya dengan \textit{dictionary} identitas untuk memastikan kecocokan ID robot. Posisi dari keempat sudut \textit{marker} kemudian dikalkulasi secara presisi menggunakan metode regresi linear pada piksel-piksel di sepanjang tepi \textit{marker}. Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}."
+CMD-0083,bab2.tex,756,756,parencite,Kim2024,AC-0081,"Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}.","\section{ArUco \textit{Marker}}
+ArUco \textit{marker} adalah penanda visual berbentuk persegi dengan pola biner unik yang digunakan untuk estimasi pose objek secara presisi menggunakan kamera monokular. Marker ini terdiri dari batas hitam tebal dan matriks biner internal yang berfungsi sebagai ID pengenal. Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}. Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}. Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks. Kamera dipasang untuk memantau area operasional, sementara \textit{marker} diletakkan pada robot (atau sebaliknya, \textit{marker} di lingkungan dan kamera di robot). Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}. Tingkat akurasi ini dicapai melalui serangkaian algoritma pemrosesan citra digital yang secara spesifik mendeteksi empat titik sudut marker untuk mengestimasi \textit{pose} objek di ruang 3D. Secara rinci, citra yang ditangkap oleh kamera akan melalui tahap segmentasi dengan \textit{adaptive thresholding} dan ekstraksi kontur untuk menemukan bentuk persegi panjang dari \textit{marker} tersebut. Setelah area \textit{marker} direpresentasikan dalam bentuk biner, sistem akan mengekstraksi kode di dalamnya dan mencocokkannya dengan \textit{dictionary} identitas untuk memastikan kecocokan ID robot. Posisi dari keempat sudut \textit{marker} kemudian dikalkulasi secara presisi menggunakan metode regresi linear pada piksel-piksel di sepanjang tepi \textit{marker}. Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}."
+CMD-0084,bab2.tex,760,760,parencite,GarridoJurado2014,AC-0082,"Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks.","\section{ArUco \textit{Marker}}
+ArUco \textit{marker} adalah penanda visual berbentuk persegi dengan pola biner unik yang digunakan untuk estimasi pose objek secara presisi menggunakan kamera monokular. Marker ini terdiri dari batas hitam tebal dan matriks biner internal yang berfungsi sebagai ID pengenal. Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}. Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}. Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks. Kamera dipasang untuk memantau area operasional, sementara \textit{marker} diletakkan pada robot (atau sebaliknya, \textit{marker} di lingkungan dan kamera di robot). Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}. Tingkat akurasi ini dicapai melalui serangkaian algoritma pemrosesan citra digital yang secara spesifik mendeteksi empat titik sudut marker untuk mengestimasi \textit{pose} objek di ruang 3D. Secara rinci, citra yang ditangkap oleh kamera akan melalui tahap segmentasi dengan \textit{adaptive thresholding} dan ekstraksi kontur untuk menemukan bentuk persegi panjang dari \textit{marker} tersebut. Setelah area \textit{marker} direpresentasikan dalam bentuk biner, sistem akan mengekstraksi kode di dalamnya dan mencocokkannya dengan \textit{dictionary} identitas untuk memastikan kecocokan ID robot. Posisi dari keempat sudut \textit{marker} kemudian dikalkulasi secara presisi menggunakan metode regresi linear pada piksel-piksel di sepanjang tepi \textit{marker}. Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}."
+CMD-0085,bab2.tex,763,763,parencite,Wiech2019,AC-0083,"Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}.","\section{ArUco \textit{Marker}}
+ArUco \textit{marker} adalah penanda visual berbentuk persegi dengan pola biner unik yang digunakan untuk estimasi pose objek secara presisi menggunakan kamera monokular. Marker ini terdiri dari batas hitam tebal dan matriks biner internal yang berfungsi sebagai ID pengenal. Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}. Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}. Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks. Kamera dipasang untuk memantau area operasional, sementara \textit{marker} diletakkan pada robot (atau sebaliknya, \textit{marker} di lingkungan dan kamera di robot). Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}. Tingkat akurasi ini dicapai melalui serangkaian algoritma pemrosesan citra digital yang secara spesifik mendeteksi empat titik sudut marker untuk mengestimasi \textit{pose} objek di ruang 3D. Secara rinci, citra yang ditangkap oleh kamera akan melalui tahap segmentasi dengan \textit{adaptive thresholding} dan ekstraksi kontur untuk menemukan bentuk persegi panjang dari \textit{marker} tersebut. Setelah area \textit{marker} direpresentasikan dalam bentuk biner, sistem akan mengekstraksi kode di dalamnya dan mencocokkannya dengan \textit{dictionary} identitas untuk memastikan kecocokan ID robot. Posisi dari keempat sudut \textit{marker} kemudian dikalkulasi secara presisi menggunakan metode regresi linear pada piksel-piksel di sepanjang tepi \textit{marker}. Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}."
+CMD-0086,bab2.tex,763,763,parencite,Wiech2019,AC-0084,"Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}.","\section{ArUco \textit{Marker}}
+ArUco \textit{marker} adalah penanda visual berbentuk persegi dengan pola biner unik yang digunakan untuk estimasi pose objek secara presisi menggunakan kamera monokular. Marker ini terdiri dari batas hitam tebal dan matriks biner internal yang berfungsi sebagai ID pengenal. Keunggulan utama ArUco dibandingkan fitur alami adalah kemampuannya untuk dideteksi dengan kecepatan tinggi dan tingkat \textit{error} yang rendah dalam berbagai kondisi pencahayaan \parencite{epon2024}. Dalam sistem navigasi robot, kamera yang telah dikalibrasi dapat memperkirakan posisi dan orientasi marker terhadap pusat kamera dengan memecahkan masalah \textit{Perspective-n-Point} (PnP) berdasarkan korespondensi antara titik sudut marker di dunia 3D dan proyeksinya pada bidang citra 2D \parencite{Kim2024}. Contoh penampilan visual ArUco \textit{marker} ditunjukkan pada Gambar \ref{fig:contoh_aruco}, di mana batas hitam tebal berfungsi sebagai deteksi kontur dan matriks biner internal berfungsi sebagai pengkode ID unik.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\textwidth]{images/contoh_aruco.png}
+	\caption{Contoh ArUco \textit{marker} \parencite{GarridoJurado2014}}
+	\label{fig:contoh_aruco}
+\end{figure}
+Pada sistem parkir otomatis, ArUco \textit{marker} berfungsi sebagai referensi posisi absolut untuk menggantikan peran sistem navigasi global seperti GPS yang kompleks. Kamera dipasang untuk memantau area operasional, sementara \textit{marker} diletakkan pada robot (atau sebaliknya, \textit{marker} di lingkungan dan kamera di robot). Penggunaan \textit{fiducial marker} tunggal mampu memberikan estimasi posisi dengan kesalahan rata-rata di bawah 5 cm dan orientasi di bawah $1,5^{\circ}$ pada jarak dekat \parencite{Wiech2019}. Tingkat akurasi ini dicapai melalui serangkaian algoritma pemrosesan citra digital yang secara spesifik mendeteksi empat titik sudut marker untuk mengestimasi \textit{pose} objek di ruang 3D. Secara rinci, citra yang ditangkap oleh kamera akan melalui tahap segmentasi dengan \textit{adaptive thresholding} dan ekstraksi kontur untuk menemukan bentuk persegi panjang dari \textit{marker} tersebut. Setelah area \textit{marker} direpresentasikan dalam bentuk biner, sistem akan mengekstraksi kode di dalamnya dan mencocokkannya dengan \textit{dictionary} identitas untuk memastikan kecocokan ID robot. Posisi dari keempat sudut \textit{marker} kemudian dikalkulasi secara presisi menggunakan metode regresi linear pada piksel-piksel di sepanjang tepi \textit{marker}. Berdasarkan koordinat piksel dari keempat sudut tersebut, algoritma estimasi pose diaplikasikan untuk menghitung matriks transformasi koordinat fisik dan orientasi robot secara akurat \parencite{Wiech2019}."
+CMD-0087,bab2.tex,766,766,parencite,DeCarvalho2025,AC-0085,"Metrik tersebut memberikan deskripsi terpisah mengenai galat akhir, perubahan gerak, serta geometri lintasan; metrik-metrik itu tidak secara mandiri membuktikan keselamatan atau validasi fisik pada lingkungan industri \parencite{DeCarvalho2025}.","Untuk mengevaluasi respons sistem \textit{point stabilization control}, digunakan metrik yang mencakup akurasi pose akhir dan beberapa indikator kualitas manuver. Metrik tersebut memberikan deskripsi terpisah mengenai galat akhir, perubahan gerak, serta geometri lintasan; metrik-metrik itu tidak secara mandiri membuktikan keselamatan atau validasi fisik pada lingkungan industri \parencite{DeCarvalho2025}."
+CMD-0088,bab2.tex,769,769,parencite,Mehallel2024,AC-0086,"Akurasi diukur berdasarkan kemampuan sistem dalam meminimalkan selisih antara kondisi aktual robot saat berhenti total ($v \rightarrow 0$) dengan titik target $(x_{d}, y_{d}, \theta_{d})$ \parencite{Mehallel2024}.","Parameter ini menjadi indikator utama keberhasilan proses parkir atau \textit{docking}. Akurasi diukur berdasarkan kemampuan sistem dalam meminimalkan selisih antara kondisi aktual robot saat berhenti total ($v \rightarrow 0$) dengan titik target $(x_{d}, y_{d}, \theta_{d})$ \parencite{Mehallel2024}."
+CMD-0089,bab2.tex,860,860,parencite,Ibrahim2025,AC-0087,"Oleh karena itu, nilai
+percepatan maksimum yang lebih rendah menunjukkan perubahan kecepatan yang
+lebih halus \parencite{Ibrahim2025}.
+\begin{equation}
+	a_k = \frac{v_k-v_{k-1}}{\Delta t}
+	\label{eq:acceleration}
+\end{equation}
+Nilai percepatan maksimum selama manuver dihitung menggunakan:
+\begin{equation}
+	a_{\max} = \max_k |a_k|
+	\label{eq:max_acceleration}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $a_k$ adalah percepatan robot pada langkah waktu ke-$k$ dalam satuan $\mathrm{m/s^2}$.
+	\item $a_{\max}$ adalah nilai absolut percepatan maksimum selama manuver.
+	\item $v_k$ adalah kecepatan robot pada langkah waktu ke-$k$.
+	\item $v_{k-1}$ adalah kecepatan robot pada langkah waktu sebelumnya.
+	\item $\Delta t$ adalah selang waktu antar sampel pengukuran.
+	\item $k$ adalah indeks waktu diskrit pada data simulasi atau eksperimen.
+\end{enumerate}","Percepatan maksimum digunakan untuk mengevaluasi kualitas perubahan
+kecepatan robot selama melakukan manuver parkir. Parameter ini
+merepresentasikan laju perubahan kecepatan terhadap waktu. Nilai
+percepatan yang besar menunjukkan perubahan kecepatan yang lebih agresif
+dan berpotensi menimbulkan hentakan atau slip roda. Oleh karena itu, nilai
+percepatan maksimum yang lebih rendah menunjukkan perubahan kecepatan yang
+lebih halus \parencite{Ibrahim2025}.
+\begin{equation}
+	a_k = \frac{v_k-v_{k-1}}{\Delta t}
+	\label{eq:acceleration}
+\end{equation}
+Nilai percepatan maksimum selama manuver dihitung menggunakan:
+\begin{equation}
+	a_{\max} = \max_k |a_k|
+	\label{eq:max_acceleration}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $a_k$ adalah percepatan robot pada langkah waktu ke-$k$ dalam satuan $\mathrm{m/s^2}$.
+	\item $a_{\max}$ adalah nilai absolut percepatan maksimum selama manuver.
+	\item $v_k$ adalah kecepatan robot pada langkah waktu ke-$k$.
+	\item $v_{k-1}$ adalah kecepatan robot pada langkah waktu sebelumnya.
+	\item $\Delta t$ adalah selang waktu antar sampel pengukuran.
+	\item $k$ adalah indeks waktu diskrit pada data simulasi atau eksperimen.
+\end{enumerate}"
+CMD-0090,bab2.tex,887,887,parencite,Galeli2025,AC-0088,"Parameter ini didapatkan dari perhitungan dengan
+Persamaan \ref{eq:path_ratio}.
+\begin{equation}
+	R_L = \frac{S_{ideal}}{S_{act}}
+	\label{eq:path_ratio}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $R_L$ adalah rasio efisiensi lintasan tanpa satuan yang
+	dinyatakan dalam bentuk desimal.
+	\item $S_{act}$ adalah panjang lintasan aktual yang ditempuh robot selama bergerak menuju target.
+	\item $S_{ideal}$ adalah panjang lintasan ideal, yaitu jarak garis lurus antara posisi awal robot dan posisi target.
+\end{enumerate}","Efisiensi manuver diukur menggunakan rasio antara jarak Euclidean
+terpendek dan total jarak tempuh aktual robot. Meskipun CLMR memiliki
+batasan nonholonomik yang mencegah gerakan lurus sempurna ke samping,
+nilai $R_{L}$ yang mendekati 1 menunjukkan bahwa panjang lintasan aktual
+semakin mendekati panjang lintasan ideal sehingga manuver semakin efisien
+dan tidak menghasilkan gerakan tambahan yang tidak perlu
+\parencite{Galeli2025}. Parameter ini didapatkan dari perhitungan dengan
+Persamaan \ref{eq:path_ratio}.
+\begin{equation}
+	R_L = \frac{S_{ideal}}{S_{act}}
+	\label{eq:path_ratio}
+\end{equation}
+di mana:
+\begin{enumerate}[itemsep=0pt,label=\alph*.]
+	\item $R_L$ adalah rasio efisiensi lintasan tanpa satuan yang
+	dinyatakan dalam bentuk desimal.
+	\item $S_{act}$ adalah panjang lintasan aktual yang ditempuh robot selama bergerak menuju target.
+	\item $S_{ideal}$ adalah panjang lintasan ideal, yaitu jarak garis lurus antara posisi awal robot dan posisi target.
+\end{enumerate}"
+CMD-0091,bab2.tex,902,902,parencite,Hung2024,AC-0089,Metode ini digunakan secara luas untuk mengevaluasi ketahanan (\textit{robustness}) algoritma kontrol terhadap variasi kondisi awal \parencite{Neeharika2025}.,"Metode Monte Carlo adalah teknik komputasi yang menggunakan pengambilan sampel acak berulang untuk memperoleh hasil numerik dari sistem deterministik yang memiliki ketidakpastian input \parencite{Hung2024}. Metode ini digunakan secara luas untuk mengevaluasi ketahanan (\textit{robustness}) algoritma kontrol terhadap variasi kondisi awal \parencite{Neeharika2025}. Prinsip dasar metode ini adalah melakukan simulasi sebanyak $N$ kali iterasi, di mana pada setiap iterasi, posisi awal robot ($x_{0}, y_{0}, \theta_{0}$) dibangkitkan secara acak. Tingkat keberhasilan (\textit{Success Rate}) dihitung menggunakan Persamaan \ref{eq:monte_carlo}.
+\begin{equation}
+	P(Success) = \frac{1}{N} \sum_{i=1}^{N} \mathbb{I}(x_{0}^{(i)})
+	\label{eq:monte_carlo}
+\end{equation}
+di mana $N$ adalah jumlah total percobaan atau simulasi yang dilakukan, $x_{0}^{(i)}$ menyatakan kondisi awal robot pada percobaan ke-$i$, dan $\mathbb{I}(\cdot)$ adalah fungsi indikator yang bernilai $1$ jika robot berhasil konvergen ke target dan bernilai $0$ jika robot gagal mencapai target."
+CMD-0092,bab2.tex,902,902,parencite,Neeharika2025,AC-0090,"Prinsip dasar metode ini adalah melakukan simulasi sebanyak $N$ kali iterasi, di mana pada setiap iterasi, posisi awal robot ($x_{0}, y_{0}, \theta_{0}$) dibangkitkan secara acak.","Metode Monte Carlo adalah teknik komputasi yang menggunakan pengambilan sampel acak berulang untuk memperoleh hasil numerik dari sistem deterministik yang memiliki ketidakpastian input \parencite{Hung2024}. Metode ini digunakan secara luas untuk mengevaluasi ketahanan (\textit{robustness}) algoritma kontrol terhadap variasi kondisi awal \parencite{Neeharika2025}. Prinsip dasar metode ini adalah melakukan simulasi sebanyak $N$ kali iterasi, di mana pada setiap iterasi, posisi awal robot ($x_{0}, y_{0}, \theta_{0}$) dibangkitkan secara acak. Tingkat keberhasilan (\textit{Success Rate}) dihitung menggunakan Persamaan \ref{eq:monte_carlo}.
+\begin{equation}
+	P(Success) = \frac{1}{N} \sum_{i=1}^{N} \mathbb{I}(x_{0}^{(i)})
+	\label{eq:monte_carlo}
+\end{equation}
+di mana $N$ adalah jumlah total percobaan atau simulasi yang dilakukan, $x_{0}^{(i)}$ menyatakan kondisi awal robot pada percobaan ke-$i$, dan $\mathbb{I}(\cdot)$ adalah fungsi indikator yang bernilai $1$ jika robot berhasil konvergen ke target dan bernilai $0$ jika robot gagal mencapai target."

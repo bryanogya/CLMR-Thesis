@@ -1,0 +1,32 @@
+{
+  "status": "W9_1C2_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w9c",
+  "active_bibliography": "Template_Skripsi/new_ref.bib",
+  "bibliography_entries_modified": 14,
+  "citation_keys_removed": 0,
+  "uncited_entries_removed": 0,
+  "full_text_reconciliation": {
+    "He2017": "FULL_TEXT_INSPECTED_MISMATCH",
+    "Li2024": "FULL_TEXT_INSPECTED_QUALIFIED",
+    "Chenn2024": "FULL_TEXT_INSPECTED_QUALIFIED",
+    "Wiech2019": "FULL_TEXT_INSPECTED_MIXED",
+    "Tang2025": "ABSTRACT_QUANTITATIVE_ONLY",
+    "Wu2025": "ABSTRACT_OR_EXCERPT_ONLY",
+    "Hassani2020": "ABSTRACT_OR_EXCERPT_ONLY"
+  },
+  "csv_files_validated": 6,
+  "json_files_validated": 1,
+  "bibtex_static_validation": "PASS",
+  "citation_key_validation": "PASS",
+  "doi_validation": "PASS_FOR_CORRECTED_DOIS",
+  "protected_file_hash_check": "PASS",
+  "git_diff_check": "PASS",
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_physical_tests": 0,
+  "new_statistical_tests": 0,
+  "camera_recalibrations": 0,
+  "automatic_latex_compilations": 0,
+  "pending_manuscript_corrections": 9,
+  "next_phase": "W9.1C.3"
+}

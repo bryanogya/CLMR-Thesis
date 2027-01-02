@@ -1,0 +1,5 @@
+id,file,equation_or_topic,action,reason,status
+EQ-001,mainmatter/bab2.tex,MRE and RMSE,No change,Canonical global pointwise definitions from W8C.2E.2 are preserved,VERIFIED_NO_CHANGE
+EQ-002,mainmatter/bab2.tex,DLM and BSC equations,No change,No new mathematical inconsistency established in this phase,VERIFIED_NO_CHANGE
+EQ-003,mainmatter/bab3.tex,Lyapunov/LaSalle prose,Scope correction only,The proof conclusion required explicit ideal-model and invariance assumptions,APPLIED
+EQ-004,mainmatter/bab2.tex,Ackermann and path ratio,No change,Verified formulations and thesis-aligned ratio are preserved,VERIFIED_NO_CHANGE

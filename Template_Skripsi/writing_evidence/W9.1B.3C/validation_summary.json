@@ -1,0 +1,71 @@
+{
+  "status": "W9_1B3C_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "prior_batches": 6,
+  "raw_findings": 60,
+  "raw_severity_counts": {
+    "HIGH": 20,
+    "MEDIUM": 33,
+    "INFO": 5,
+    "HIGH_PRIORITY_CHECK": 1,
+    "LOW": 1
+  },
+  "consolidated_actions": 27,
+  "action_priority_counts": {
+    "P0": 8,
+    "P1": 14,
+    "P2": 5
+  },
+  "mappings": 99,
+  "unique_cited_sources": 67,
+  "mapping_status_counts": {
+    "PARTIAL": 9,
+    "SCOPE_DECISION": 1,
+    "QUALIFIED": 39,
+    "UNVERIFIED": 4,
+    "SUPPORTED": 8,
+    "MISMATCH": 11,
+    "UNVERIFIED_DETAIL": 3,
+    "UNVERIFIED_FIGURE": 5,
+    "NEEDS_QUALIFICATION": 3,
+    "PARTIAL_ABSTRACT": 11,
+    "ABSTRACT_METHOD_ONLY": 4,
+    "ABSTRACT_QUANTITATIVE_ONLY": 1
+  },
+  "source_access_counts": {
+    "RELEVANT_FULL_TEXT_SECTIONS": 38,
+    "ABSTRACT_OR_EXCERPT_ONLY": 13,
+    "OFFICIAL_DOCUMENTATION": 6,
+    "RELEVANT_SECTIONS_SOURCE_TYPE_NOT_UNIFORM": 9,
+    "RELEVANT_FULL_TEXT_SECTIONS;RELEVANT_SECTIONS_SOURCE_TYPE_NOT_UNIFORM": 1
+  },
+  "open_cited_source_access": 13,
+  "deferred_uncited_access": 5,
+  "historical_records": 16,
+  "priority_records": 28,
+  "ambiguous_records": 6,
+  "figure_items": 9,
+  "metadata_provenance_rows": 44,
+  "metadata_unique_keys": 36,
+  "equation_items": 43,
+  "quantitative_items": 33,
+  "project_checklist_items": 20,
+  "protected_files_checked": 70,
+  "protected_hashes_unchanged": true,
+  "git_diff_check": "NOT_AVAILABLE_NO_REPOSITORY",
+  "new_web_searches": 0,
+  "new_scientific_verifications": 0,
+  "forbidden_executions": {
+    "simulation": 0,
+    "PyBullet": 0,
+    "physical_camera": 0,
+    "calibration": 0,
+    "homography_recalculation": 0,
+    "new_statistics": 0,
+    "latex_compile": 0,
+    "production_code_edits": 0,
+    "manuscript_edits": 0,
+    "bibliography_edits": 0,
+    "historical_evidence_edits": 0
+  },
+  "input_zip_sha256": "ffd772d6a6019010fc6edeeea5e59a4cc58dc44d0f1106e8fa44d1127acb9a19"
+}

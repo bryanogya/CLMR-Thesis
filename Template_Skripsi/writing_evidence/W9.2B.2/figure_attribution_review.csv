@@ -1,0 +1,8 @@
+figure_id,citation_key,source_provenance_status,visual_match_status,license_permission_status,technical_attribution_assessment,severity,recommendation
+F001,JetsonHacks2018,source page located in W9.1B.3C,not independently compared in this phase,not verified,citation identifies external basis but does not establish image rights,MEDIUM,retain and obtain visual/license confirmation before final submission
+F002,Ma2019,publication locator recorded in W9.1B.3C,not independently compared in this phase,not verified,Ackermann attribution is present but exact figure identity remains unconfirmed,MEDIUM,retain and verify figure number and permission
+F003,Gu2017,publication locator recorded in W9.1B.3C,not independently compared in this phase,not verified,bicycle-model attribution is present but exact figure identity remains unconfirmed,MEDIUM,retain and verify figure number and permission
+F011,calibio2026,official pattern-generator candidate recorded,local asset exists but generator provenance not inspected,terms not verified,caption citation may identify pattern source but not exact generated-file terms,MEDIUM,retain and document generator version/terms
+F012,GarridoJurado2014,article candidate recorded in W9.1B.3C,local asset not compared with source,not verified,ArUco citation is relevant to marker theory but image attribution is unresolved,MEDIUM,retain and compare or confirm independent authorship
+F015,,no ownership evidence located,not applicable,not applicable,raster ownership cannot be inferred from absence of citation,MEDIUM,request user confirmation or source record
+F018,,no ownership evidence located,not applicable,not applicable,raster ownership cannot be inferred from absence of citation,MEDIUM,request user confirmation or source record

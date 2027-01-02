@@ -1,0 +1,5 @@
+figure_id,restored_asset,restored_width,restored_caption,restored_attribution,label_preserved,scientific_narrative_preserved,status
+F005,images/lyapunov_graph.png,0.45\textwidth,"Ilustrasi bentuk umum fungsi Lyapunov","Hilhorst2015",YES,"positive-definite example and non-global limitation retained",APPLIED
+F006,images/asymptotic.eps,0.45\textwidth,"Ilustrasi stabilitas asimtotik","Azizi2021",YES,"conceptual/domain-qualified interpretation retained",APPLIED
+F008,images/rad-dist.png,0.7\textwidth,"Ilustrasi distorsi radial","Shipitko2018",YES,"normalized-coordinate Brown-Conrady explanation retained",APPLIED
+F009,images/tang-dist.png,0.6\textwidth,"Ilustrasi penyebab mekanis terjadinya distorsi tangensial","Shipitko2018",YES,"non-orthogonality qualification retained",APPLIED

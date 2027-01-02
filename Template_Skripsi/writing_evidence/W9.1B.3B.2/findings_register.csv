@@ -1,0 +1,11 @@
+﻿finding_id,severity,scope,finding,action
+DLM-01,HIGH,MAP-0062;MAP-0063;EQ-06,Vdot <= 0 alone is insufficient for AS.,Add invariance proof and precise domain; no automatic convergence.
+DLM-02,HIGH,MAP-0060;EQ-07,Polar convergence and Cartesian stability are distinct; singular coordinate map.,Cite Han Remark 1; avoid claiming Cartesian GAS.
+DLM-03,HIGH,EQ-04;EQ-05,Conditional sign convention sensitivity: negative k_beta consistent only with specified beta convention for given law.,Inspect actual Bab II/III and production definitions together; no confirmed defect in current project.
+DLM-04,HIGH,EQ-08;EQ-09,Independent angular velocity violates bounded CLMR steering at some states.,Verify desired versus applied v/omega; keep nominal theorem separate from implementation.
+DLM-05,HIGH,MAP-0061,Exact pose under disturbance is not justified by tracking paper.,Limit to measured accuracy or separate robust theorem.
+DLM-06,MEDIUM,MAP-0048;MAP-0049;MAP-0050,Citation extractor associates citations with neighboring sentences.,"Review bab2 line 166; use corrected scope ledger, do not overwrite history."
+DLM-07,MEDIUM,MAP-0055;MAP-0057;MAP-0058,Weak vs strict conditions and class-K bounds need qualification.,Use Khalil/Sontag; no speed inference from general AS.
+DLM-08,MEDIUM,MAP-0053;MAP-0059,"Two figure content matches plausible, exact attribution unverified.","Compare actual images with Hilhorst Fig 2.1 and Azizi Fig 2(b), trace original."
+DLM-09,MEDIUM,MAP-0056;MAP-0055,Potential DOI mismatches for Moorthy and Sontag.,Review proposal only: root DOI Moorthy; second-edition DOI Sontag.
+DLM-10,INFO,EQ-04,Found foundational Aicardi 1995 unicycle polar control; not in bibliography snapshot.,"Propose citation addition in authorized phase, after matching actual notation."

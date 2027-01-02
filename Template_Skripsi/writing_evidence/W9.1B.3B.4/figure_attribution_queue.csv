@@ -1,0 +1,5 @@
+﻿key,figure,asset,candidate,status,action
+Shipitko2018,fig:rad-dist,images/rad-dist.png,Author-linked thesis record,UNVERIFIED,"Obtain thesis full PDF, exact figure and original attribution/rights."
+Shipitko2018,fig:tang-dist,images/tang-dist.png,Author-linked thesis record,UNVERIFIED,"Obtain thesis full PDF, exact figure and original attribution/rights."
+calibio2026,fig:chessboard,images/chessboard.pdf,Official pattern generator,UNVERIFIED_LOCAL_ASSET,"Check output settings, print at measured size and attribution terms."
+GarridoJurado2014,fig:contoh_aruco,images/contoh_aruco.png,Article marker illustration candidate,UNVERIFIED_LOCAL_ASSET,"Compare actual image, figure number, original rights; use own generated example if appropriate."

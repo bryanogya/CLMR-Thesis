@@ -1,0 +1,26 @@
+{
+  "status": "W9_1B3B1_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "date": "2027-01-02",
+  "phase": "B3B thematic batch 1: CLMR kinematics and Ackermann",
+  "mappings_reviewed": 11,
+  "unique_sources_reviewed": 11,
+  "alignment_counts": {
+    "PARTIALLY_SUPPORTED": 3,
+    "NOT_APPLICABLE": 1,
+    "SUPPORTED_WITH_QUALIFICATION": 3,
+    "UNVERIFIED_INSUFFICIENT_ACCESS": 3,
+    "DIRECTLY_SUPPORTED": 1
+  },
+  "equation_labels_reviewed": 5,
+  "exact_equation_bodies_visible": 3,
+  "figure_attribution_pending": 3,
+  "inputs_sha256": {
+    "W9.1B.2R.zip": "ffd772d6a6019010fc6edeeea5e59a4cc58dc44d0f1106e8fa44d1127acb9a19",
+    "W9.1B.3A.zip": "e80d1c182719506a73c0880543c3939872b8e99530cbf33d8043fb61f25faa37"
+  },
+  "csv_validation": "PASS",
+  "protected_integrity": "Input ZIP hashes unchanged; local repository not mounted; manuscript/bib/code not modified",
+  "git_diff_check": "NOT_APPLICABLE",
+  "simulation_execution": 0,
+  "latex_compile": 0
+}

@@ -1,0 +1,10 @@
+id,chapter,file,location,issue,correction,status,source_basis
+MC-001,I,mainmatter/bab1.tex,background literature review,Unverified quantitative Wu2025 convergence figures were presented too specifically,"Removed exact figures and retained qualified methodological context",APPLIED,W9.1B.3B backlog C14 and W9.1B.3E
+MC-002,I,mainmatter/bab1.tex,localization motivation,Unverified He2017 GPS error figures were generalized,"Removed exact error values and qualified the source-specific context",APPLIED,W9.1B.3B backlog C15
+MC-003,II,mainmatter/bab2.tex,literature review table and prose,Unverified numerical claims for Wu2025 Li2024 Hassani2020 Chenn2024 Wiech2019,"Removed exact values or marked them as requiring full-text verification",APPLIED,W9.1B.3B backlog C13 C14 C16 C21
+MC-004,II,mainmatter/bab2.tex,related work synthesis,Numeric Tang2025 and Chenn2024 comparisons exceeded verified evidence,"Retained only qualified general findings",APPLIED,W9.1B.3B backlog C21
+MC-005,II,mainmatter/bab2.tex,ArUco Marker,Accuracy and pipeline details were not fully verified,"Removed unsupported accuracy generalization and limited the claim to methodological relevance",APPLIED,W9.1B.3B backlog C16 C19
+MC-006,III,mainmatter/bab3.tex,hardware and localization method,Marker center was described as if a validated rear-axle transform existed,"Changed wording to require measured rigid-body transformation and record implementation limitation",APPLIED,W9.1B.3D D-002 and W9.1B.3E
+MC-007,II,mainmatter/bab2.tex,nonlinear control motivation,PID inadequacy was stated universally,"Qualified the statement by model domain design and tested criteria",APPLIED,W9.1B.3D P0-2
+MC-008,II,mainmatter/bab2.tex,stability literature synthesis,Stability claims were too broad across implementations,"Limited claims to cited model assumptions and distinguished sampled saturated hybrid CLMR",APPLIED,W9.1B.3D P0-3
+MC-009,III,mainmatter/bab3.tex,Lyapunov analysis,LaSalle conclusion was stated without explicit assumption scope,"Restricted conclusion to ideal continuous-time model and stated domain invariance limitation",APPLIED,W9.1B.3D P0-3

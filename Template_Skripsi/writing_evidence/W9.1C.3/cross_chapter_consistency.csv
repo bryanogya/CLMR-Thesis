@@ -1,0 +1,7 @@
+"topic","bab1_status","bab2_status","bab3_status","status","notes"
+"Physical localization","ArUco primary source; no odometry","Marker pose requires measured transform","Tracker limitation and planned validation stated","ALREADY_CONSISTENT","Marker-to-rear-axle transform remains unvalidated"
+"Simulation versus physical validation","Simulation and planned experiment distinguished","No physical accuracy claim","Simulator state separated from planned ArUco feedback","ALREADY_CONSISTENT","Physical validation remains pending"
+"Lyapunov stability","Ideal assumptions stated","DLM/BSC scope qualified","LaSalle domain and implementation boundary stated","ALREADY_CONSISTENT","No global saturated-hybrid claim"
+"Camera model","Localization motivation","Brown-Conrady and extrinsics corrected","Calibration procedure retained","APPLIED","Coordinate conventions now explicit"
+"Maneuver metrics","Quality metrics named","Acceleration jerk and path ratio qualified","Evaluation procedure retained","APPLIED","No direct oscillation claim"
+"Controller comparison","DLM/BSC motivation","Pole and control assumptions preserved","Methodology and gains unchanged","ALREADY_CONSISTENT","Final gains remain frozen"

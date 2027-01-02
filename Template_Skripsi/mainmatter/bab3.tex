@@ -33,7 +33,7 @@ Penelitian dimulai pada September 2025 dan bertempat di Laboratorium Teknik Robo
 % Mulai Kode Flowchart
 \begin{figure}[H]
 	\centering
-	\begin{tikzpicture}[node distance=1.35cm]
+\begin{tikzpicture}[node distance=1.35cm]
 		
 		% Definisi Gaya (Style)
 		\tikzstyle{startstop} = [ellipse, minimum width=2.5cm, minimum height=0.8cm, text centered, draw=black, thick, font=\footnotesize]
@@ -85,7 +85,7 @@ Diagram alir prosedur penelitian pada Gambar \ref{fig:flowchart_penelitian} disu
 Tahap studi literatur dilakukan untuk membangun landasan teoritis yang kokoh bagi penelitian melalui pengkajian berbagai referensi ilmiah yang relevan. Fokus utama kajian meliputi analisis karakteristik \textit{bicycle kinematic model} pada mekanisme \textit{steering} Ackermann, prinsip  penentuan pose absolut menggunakan \textit{ArUco marker}, dan perancangan hukum kontrol nonlinear berbasis teori Lyapunov, yakni DLM, untuk penyelesaian masalah \textit{point stabilization}. Selain itu, tinjauan juga mencakup studi mengenai metode BSC yang akan digunakan sebagai metode pembanding kinerja sistem. Hasil pengkajian ini menjadi acuan dasar dalam penentuan spesifikasi komponen perangkat keras serta perumusan algoritma kontrol yang efektif untuk manuver parkir otomatis.
 
 \subsection{Perancangan Perangkat Keras}
-Perancangan perangkat keras dalam penelitian ini dilaksanakan melalui dua tahapan utama, yaitu pengembangan desain robot dan konfigurasi sistem sensor untuk keperluan lokalisasi. Pada tahap pertama, desain robot difokuskan pada rancang bangun CLMR yang mengadopsi mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang (\textit{rear-wheel drive}). Tahap selanjutnya pemasangan ArUco \textit{marker} yang diposisikan secara presisi relatif terhadap titik pusat as roda belakang untuk meminimalkan kesalahan geometri saat manuver.
+Perancangan perangkat keras dalam penelitian ini dilaksanakan melalui dua tahapan utama, yaitu pengembangan desain robot dan konfigurasi sistem sensor untuk keperluan lokalisasi. Pada tahap pertama, desain robot difokuskan pada rancang bangun CLMR yang mengadopsi mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang (\textit{rear-wheel drive}). Tahap selanjutnya mencakup pemasangan ArUco \textit{marker} pada bagian atas robot. Hubungan geometris antara marker dan titik pusat as roda belakang harus ditentukan melalui pengukuran serta transformasi rigid-body sebelum pose marker digunakan sebagai pose rear-axle untuk kendali.
 \subsubsection{Desain Robot}
 Tahap perancangan mekanikal bertujuan untuk membangun struktur fisik robot yang merepresentasikan karakteristik kinematika CLMR. Desain robot dirancang menggunakan \textit{software} Autodesk Inventor 2026 dengan mengintegrasikan mekanisme \textit{steering} Ackermann pada roda depan dan sistem penggerak roda belakang. Proses fabrikasi sasis utama direncanakan menggunakan metode \textit{laser cutting} pada material akrilik, sedangkan komponen mekanis kompleks seperti \textit{mounting} servo dan sistem kemudi direncanakan dicetak menggunakan 3D \textit{printing}.
 
@@ -224,7 +224,7 @@ Model diskrit ini digunakan dalam implementasi algoritma kontrol pada mikrokontr
 Sistem lokalisasi bertugas menyediakan data \textit{feedback} berupa posisi $(x, y)$ dan orientasi $(\theta)$ robot secara \textit{real-time}. Pada penelitian ini, informasi posisi dan orientasi robot diperoleh menggunakan sistem lokalisasi visual berbasis kamera global yang memantau pergerakan robot dari sudut pandang atas. Pendekatan ini memungkinkan pengukuran posisi absolut robot secara langsung terhadap kerangka koordinat lingkungan sehingga data posisi yang diperoleh dapat digunakan sebagai masukan bagi sistem kontrol.
 
 \subsubsection{Penempatan Kamera}
-Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tegak lurus pada ketinggian $H_{cam}$ untuk mencakup seluruh area manuver robot. Marker ArUco ditempatkan pada bagian atas robot dengan posisi relatif terhadap titik tengah poros roda belakang yang telah ditentukan. Pose marker kemudian dikonversikan ke pose titik acuan kendali melalui transformasi geometris; titik deteksi kamera tidak secara otomatis dianggap berimpit dengan titik tengah poros belakang. Ilustrasi konfigurasi ruang kerja dan penempatan kamera ini ditunjukkan pada Gambar \ref{fig:setup_3d_iso}.
+Sistem lokalisasi menggunakan kamera \textit{overhead} statis yang dipasang tegak lurus pada ketinggian $H_{cam}$ untuk mencakup seluruh area manuver robot. Marker ArUco ditempatkan pada bagian atas robot. Secara metodologis, pose titik deteksi marker harus dikonversikan ke pose titik acuan kendali melalui transformasi geometris yang terukur; titik deteksi kamera tidak otomatis dianggap berimpit dengan titik tengah poros belakang. Pada implementasi tracker yang diperiksa, pusat marker dipetakan ke koordinat arena dan belum menunjukkan transformasi marker-to-rear-axle yang tervalidasi. Pengaruh perbedaan ketinggian marker terhadap homografi planar juga belum diukur. Ilustrasi konfigurasi ruang kerja dan penempatan kamera ini ditunjukkan pada Gambar \ref{fig:setup_3d_iso}.
 \begin{figure}[H]
 	\centering
 	% Menambahkan resizebox untuk mengatur ukuran seluruh diagram
@@ -462,9 +462,9 @@ Dengan menurunkan variabel \textit{error} ($\rho,\alpha,\beta$) pada Persamaan \
 Persamaan \ref{eq:error_dynamics} menunjukkan hubungan antara input kontrol ($v, \omega$) dengan laju perubahan \textit{error} posisi. Dapat diperhatikan bahwa $\dot{\beta}$ bergantung pada kecepatan linear $v$, bukan $\omega$, yang merupakan koreksi penting dari asumsi awal.
 
 \subsubsection{Sintesis Hukum Kontrol}
-Tantangan utama dalam mengendalikan robot mobil (\textit{nonholonomic system}) adalah adanya kendala kinematik yang membatasi arah gerak robot. Robot tidak dapat bergerak secara langsung ke semua arah pada bidang dua dimensi, sehingga pengendalian posisi dan orientasi harus mempertimbangkan keterbatasan tersebut. Pendekatan kontrol linear sederhana pada koordinat Kartesian umumnya tidak mampu menjamin konvergensi robot menuju titik target secara stabil. Oleh karena itu, diperlukan pendekatan kontrol nonlinear berbasis analisis kestabilan Lyapunov untuk merancang hukum kontrol yang mampu menjamin konvergensi sistem menuju titik kesetimbangan.
+Tantangan utama dalam mengendalikan robot mobil (\textit{nonholonomic system}) adalah adanya kendala kinematik yang membatasi arah gerak robot. Robot tidak dapat bergerak secara langsung ke semua arah pada bidang dua dimensi, sehingga pengendalian posisi dan orientasi harus mempertimbangkan keterbatasan tersebut. Pendekatan kontrol linear sederhana pada koordinat Kartesian dapat kehilangan informasi penting mengenai struktur nonholonomik dan tidak dengan sendirinya menjamin konvergensi menuju titik target. Oleh karena itu, penelitian ini menggunakan pendekatan kontrol nonlinear berbasis analisis kestabilan Lyapunov dengan syarat dan domain yang dinyatakan secara eksplisit.
 
-Tujuan perancangan ini adalah menurunkan hukum kontrol $(v, \omega)$ yang menjamin \textit{error} posisi $(\rho, \alpha, \beta)$ konvergen menuju nol $(\rho \to 0, \alpha \to 0, \beta \to 0)$ seiring berjalannya waktu. Penurunan dilakukan melalui langkah-langkah berikut:
+	Tujuan perancangan ini adalah menurunkan hukum kontrol $(v, \omega)$ yang, pada model kontinu ideal dan asumsi analisis yang ditetapkan, mengarahkan \textit{error} posisi $(\rho, \alpha, \beta)$ menuju nol $(\rho \to 0, \alpha \to 0, \beta \to 0)$ seiring berjalannya waktu. Penurunan dilakukan melalui langkah-langkah berikut:
 \begin{enumerate}[label=\alph*., itemsep=0pt, labelsep=1em]
 	\item {Definisi Fungsi Lyapunov} \\
 	Langkah pertama adalah menentukan kandidat fungsi Lyapunov skalar $V(\mathbf{e})$ yang merepresentasikan total "energi" \textit{error} sistem. Fungsi ini harus bersifat positif definit ($V > 0$ untuk $\mathbf{e} \neq 0$ dan $V = 0$ jika $\mathbf{e} = 0$). Dipilih fungsi kuadratik dengan bobot penguatan $k_\beta$ untuk orientasi seperti pada Persamaan \ref{eq:lyapunov_func}.
@@ -473,7 +473,7 @@ Tujuan perancangan ini adalah menurunkan hukum kontrol $(v, \omega)$ yang menjam
 		V = \frac{1}{2}\rho^2 + \frac{1}{2}\alpha^2 + \frac{k_\beta}{2}\beta^2
 	\end{equation}
 	
-	Agar sistem stabil secara asimtotik, turunan pertama fungsi Lyapunov terhadap waktu ($\dot{V}$) harus bernilai negatif definit ($\dot{V} < 0$) sepanjang lintasan sistem untuk memastikan energi \textit{error} terus berkurang.
+	Kondisi $\dot{V}<0$ merupakan kondisi cukup yang kuat untuk menghubungkan penurunan fungsi Lyapunov dengan kestabilan asimtotik pada domain yang sesuai. Pada formulasi dengan $\dot{V}\leq 0$, diperlukan analisis invariansi atau argumen konvergensi tambahan; karena itu, sifat asimtotik tidak disimpulkan hanya dari tanda turunan tersebut.
 	
 	\item {Analisis Turunan Waktu ($\dot{V}$)} \\
 	Dengan menurunkan Persamaan \ref{eq:lyapunov_func} terhadap waktu, diperoleh:
@@ -548,7 +548,7 @@ Tujuan perancangan ini adalah menurunkan hukum kontrol $(v, \omega)$ yang menjam
 		\dot{V} = -k_{\rho} \rho^2 \cos^2 \alpha - k_{\alpha} \alpha^2 \leq 0
 	\end{equation}
 	
-	Karena $\dot{V}$ bersifat negatif semi-definit, maka kestabilan sistem dianalisis menggunakan \textit{LaSalle's Invariance Principle}. Berdasarkan prinsip tersebut, trajektori sistem akan menuju himpunan invarian terbesar yang memenuhi kondisi $\dot{V}=0$. Dari Persamaan turunan fungsi Lyapunov diperoleh bahwa kondisi $\dot{V}=0$ terjadi ketika $\rho = 0, \alpha = 0$. Pada kondisi tersebut robot telah berada pada posisi target sehingga \textit{error} posisi bernilai nol. Selain itu, \textit{error} orientasi juga akan menuju nol seiring dengan konvergensi variabel \textit{error} sistem. Dengan demikian, himpunan invarian terbesar hanya terdiri dari titik keseimbangan sistem sehingga trajektori sistem akan konvergen secara asimtotik menuju keadaan $\rho = 0, \alpha = 0, \beta = 0$.
+	Karena $\dot{V}$ bersifat negatif semi-definit, kesimpulan konvergensi untuk model kontinu ideal memerlukan penggunaan prinsip invariansi serta verifikasi himpunan invarian pada domain yang ditetapkan. Dari turunan fungsi Lyapunov diperoleh kondisi kandidat $\dot{V}=0$ ketika $\rho = 0$ dan $\alpha = 0$; kesimpulan bahwa himpunan invarian terbesar hanya berupa titik keseimbangan memerlukan terpenuhinya asumsi regularitas, domain, dan invariansi yang relevan. Dengan asumsi tersebut, analisis ideal dapat mengarah pada konvergensi asimtotik menuju keadaan $\rho = 0, \alpha = 0, \beta = 0$. Kesimpulan ini tidak diperluas secara otomatis ke sistem tersampel, tersaturasi, berpindah target, atau plant multibenda simulasi.
 \end{enumerate}
 
 \subsubsection{Perancangan \textit{Backstepping Control}}
@@ -868,6 +868,7 @@ Algoritma parkir otomatis dirancang menggunakan pendekatan mesin keadaan terbata
 	\caption{Diagram alir algoritma parkir dengan evaluasi target}
 	\label{fig:flowchart_parking}
 \end{figure}
+Diagram pada Gambar \ref{fig:flowchart_parking} merupakan ilustrasi konseptual yang menyederhanakan evaluasi target dan alur kendali utama. Diagram tersebut bukan representasi lengkap seluruh kriteria terminal simulasi; confirmation, interval \textit{hold}, batas waktu kendali, dan pencatatan metrik dijelaskan pada uraian protokol pengujian.
 Secara garis besar, alur logika program terdiri dari langkah-langkah berikut:
 \begin{enumerate}[label=\alph*., itemsep=0pt, leftmargin=*, labelsep=1em]
 	\item Inisialisasi \\Mengaktifkan sensor, driver motor, dan koneksi Wi-Fi. Menetapkan koordinat Goal 1 (titik lurus depan slot) sebagai target aktif awal $(x_{ref}, y_{ref}, \theta_{ref}) \leftarrow (x_{g1}, y_{g1}, \theta_{g1})$.
@@ -877,7 +878,7 @@ Secara garis besar, alur logika program terdiri dari langkah-langkah berikut:
 	\begin{enumerate}[label=\roman*., itemsep=0pt, leftmargin=*,labelsep=1em]
 		\item Memeriksa jarak robot ke target aktif ($\rho$).
 		\item Jika $\rho < \epsilon_{\mathrm{trans}}$ dan target aktif adalah \textit{Goal} 1, maka sistem mengganti target aktif menjadi \textit{Goal} 2 (Slot Parkir) dan kembali ke proses pembaruan \textit{pose}.
-        \item Setelah \textit{Goal} 2 aktif, sistem mengevaluasi dua jalur penghentian. Kriteria presisi menggunakan toleransi posisi $0{,}01$ m dan orientasi $5^\circ$. Jalur kedua menggunakan kriteria penerimaan tesis, yaitu posisi $0{,}10$ m dan orientasi $5^\circ$ yang harus terpenuhi secara simultan selama $1{,}0$ s. Konfirmasi diulang dari awal ketika salah satu syarat dilanggar.
+		\item Setelah \textit{Goal} 2 aktif, sistem mengevaluasi dua jalur penghentian. Kriteria presisi menggunakan toleransi posisi $0{,}01$ m dan orientasi $5^\circ$. Jalur kedua menggunakan kriteria penerimaan tesis, yaitu posisi $0{,}10$ m dan orientasi $5^\circ$ yang harus terpenuhi secara simultan selama $1{,}0$ s. Konfirmasi diulang dari awal ketika salah satu syarat dilanggar.
         \item Setelah salah satu jalur penghentian terpicu, keadaan terminal dikunci, perintah kecepatan roda belakang diatur menjadi nol, pengendali tidak diaktifkan kembali, dan simulasi tetap diamati selama interval tahan $2{,}0$ s. Jika batas waktu kendali aktif $30$ s tercapai sebelum pemicu terminal yang sah, percobaan dicatat sebagai waktu habis dan tidak otomatis dianggap sebagai keberhasilan terminal.
 	\end{enumerate}
 	\item Kalkulasi Kontrol \\Jika kondisi berhenti belum terpenuhi, hitung kecepatan linear ($v$) dan kecepatan sudut ($\omega$) menggunakan hukum kontrol Lyapunov berdasarkan error terhadap target yang aktif.

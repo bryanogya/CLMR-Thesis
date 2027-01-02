@@ -1,0 +1,5 @@
+action_id,priority,finding_ids,correction_type,recommended_correction,blocking,approval_required
+C01,P0,D-001,READ_ONLY_RECONCILIATION,Trace final 240-execution runner and gain injection; do not edit until confirmed.,YES,YES
+C02,P0,D-002;D-005,PHYSICAL_ARCHITECTURE_REVIEW,Resolve marker-center versus rear-axle reference and document height/parallax limitation.,YES for physical claims,YES
+C03,P0,D-003,METRIC_LINEAGE_REVIEW,Map reported ratio to thesis-aligned field; preserve inverse legacy field separately.,YES for metric interpretation,YES
+C04,P0,D-004;D-006,QUALIFICATION,Keep ideal-continuous proof and guarded runtime distinctions explicit.,NO for evidence-only audit,YES

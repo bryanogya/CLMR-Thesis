@@ -1,0 +1,14 @@
+queue_id,figure_id,priority,issue,required_action,blocked_by,allowed_now
+R001,F005,HIGH,source figure and license not verified,locate and compare exact source or redraw independently,external full text and rights information,NO
+R002,F006,HIGH,source figure and license not verified,trace original figure or redraw with qualified caption,external source and rights information,NO
+R003,F008,HIGH,Shipitko source and exact figure not verified,obtain source or replace with original Brown-Conrady illustration,external full text and rights information,NO
+R004,F009,HIGH,Shipitko source and exact figure not verified,obtain source or replace with original Brown-Conrady illustration,external full text and rights information,NO
+R005,F001,MEDIUM,visual identity and reuse terms not verified,compare asset with JetsonHacks source and record adaptation or license,source inspection,NO
+R006,F002,MEDIUM,visual identity and permission not verified,compare Ma2019 figure or redraw Ackermann diagram,source inspection and rights,NO
+R007,F003,MEDIUM,visual identity and rear-axle convention not verified,compare Gu2017 figure or redraw,source inspection,NO
+R008,F011,MEDIUM,calibration pattern provenance incomplete,record generator version and terms,metadata/source inspection,NO
+R009,F012,MEDIUM,ArUco illustration provenance incomplete,compare GarridoJurado2014 or create original marker example,source inspection,NO
+R010,F016,MEDIUM,diagram may imply validated camera/marker geometry,qualify as conceptual and document unvalidated rear-axle/parallax transform,none; wording only in later authorized phase,YES
+R011,F017,MEDIUM,physical pipeline details incomplete,retain diagram but qualify marker-loss and pose-transform status,implementation evidence,YES
+R012,F020,MEDIUM,software flow may be read as implemented physical transform,retain but qualify transform validation status,implementation evidence,YES
+

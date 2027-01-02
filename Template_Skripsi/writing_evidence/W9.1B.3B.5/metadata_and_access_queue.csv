@@ -1,0 +1,12 @@
+﻿key,issue,action,status
+Wu2025,Publisher abstract only; numerical graphs and theorem needed,Obtain legal PDF via campus subscription/author request; record specific graph thresholds and exact theorem.,OPEN
+Zotou2024,IEEE abstract only,Obtain paper to confirm specific narrow-space risks and timing.,OPEN
+Duong2025,Publisher abstract accessible; full article not inspected,Attempt official open access PDF through campus/author route; not evidence of full protocol.,OPEN
+Tang2025,Abstract and sections only,Obtain full PDF details for metric definition and comparator.,OPEN
+Chen2024,Abstract accessible; full article not inspected,Obtain legitimate full text to verify impedance law and measured force results.,OPEN
+Hung2024,"Full page retrieval error, abstract verified","Retrieve via institutional access or authors; cite 2024 issue, online 2023.",OPEN
+Chenn2024,Citation key Chenn differs from Chen first author,Keep key stable unless coordinated TeX/BibTeX changes; verify metadata against VoR.,PROPOSAL_ONLY
+Galeli2025,"Publisher PDF and landing titles differ, same DOI",Record both exact titles; prefer version actually cited and confirm publisher metadata before edit.,PROPOSAL_ONLY
+Petrov2025,"Online 2024, issue 2025",Use 2025 issue year per publisher citation.,PROPOSAL_ONLY
+Schumann2025,Accepted manuscript vs final IEEE edition,Record repository and IEEE DOI separately.,PROPOSAL_ONLY
+Romanov2021,ResearchGate text edition not visually verified,Use IEEE VoR or author accepted copy if exact pagination required.,OPEN_EDITION

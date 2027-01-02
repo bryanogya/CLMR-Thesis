@@ -1,0 +1,7 @@
+trace_id,artifact,source_or_producer,record_count_or_scope,field_or_claim,traced_value_or_definition,hash_or_link,verification_result,limitation
+RA-001,run_manifest.json,run_phase9b2.py,240,record_count,240,1F4D351F04E4006664D8EE24618099D63DFCCB26E4E6BDBF20D58386649AC78F,VERIFIED,"count is manifest metadata"
+RA-002,final_phase9b2_report.json,run_phase9b2.py,241 actual invocations,valid records and failures,240 valid; 1 infrastructure failure,921570E1DAA614F1D06754B847C55A28C465358B5CF95C97DB4A356C309B7EBD,VERIFIED,"does not contain gain tuple per record"
+RA-003,completed_execution_manifest.csv,run_phase9b2.py,240,execution/result/trajectory hashes,one row per valid execution,883EE54B731DA1E4A174505CDD96B4ABE5371084CC310B1A72326C33B263D5B2,VERIFIED,"hash manifest is lineage evidence, not gain metadata"
+RA-004,final_monte_carlo_metrics.csv,run_phase9b2.py,240,path_length_ratio_thesis,corrected thesis-aligned field,8DED06FC4DB8FA5E45EEF4A8EC6166CBA57EC0E51183DAC05D2C0973C3452AC8,VERIFIED,"legacy ratio retained separately in source result"
+RA-005,metric_evaluation_audit.json,run_phase9b2.py,240,formula,S_ideal/S_actual,734C3F1A45F0FB724C8ECCCF2AA1AD8FAE2332A345255CB0C5B337076251352C,VERIFIED,"audit artifact was not recalculated in this phase"
+RA-006,path_length_ratio_correction_report.json,run_phase9b2.py,240,formula and correction,actual path=sum consecutive rear-axle distances; ideal=initial rear-axle to Goal 2,7C098D26F3F3A0B9DE127E0A129013DB137EFB3F1222DD1659C203A079B12928,VERIFIED,"historical result lineage still requires correct table mapping"

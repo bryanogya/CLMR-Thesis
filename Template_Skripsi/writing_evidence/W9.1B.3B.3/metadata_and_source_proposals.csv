@@ -1,0 +1,7 @@
+﻿citation_key,action,proposal,url
+Dumitrascu2011,REVIEW_EXISTING,B. Dumitrascu; A. Filipescu; V. Minzu; A. Filipescu Jr. (four authors). No DOI or page proposal until official publisher checked.,https://www.researchgate.net/publication/252056969_Backstepping_control_of_wheeled_mobile_robots
+Hassani2020,NO_BIB_CHANGE,"IEEE confirms authors, title, year, DOI. Do not label withdrawn based on secondary evidence; actual PDF unavailable.",https://ieeexplore.ieee.org/document/9318221
+Zhang2024,OCCURRENCE_SPECIFIC_REVIEW,Correct only MAP-0068 if authorized; existing DOI matches chassis paper. Do not globally replace key.,https://www.mdpi.com/2075-1702/12/3/198
+Hassani2023_PROPOSED,POTENTIAL_NEW_SOURCE,"Imen Hassani and Chokri Rekik, Backstepping Controller for Mobile Robot in Presence of Disturbances and Uncertainties, IJRCS 3(4), 934–954, 2023. DOI 10.31763/ijrcs.v3i4.1110. Check numerical inconsistency before citing results.",https://pubs2.ascee.org/index.php/IJRCS/article/download/1110/pdf#page=21
+Ma2024_PROPOSED,POTENTIAL_NEW_SOURCE,"Ma Zijun et al., Research on Trajectory Tracking Control Strategy of Backstepping Optimized Double Sliding Mode for Wheeled Mobile Robot. DOI 10.13209/j.0479-8023.2024.011. Abstract only; no quantified speed claim.",https://xbna.pku.edu.cn/EN/10.13209/j.0479-8023.2024.011
+Mnif_PROPOSED,POTENTIAL_NEW_SOURCE,"Recursive Backstepping Stabilization of a Wheeled Mobile Robot, DOI 10.5772/5819; check publication metadata and model before adding.",https://journals.sagepub.com/doi/pdf/10.5772/5819#page=1

@@ -1,0 +1,4 @@
+correction_id,location,requested_change,applied_change,logic_changed,status
+W93B1-001,"bab3.tex:841-845","Move Stop below final-pose evaluation and keep control in right column","Stop uses below of=check_pose; Hitung Kontrol uses right of=check_pose","No",APPLIED
+W93B1-002,"bab3.tex:856-870","Separate Yes/No branches and route feedback outside nodes","Pose Yes -> Stop; pose No -> Control; switch and motor feedback use outer-side paths","No",APPLIED
+W93B1-003,"bab3.tex:885","Define epsilon_p in direct narrative","epsilon_p is defined as final position-error tolerance without changing protocol values","No",APPLIED

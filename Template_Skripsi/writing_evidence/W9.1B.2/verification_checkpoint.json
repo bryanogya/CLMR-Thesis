@@ -1,0 +1,813 @@
+{
+  "batch_size": 10,
+  "total_sources": 67,
+  "completed_source_keys": [
+    "Alwan2024",
+    "Andreev2023",
+    "Azizi2021",
+    "Bakti2016",
+    "Basler2024",
+    "Chaudhry2025",
+    "Chen2024",
+    "Chenn2024",
+    "DeCarvalho2025",
+    "DeLuca1998",
+    "Dumitrascu2011",
+    "Duong2025",
+    "Freire2022",
+    "Galeli2025",
+    "GarridoJurado2014",
+    "Ghosn2024",
+    "Gu2017",
+    "Han2024",
+    "Hassani2020",
+    "He2017",
+    "He2023",
+    "Hilhorst2015",
+    "Hong2024",
+    "Hosseinnajad2024",
+    "Hung2024",
+    "Ibrahim2025",
+    "JetsonHacks2018",
+    "Jia2023",
+    "Joon2023",
+    "Kang2025",
+    "Khalil2002",
+    "Kim2024",
+    "Konecny2024",
+    "Li2023",
+    "Li2024",
+    "Lin2023",
+    "Ma2019",
+    "Mathworks2012",
+    "Mathworks2012b",
+    "Mehallel2024",
+    "Moorthy2023",
+    "Neeharika2025",
+    "Niu2024",
+    "OpenCV2024a",
+    "OpenCV2024b",
+    "Patruno2024",
+    "Petrov2025",
+    "Rabbani2021",
+    "Romanov2021",
+    "Schumann2025",
+    "Shahab2025",
+    "Shen2024",
+    "Shipitko2018",
+    "Silva2025",
+    "Sontag1998",
+    "Stefanoni2025",
+    "Tamakloe2025",
+    "Tang2025",
+    "Widyotriatmo2024",
+    "Wiech2019",
+    "Wu2025",
+    "Yin2024",
+    "Zhang2024",
+    "Zhou2020",
+    "Zotou2024",
+    "calibio2026",
+    "epon2024"
+  ],
+  "pending_source_keys": [],
+  "completed_citation_occurrences": [
+    "CIT-0001",
+    "CIT-0002",
+    "CIT-0003",
+    "CIT-0004",
+    "CIT-0005",
+    "CIT-0006",
+    "CIT-0007",
+    "CIT-0008",
+    "CIT-0009",
+    "CIT-0010",
+    "CIT-0011",
+    "CIT-0012",
+    "CIT-0013",
+    "CIT-0014",
+    "CIT-0015",
+    "CIT-0016",
+    "CIT-0017",
+    "CIT-0018",
+    "CIT-0019",
+    "CIT-0020",
+    "CIT-0021",
+    "CIT-0022",
+    "CIT-0023",
+    "CIT-0024",
+    "CIT-0025",
+    "CIT-0026",
+    "CIT-0027",
+    "CIT-0028",
+    "CIT-0029",
+    "CIT-0030",
+    "CIT-0031",
+    "CIT-0032",
+    "CIT-0033",
+    "CIT-0034",
+    "CIT-0035",
+    "CIT-0036",
+    "CIT-0037",
+    "CIT-0038",
+    "CIT-0039",
+    "CIT-0040",
+    "CIT-0041",
+    "CIT-0042",
+    "CIT-0043",
+    "CIT-0044",
+    "CIT-0045",
+    "CIT-0046",
+    "CIT-0047",
+    "CIT-0048",
+    "CIT-0049",
+    "CIT-0050",
+    "CIT-0051",
+    "CIT-0052",
+    "CIT-0053",
+    "CIT-0054",
+    "CIT-0055",
+    "CIT-0056",
+    "CIT-0057",
+    "CIT-0058",
+    "CIT-0059",
+    "CIT-0060",
+    "CIT-0061",
+    "CIT-0062",
+    "CIT-0063",
+    "CIT-0064",
+    "CIT-0065",
+    "CIT-0066",
+    "CIT-0067",
+    "CIT-0068",
+    "CIT-0069",
+    "CIT-0070",
+    "CIT-0071",
+    "CIT-0072",
+    "CIT-0073",
+    "CIT-0074",
+    "CIT-0075",
+    "CIT-0076",
+    "CIT-0077",
+    "CIT-0078",
+    "CIT-0079",
+    "CIT-0080",
+    "CIT-0081",
+    "CIT-0082",
+    "CIT-0083",
+    "CIT-0084",
+    "CIT-0085",
+    "CIT-0086",
+    "CIT-0087",
+    "CIT-0088",
+    "CIT-0089",
+    "CIT-0090",
+    "CIT-0091",
+    "CIT-0092",
+    "CIT-0093",
+    "CIT-0094",
+    "CIT-0095",
+    "CIT-0096",
+    "CIT-0097",
+    "CIT-0098",
+    "CIT-0099"
+  ],
+  "records": {
+    "Alwan2024": {
+      "citation_key": "Alwan2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0049"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Andreev2023": {
+      "citation_key": "Andreev2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0063"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Azizi2021": {
+      "citation_key": "Azizi2021",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0059"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Bakti2016": {
+      "citation_key": "Bakti2016",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0082"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Basler2024": {
+      "citation_key": "Basler2024",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0076"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Chaudhry2025": {
+      "citation_key": "Chaudhry2025",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0077",
+        "CIT-0078",
+        "CIT-0080"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Chen2024": {
+      "citation_key": "Chen2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0045"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Chenn2024": {
+      "citation_key": "Chenn2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0005",
+        "CIT-0020",
+        "CIT-0025",
+        "CIT-0030",
+        "CIT-0036"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "DeCarvalho2025": {
+      "citation_key": "DeCarvalho2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0094"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "DeLuca1998": {
+      "citation_key": "DeLuca1998",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0050"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Dumitrascu2011": {
+      "citation_key": "Dumitrascu2011",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0008",
+        "CIT-0064"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Duong2025": {
+      "citation_key": "Duong2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0006"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Freire2022": {
+      "citation_key": "Freire2022",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0040"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Galeli2025": {
+      "citation_key": "Galeli2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_WITH_DISCREPANCIES",
+      "occurrence_ids": [
+        "CIT-0097"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "GarridoJurado2014": {
+      "citation_key": "GarridoJurado2014",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0091"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Ghosn2024": {
+      "citation_key": "Ghosn2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0043"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Gu2017": {
+      "citation_key": "Gu2017",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0042"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Han2024": {
+      "citation_key": "Han2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0060"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Hassani2020": {
+      "citation_key": "Hassani2020",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0010",
+        "CIT-0019",
+        "CIT-0024",
+        "CIT-0029",
+        "CIT-0065",
+        "CIT-0066"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "He2017": {
+      "citation_key": "He2017",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0015"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "He2023": {
+      "citation_key": "He2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0067"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Hilhorst2015": {
+      "citation_key": "Hilhorst2015",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0053",
+        "CIT-0054"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Hong2024": {
+      "citation_key": "Hong2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0003"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Hosseinnajad2024": {
+      "citation_key": "Hosseinnajad2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0061"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Hung2024": {
+      "citation_key": "Hung2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0098"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Ibrahim2025": {
+      "citation_key": "Ibrahim2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0096"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "JetsonHacks2018": {
+      "citation_key": "JetsonHacks2018",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0034"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Jia2023": {
+      "citation_key": "Jia2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0044"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Joon2023": {
+      "citation_key": "Joon2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0069"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Kang2025": {
+      "citation_key": "Kang2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0037"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Khalil2002": {
+      "citation_key": "Khalil2002",
+      "access_level": "METADATA_ONLY",
+      "status": "PARTIALLY_VERIFIED",
+      "occurrence_ids": [
+        "CIT-0058"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Kim2024": {
+      "citation_key": "Kim2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0090"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Konecny2024": {
+      "citation_key": "Konecny2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0072"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Li2023": {
+      "citation_key": "Li2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0051"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Li2024": {
+      "citation_key": "Li2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0011",
+        "CIT-0018",
+        "CIT-0023",
+        "CIT-0028"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Lin2023": {
+      "citation_key": "Lin2023",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0001"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Ma2019": {
+      "citation_key": "Ma2019",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0038"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Mathworks2012": {
+      "citation_key": "Mathworks2012",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0087"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Mathworks2012b": {
+      "citation_key": "Mathworks2012b",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0088"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Mehallel2024": {
+      "citation_key": "Mehallel2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0095"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Moorthy2023": {
+      "citation_key": "Moorthy2023",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0056"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Neeharika2025": {
+      "citation_key": "Neeharika2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0099"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Niu2024": {
+      "citation_key": "Niu2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0041"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "OpenCV2024a": {
+      "citation_key": "OpenCV2024a",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0083",
+        "CIT-0085"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "OpenCV2024b": {
+      "citation_key": "OpenCV2024b",
+      "access_level": "METADATA_ONLY",
+      "status": "PARTIALLY_VERIFIED",
+      "occurrence_ids": [
+        "CIT-0086"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Patruno2024": {
+      "citation_key": "Patruno2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0047"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Petrov2025": {
+      "citation_key": "Petrov2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0012",
+        "CIT-0048"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Rabbani2021": {
+      "citation_key": "Rabbani2021",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0009"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Romanov2021": {
+      "citation_key": "Romanov2021",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0046"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Schumann2025": {
+      "citation_key": "Schumann2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0004"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Shahab2025": {
+      "citation_key": "Shahab2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0057"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Shen2024": {
+      "citation_key": "Shen2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0033"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Shipitko2018": {
+      "citation_key": "Shipitko2018",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0079",
+        "CIT-0081"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Silva2025": {
+      "citation_key": "Silva2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0070",
+        "CIT-0073",
+        "CIT-0074"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Sontag1998": {
+      "citation_key": "Sontag1998",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_WITH_DISCREPANCIES",
+      "occurrence_ids": [
+        "CIT-0055"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Stefanoni2025": {
+      "citation_key": "Stefanoni2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0014"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Tamakloe2025": {
+      "citation_key": "Tamakloe2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0032"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Tang2025": {
+      "citation_key": "Tang2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0035"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Widyotriatmo2024": {
+      "citation_key": "Widyotriatmo2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0062"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Wiech2019": {
+      "citation_key": "Wiech2019",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0016",
+        "CIT-0021",
+        "CIT-0026",
+        "CIT-0031",
+        "CIT-0092",
+        "CIT-0093"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Wu2025": {
+      "citation_key": "Wu2025",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0007",
+        "CIT-0013",
+        "CIT-0017",
+        "CIT-0022",
+        "CIT-0027",
+        "CIT-0052"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Yin2024": {
+      "citation_key": "Yin2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0071"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Zhang2024": {
+      "citation_key": "Zhang2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0039",
+        "CIT-0068"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Zhou2020": {
+      "citation_key": "Zhou2020",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0075"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "Zotou2024": {
+      "citation_key": "Zotou2024",
+      "access_level": "METADATA_ONLY",
+      "status": "VERIFIED_METADATA_MATCH",
+      "occurrence_ids": [
+        "CIT-0002"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "calibio2026": {
+      "citation_key": "calibio2026",
+      "access_level": "SOURCE_IDENTITY_UNRESOLVED",
+      "status": "AMBIGUOUS_IDENTITY",
+      "occurrence_ids": [
+        "CIT-0084"
+      ],
+      "processed_date": "2027-01-02"
+    },
+    "epon2024": {
+      "citation_key": "epon2024",
+      "access_level": "SOURCE_INACCESSIBLE",
+      "status": "UNVERIFIED_ACCESS_LIMITATION",
+      "occurrence_ids": [
+        "CIT-0089"
+      ],
+      "processed_date": "2027-01-02"
+    }
+  },
+  "last_batch": 7
+}

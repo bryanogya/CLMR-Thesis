@@ -1,0 +1,25 @@
+figure_id,technical_domain,consistency_assessment,observed_basis,limitation,severity,recommendation
+F001,CLMR geometry,CONSISTENT,"caption identifies CLMR",image-source identity not visually verified,MEDIUM,verify visual source before final submission
+F002,Ackermann steering,CONSISTENT_WITH_EQUATIONS,"used next to Ackermann equations",source visual not verified and ideal/mechanical scope must remain distinct,MEDIUM,retain only after provenance check or redraw
+F003,bicycle kinematics,CONSISTENT_WITH_MODEL,"used with bicycle model equations",rear-axle convention is not independently visible in asset,MEDIUM,annotate or redraw if needed
+F004,DLM/control architecture,CONSISTENT,"TikZ block diagram is manuscript-authored",ideal control versus saturated implementation is not encoded in diagram,INFO,retain with surrounding qualification
+F005,Lyapunov theory,PLAUSIBLE_BUT_UNVERIFIED,"caption and section concern Lyapunov function",source figure not inspected,MEDIUM,verify source visual and terminology
+F006,stability theory,PLAUSIBLE_BUT_UNVERIFIED,"caption concerns asymptotic stability",source figure not inspected and proof scope is local/assumption-dependent,HIGH,verify or redraw with qualified caption
+F007,polar errors,CONSISTENT_WITH_ADOPTED_CONVENTION,"TikZ labels rho alpha beta and target pose",visual convention should be checked against current signs,MEDIUM,perform targeted visual sign review before integration
+F008,camera distortion,PLAUSIBLE_BUT_UNVERIFIED,"caption concerns radial distortion",source figure not inspected,MEDIUM,verify Brown-Conrady notation and redraw if source unavailable
+F009,camera distortion,PLAUSIBLE_BUT_UNVERIFIED,"caption concerns tangential distortion",source figure not inspected,MEDIUM,verify model and redraw if source unavailable
+F010,pinhole geometry,CONSISTENT,"TikZ depicts sensor/object planes and height",diagram is conceptual and not calibration implementation,INFO,retain as conceptual illustration
+F011,camera calibration,CONSISTENT_WITH_METHOD,"chessboard pattern used for calibration",generator/version and printed scale not verified,MEDIUM,record generator provenance
+F012,ArUco localization,CONSISTENT_WITH_METHOD,"marker illustration used before detection method",exact source image and license unverified,MEDIUM,verify or generate original marker figure
+F013,research workflow,CONSISTENT,"author-created flowchart",not an experimental result,INFO,retain
+F014,CAD/model,CONSISTENT_WITH_CAD_SCOPE,"assets depict robot views",physical measurement status must remain distinct from CAD-derived values,INFO,retain qualification
+F015,kinematic model,CONSISTENT_WITH_SURROUNDING_MODEL,"used near bicycle model discussion",raster provenance unrecorded,MEDIUM,document or redraw
+F016,camera/arena geometry,PARTIALLY_VERIFIED,"TikZ shows overhead camera, marker and plane",marker-to-rear-axle transform and parallax are not validated,MEDIUM,retain but state conceptual status
+F017,ArUco pipeline,CONSISTENT_WITH_INTENDED_ARCHITECTURE,"flowchart presents image-to-pose processing",physical implementation details and marker-loss behavior remain incomplete,MEDIUM,retain with limitation
+F018,polar error model,CONSISTENT_WITH_TEXT,"caption names rho alpha beta",asset provenance and sign visualization not independently verified,MEDIUM,document or redraw
+F019,control implementation,CONSISTENT_WITH_INTERFACE,"shows controller, Ackermann and localization loop",does not establish physical localization validation,INFO,retain with textual scope
+F020,software architecture,CONSISTENT_WITH_INTENDED_FLOW,"shows data flow",diagram should not be treated as proof of marker-to-rear-axle implementation,MEDIUM,retain with explicit limitation
+F021,parking state machine,CONSISTENT_WITH_STRATEGY,"shows target-evaluation flow",terminal confirmation/hold details may be simplified,MEDIUM,cross-check caption against implementation
+F022,scenario geometry,CONSISTENT_WITH_DEFINED_SCENARIO,"shows parking arena and approaches",conceptual geometry not a collision-proof result,INFO,retain as scenario illustration
+F023,scenario geometry,CONSISTENT_WITH_DEFINED_SCENARIO,"shows offset scenario",conceptual geometry not a collision-proof result,INFO,retain as scenario illustration
+

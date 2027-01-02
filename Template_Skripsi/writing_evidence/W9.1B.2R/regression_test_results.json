@@ -1,0 +1,18 @@
+{
+  "tests": {
+    "Alwan2024_year_clean": true,
+    "Azizi2021_doi_clean": true,
+    "DeLuca1998_title_preserved_and_flagged": true,
+    "nested_braces_supported": true,
+    "multiline_fields_supported": true,
+    "comments_not_in_field": true,
+    "grouped_citation_commands_detected": true,
+    "narrative_not_equation": true,
+    "equation_detection_syntax_aware": true,
+    "citation_keys_resolved": true
+  },
+  "passed": true,
+  "command_occurrences": 92,
+  "atomic_claims": 90,
+  "claim_source_pairs": 99
+}

@@ -1,0 +1,4 @@
+finding_id,severity,status,summary,evidence,action
+F-B2-001,HIGH,OPEN,99 citation occurrences cannot be scientifically confirmed from metadata alone; source content was not inspected for most records.,claim_source_alignment.csv; source_access_registry.csv,Manual/full-text claim review required.
+F-B2-002,MEDIUM,OPEN,Ambiguous or inaccessible source identities remain unresolved for claim-level assessment.,source_identity_followup.csv,Resolve identity before alignment.
+F-B2-003,INFO,RECORDED,No contradiction is asserted; lack of access is distinguished from lack of support.,claim_level_assessment.csv,Do not rewrite claims solely on this audit.

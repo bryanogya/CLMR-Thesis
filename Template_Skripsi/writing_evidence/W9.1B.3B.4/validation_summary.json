@@ -1,0 +1,39 @@
+{
+  "status": "W9_1B3B4_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "mapping_count": 31,
+  "unique_sources": 20,
+  "supplements": 2,
+  "access_counts": {
+    "FULL_TEXT_SECTIONS_INSPECTED": 12,
+    "OFFICIAL_DOCUMENTATION_INSPECTED": 6,
+    "ABSTRACT_OR_LANDING_ONLY": 2
+  },
+  "alignment_counts": {
+    "SUPPORTED_WITH_QUALIFICATION": 15,
+    "QUANTITATIVE_MISATTRIBUTION": 2,
+    "SUPPORTED": 6,
+    "PARTIAL_SUPPORT": 2,
+    "SOURCE_SCOPE_MISMATCH": 1,
+    "UNVERIFIED_FIGURE_PROVENANCE": 3,
+    "UNVERIFIED_INSUFFICIENT_ACCESS": 1,
+    "UNSUPPORTED_COMPARATIVE_GENERALIZATION": 1
+  },
+  "prior_mapping_overlap": 0,
+  "protected_files_checked": 47,
+  "protected_hashes_unchanged": true,
+  "git_diff_check": "NOT_AVAILABLE_NO_REPOSITORY",
+  "forbidden_executions": {
+    "simulation": 0,
+    "PyBullet": 0,
+    "physical_camera": 0,
+    "calibration": 0,
+    "homography_recalculation": 0,
+    "new_statistics": 0,
+    "latex_compile": 0,
+    "production_code_edits": 0,
+    "manuscript_edits": 0,
+    "bibliography_edits": 0,
+    "historical_evidence_edits": 0
+  },
+  "input_zip_sha256": "ffd772d6a6019010fc6edeeea5e59a4cc58dc44d0f1106e8fa44d1127acb9a19"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "W9_1B1_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "total_cited_keys": 67,
+  "processed_keys": 67,
+  "primary_status_counts": {
+    "VERIFIED_METADATA_MATCH": 48,
+    "UNVERIFIED_ACCESS_LIMITATION": 9,
+    "AMBIGUOUS_IDENTITY": 6,
+    "VERIFIED_METADATA_WITH_DISCREPANCIES": 2,
+    "PARTIALLY_VERIFIED": 2
+  },
+  "full_text_counts": {
+    "FULL_TEXT_NOT_LOCATED": 64,
+    "OPEN_FULL_TEXT": 3
+  },
+  "metadata_discrepancy_rows": 19,
+  "proposed_correction_rows": 4,
+  "duplicate_audit": "NO_CONFIRMED_DUPLICATES",
+  "checkpoint_consistent": true,
+  "csv_inventory_unique_keys": true,
+  "protected_file_sha256": {
+    "mainmatter/bab1.tex": "bae0efd6281bd386c7fac3742dc692a015a65dcad67761ea1b5c8e210936a72f",
+    "mainmatter/bab2.tex": "abae90409bc2b5cbfb8820fe2404bc0170e65ace8ed4218bfb626d5bed8f7bd2",
+    "mainmatter/bab3.tex": "6fcff7a7222a74775905f73e931779798d1f56f5ca41f79dc2412c04171ef355",
+    "mainmatter/bab4.md": "3f702c2a6222642f8a2d80dad87a333545c50d25ce34020790387a49b10630fe",
+    "mainmatter/bab4.tex": "f502f39ad222b3d074f196aed0477cfe20c2a97d0ac7a96f3dc253522c077daf",
+    "new_ref.bib": "5f409485f724ccb55ef5a7dde07415622d0499ae515bc0ce9cc4075903196c3b",
+    "backmatter/mybib1.bib": "b65a400d31cef548cea69062816f2296bf13fe9dc414eccfbc65586675e19001"
+  },
+  "manuscript_or_bibliography_modified": false,
+  "external_access": "Crossref API available; named publisher/arXiv records available for selected priority sources",
+  "limitations": [
+    "Many records are metadata-only or unresolved by Crossref title search.",
+    "Full-text availability is not equivalent to claim verification.",
+    "Crossref rate limiting and missing DOI records remain documented."
+  ]
+}

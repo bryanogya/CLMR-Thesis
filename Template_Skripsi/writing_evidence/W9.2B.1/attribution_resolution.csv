@@ -1,0 +1,5 @@
+figure_id,theory_citation_key,citation_role,figure_attribution,old_asset_status,license_status,remaining_action
+F005,Hilhorst2015,theoretical basis for Lyapunov concept,not an attribution of the replaced TikZ figure,old raster preserved,not applicable to new author-created diagram,none for new diagram; verify citation content in later literature audit
+F006,Azizi2021,theoretical basis for asymptotic-stability concept,not an attribution of the replaced TikZ figure,old EPS preserved,not applicable to new author-created diagram,none for new diagram; retain domain qualification
+F008,Shipitko2018,theoretical basis for distortion discussion,not an attribution of the replaced TikZ figure,old raster preserved,not applicable to new author-created diagram,none for new diagram; verify source for theory separately
+F009,Shipitko2018,theoretical basis for distortion discussion,not an attribution of the replaced TikZ figure,old raster preserved,not applicable to new author-created diagram,none for new diagram; verify source for theory separately

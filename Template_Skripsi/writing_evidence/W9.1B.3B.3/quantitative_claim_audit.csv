@@ -1,0 +1,8 @@
+﻿audit_id,mappings,quantity_or_claim,source,status,evidence,action
+NUM-01,MAP-0019;MAP-0024;MAP-0065;MAP-0066,6.58;2.09;1.3,Hassani2020,NOT_VERIFIED_FOR_CITED_SOURCE,Official abstract lacks gains.,Keep on hold.
+NUM-02,same,6.58;2.09;1.3,Hassani2023_PROPOSED,NARRATIVE_MATCH_DIFFERENT_ARTICLE,"p.949 narrative, exact numbers match thesis.",Do not equate publications.
+NUM-03,same,6.8;2.34;1.56 vs 6.3;2.18;1.47,Hassani2023_PROPOSED,POTENTIAL_INTERNAL_DISCREPANCY,Extracted Table 2: after vs before columns differ from narrative; image check failed.,Manually verify original page/table and possible column labels.
+NUM-04,same,7.93%;7.33%;6.12%,Hassani2023_PROPOSED,NO_DIRECT_LINK_TO_POSE_ERROR,Table labels relative gain differences; not established as posture error improvement.,Do not cite as error reduction without definition.
+NUM-05,MAP-0010;MAP-0019;MAP-0024;MAP-0065;MAP-0066,sinusoidal;ellipsoidal;circular,Hassani2020,NOT_VERIFIED_FOR_CITED_SOURCE,Abstract lacks shape specifics. 2023 separate paper uses sinusoidal eq.30 and labels eq.31 ellipsoidal.,Verify actual 2020 path definitions.
+NUM-06,same,eq.31: x=1+sin(t); y=1-cos(t),Hassani2023_PROPOSED,MATHEMATICAL_LABEL_QUALIFICATION,"Independent identity (x-1)^2+(y-1)^2=1; circle is a special ellipse, not evidence of separate third scenario.",Do not count labels as distinct test scenarios without explicit setup.
+NUM-07,same,all pose errors converge to zero,Hassani2020,NOT_VERIFIED_FOR_CITED_SOURCE,"Abstract states Lyapunov stability and simulations, not exact convergence for each scenario.",Inspect proof and figures or remove unsupported precision.

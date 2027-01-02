@@ -1,0 +1,5 @@
+finding_id,severity,category,scope,summary,status,action
+F-001,HIGH,source_verification,I-III,67 cited keys have not received full-text source verification,OPEN,Perform publisher/DOI/full-text verification in W9.1B
+F-002,MEDIUM,metadata,bibliography,4 entries lack one or more required local metadata fields,OPEN,Check entry type and complete applicable metadata
+F-003,MEDIUM,duplicate_reference,bibliography,0 possible duplicate title-year groups found,OPEN,Confirm identity before consolidating keys
+F-004,INFO,unused_entry,bibliography,69 bibliography entries are not cited in Chapters I-III,INFO,Review intentional template/future entries; do not delete automatically

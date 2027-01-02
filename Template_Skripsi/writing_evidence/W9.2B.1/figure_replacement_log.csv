@@ -1,0 +1,5 @@
+figure_id,old_asset,old_label,new_representation,caption_change,technical_basis,asset_preserved,status
+F005,images/lyapunov_graph.png,fig:lyapunov_graph,TikZ parabola and descending arrows,"caption now says conceptual positive-definite Lyapunov function",V(0)=0 and V(x)>0 for x != 0,YES,APPLIED
+F006,images/asymptotic.eps,fig:asymptotic_stability,TikZ nested domain circles and inward trajectories,"caption now says conceptual convergence in analysis domain",local/domain-qualified asymptotic concept,YES,APPLIED
+F008,images/rad-dist.png,fig:rad-dist,TikZ normalized-plane radial displacement,"caption now identifies normalized coordinates",Brown-Conrady radial displacement,YES,APPLIED
+F009,images/tang-dist.png,fig:tang-dist,TikZ normalized-plane tangential displacement,"caption now identifies normalized coordinates",Brown-Conrady tangential displacement,YES,APPLIED

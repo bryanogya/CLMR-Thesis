@@ -1,0 +1,6 @@
+check_id,condition,yes_branch,no_branch,expected_behavior,validation_status
+FL-001,"Target == Goal 1?","Evaluate rho<epsilon_trans","Evaluate final pose","Active target is evaluated before transition or termination",PASS
+FL-002,"Goal 1: rho<epsilon_trans?","Set Target=Goal 2 and loop to pose update","Calculate control","Goal 1 never terminates directly",PASS
+FL-003,"Goal 2: e_p<=epsilon_p and |e_theta|<=5 degrees?","Stop","Calculate control","Goal 2 stops only after final-pose condition",PASS
+FL-004,"Control path","Ackermann conversion then PWM then pose update","Not applicable","Unmet conditions continue the control loop",PASS
+FL-005,"Experimental protocol separation","Not included in flowchart","Described in methodology prose","Confirmation, 2 s hold, timeout, and metric recording remain outside algorithm diagram",PASS

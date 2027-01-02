@@ -1,0 +1,1616 @@
+[
+  {
+    "citation_key": "Lin2023",
+    "action": "SEARCH",
+    "query_or_target": "Navigation Control of Ackermann Steering Robot Using Fuzzy Logic Controller 10.18494/SAM4120 full text",
+    "results": [
+      {
+        "url": "https://sensors.myu-group.co.jp/article.php?ss=4120",
+        "ref": "turn887816011search0"
+      },
+      {
+        "url": "https://openurl.ebsco.com/contentitem/gcd%3A162314725?crl=c&id=ebsco%3Agcd%3A162314725&jrnl=09144935&sid=ebsco%3Aplink%3Acrawler-gcd",
+        "ref": "turn887816011search1"
+      },
+      {
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3210.pdf#page=1",
+        "ref": "turn887816011search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Hassani2020",
+    "action": "SEARCH",
+    "query_or_target": "Backstepping tracking control for nonholonomic mobile robot 10.1109/IC_ASET49463.2020.9318221 full text",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S092523121200015X",
+        "ref": "turn403273653search0"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/263406729_Trajectory-tracking_control_of_a_nonholonomic_mobile_robot_Backstepping_kinematics_into_dynamics_with_uncertain_disturbances",
+        "ref": "turn403273653search1"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Dumitrascu2011",
+    "action": "SEARCH",
+    "query_or_target": "Backstepping Control of Wheeled Mobile Robots  full text",
+    "results": [
+      {
+        "url": "https://revistadigital.amca.mx/?download_id=4217&smd_process_download=1#page=1",
+        "ref": "turn686631159search24"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/electronics/electronics-10-01992/article_deploy/electronics-10-01992.pdf?version=1629285026#page=10",
+        "ref": "turn686631159search25"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/252056969_Backstepping_control_of_wheeled_mobile_robots",
+        "ref": "turn686631159search0"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Rabbani2021",
+    "action": "SEARCH",
+    "query_or_target": "Trajectory tracking and stabilization of nonholonomic wheeled mobile robot using recursive integral backstepping control 10.3390/electronics10161992 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2079-9292/10/16/1992",
+        "ref": "turn977493617search0"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/electronics/electronics-10-01992/article_deploy/electronics-10-01992.pdf?version=1629285026#page=10",
+        "ref": "turn977493617search23"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/electronics/electronics-10-01992/article_deploy/electronics-10-01992.pdf?version=1629285026#page=1",
+        "ref": "turn977493617search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Petrov2025",
+    "action": "SEARCH",
+    "query_or_target": "Exponential Trajectory Tracking Control of Nonholonomic Wheeled Mobile Robots 10.3390/math13010001 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2227-7390/13/1/1",
+        "ref": "turn212911298search0"
+      },
+      {
+        "url": "https://openurl.ebsco.com/contentitem/gcd%3A182475576?jrnl=22277390",
+        "ref": "turn212911298search1"
+      },
+      {
+        "url": "https://ideas.repec.org/a/gam/jmathe/v13y2024i1p1-d1551302.html",
+        "ref": "turn212911298search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Li2024",
+    "action": "SEARCH",
+    "query_or_target": "Simultaneous Tracking and Stabilization of Nonholonomic Wheeled Mobile Robots under Constrained Velocity and Torque 10.3390/math12131985 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2227-7390/12/13/1985",
+        "ref": "turn879924496search0"
+      },
+      {
+        "url": "https://ideas.repec.org/a/gam/jmathe/v12y2024i13p1985-d1423628.html",
+        "ref": "turn879924496search1"
+      },
+      {
+        "url": "https://www.mdpi.com/2227-7390/12/13/1985/notes",
+        "ref": "turn879924496search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Shen2024",
+    "action": "SEARCH",
+    "query_or_target": "A Path Planning and Tracking Control Algorithm for Multi-Autonomous Mobile Robot Systems Based on Spatiotemporal Conflicts and Nonholonomic Constraints 10.3390/ACT13100399 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-0825/13/10/399",
+        "ref": "turn221320286search0"
+      },
+      {
+        "url": "https://www.mdpi.com/2076-0825/13/10/399/reprints",
+        "ref": "turn221320286search1"
+      },
+      {
+        "url": "https://www.citedrive.com/en/discovery/a-path-planning-and-tracking-control-algorithm-for-multi-autonomous-mobile-robot-systems-based-on-spatiotemporal-conflicts-and-nonholonomic-constraints/",
+        "ref": "turn221320286search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Ma2019",
+    "action": "SEARCH",
+    "query_or_target": "ACK-MSCKF: Tightly-coupled ackermann multi-state constraint kalman filter for autonomous vehicle localization 10.3390/s19214816 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/1424-8220/19/21/4816",
+        "ref": "turn518879363search0"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864737/pdf/#page=1",
+        "ref": "turn518879363search1"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31694304/",
+        "ref": "turn518879363search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Kang2025",
+    "action": "SEARCH",
+    "query_or_target": "Optimal Dimensional Synthesis of Ackermann Steering Mechanisms for Three-Axle, Six-Wheeled Vehicles 10.3390/app15020800 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-3417/15/2/800",
+        "ref": "turn119305141search0"
+      },
+      {
+        "url": "https://app.allsci.com/article/ASC-PB-0000261985218-1.0-1741431128",
+        "ref": "turn119305141search1"
+      },
+      {
+        "url": "https://www.mdpi.com/2076-3417/15/2/800/reprints",
+        "ref": "turn119305141search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Freire2022",
+    "action": "SEARCH",
+    "query_or_target": "Optimal Control for Kinematic Bicycle Model With Continuous-Time Safety Guarantees: A Sequential Second-Order Cone Programming Approach 10.1109/LRA.2022.3204903 full text",
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2204.08980",
+        "ref": "turn915641594academia24"
+      },
+      {
+        "url": "https://xu.me.wisc.edu/wp-content/uploads/sites/1196/2024/04/Optimal-Control-for-Kinematic-Bicycle-Model-With-Continuous-Time-Safety-Guarantees-A-Sequential-Second-Order-Cone-Programming-Approach.pdf#page=1",
+        "ref": "turn915641594search25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2204.08980#page=1",
+        "ref": "turn915641594search26"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Niu2024",
+    "action": "SEARCH",
+    "query_or_target": "Consensus control with safety guarantee: an application to the kinematic bicycle model  full text",
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2303.17584",
+        "ref": "turn428269136academia23"
+      },
+      {
+        "url": "https://research.uaeu.ac.ae/en/publications/consensus-control-with-safety-guarantee-an-application-to-the-kin/",
+        "ref": "turn428269136search0"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/383804800_Consensus_Control_with_Safety_Guarantee_An_Application_to_the_Kinematic_Bicycle_Model",
+        "ref": "turn428269136search1"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Wu2025",
+    "action": "SEARCH",
+    "query_or_target": "A control strategy for point stabilization and trajectory tracking of wheeled mobile robots 10.1016/j.robot.2025.105040 full text",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0921889025001265",
+        "ref": "turn633821735search0"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921889025001265",
+        "ref": "turn633821735search1"
+      },
+      {
+        "url": "https://stage.eurekamag.com/research/095/484/095484091.php",
+        "ref": "turn633821735search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Widyotriatmo2024",
+    "action": "SEARCH",
+    "query_or_target": "Leveraging digital twin for autonomous docking of a container truck with stabilization control 10.1002/rob.22283 full text",
+    "results": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rob.22283",
+        "ref": "turn596613327search0"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/rob.22283",
+        "ref": "turn596613327search1"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/377067032_Leveraging_digital_twin_for_autonomous_docking_of_a_container_truck_with_stabilization_control",
+        "ref": "turn596613327search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Andreev2023",
+    "action": "SEARCH",
+    "query_or_target": "Motion Stabilization Control of an Omni-Directional Mobile Robot with Four Wheels 10.1109/SUMMA60232.2023.10349567 full text",
+    "results": [
+      {
+        "url": "https://ieeexplore.ieee.org/abstract/document/10349567",
+        "ref": "turn235138594search0"
+      },
+      {
+        "url": "https://scispace.com/papers/motion-stabilization-control-of-an-omni-directional-mobile-296rm3oc2k",
+        "ref": "turn235138594search1"
+      },
+      {
+        "url": "https://ouci.dntb.gov.ua/en/works/4Le8eVWl/",
+        "ref": "turn235138594search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "He2023",
+    "action": "SEARCH",
+    "query_or_target": "A Self-Adaptive Double Q-Backstepping Trajectory Tracking Control Approach Based on Reinforcement Learning for Mobile Robots 10.3390/act12080326 full text",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-0825/12/8/326",
+        "ref": "turn344771526search0"
+      },
+      {
+        "url": "https://staging.core.mdpi.com/2076-0825/12/8/326",
+        "ref": "turn344771526search1"
+      },
+      {
+        "url": "https://www.researchgate.net/figure/Incremental-state-discretization-diagram_fig2_373128727",
+        "ref": "turn344771526search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Li2023",
+    "action": "SEARCH",
+    "query_or_target": "A Survey on the Control Lyapunov Function and Control Barrier Function for Nonlinear-Affine Control Systems 10.1109/JAS.2023.123075 full text",
+    "results": [
+      {
+        "url": "https://www.ieee-jas.com/article/doi/10.1109/JAS.2023.123075",
+        "ref": "turn713171790search0"
+      },
+      {
+        "url": "https://www.ieee-jas.com/en/article/doi/10.1109/JAS.2023.123075",
+        "ref": "turn713171790search1"
+      },
+      {
+        "url": "https://www.sciengine.com/cfs/files/pdfs/view/2329-9266/9FC709346D7747DCAE15CACF95A0D6F1.pdf#page=1",
+        "ref": "turn713171790search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "DeLuca1998",
+    "action": "SEARCH",
+    "query_or_target": "Feedback control of a nonholonomic car-like robot De Luca Oriolo Samson 1998 pdf",
+    "results": [
+      {
+        "url": "https://citeseerx.ist.psu.edu/document?doi=1326b1690b10d4c491ca9e1238c28222cfe11679&repid=rep1&type=pdf#page=1",
+        "ref": "turn261933643search23"
+      },
+      {
+        "url": "https://www.gdr-robotique.org/cours_de_robotique/online/Rob-Motion_Laumond/Ch4-Rob-Motion_DeLuca-Oriolo-Samson.pdf#page=2",
+        "ref": "turn261933643search24"
+      },
+      {
+        "url": "https://www.di.ens.fr/jean-paul.laumond/promotion/chap4.pdf#page=1",
+        "ref": "turn261933643search25"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Alwan2024",
+    "action": "SEARCH",
+    "query_or_target": "Kinematic and Dynamic Modeling Based on Trajectory Tracking Control of Mobile Robot with Mecanum Wheels 10.14716/ijtech.v15i5.6908 full text",
+    "results": [
+      {
+        "url": "https://ijtech.eng.ui.ac.id/article/view/6908",
+        "ref": "turn200672978search0"
+      },
+      {
+        "url": "https://ijtech.eng.ui.ac.id/download/article/6908#page=1",
+        "ref": "turn200672978search23"
+      },
+      {
+        "url": "https://ijtech.eng.ui.ac.id/download/article/6908#page=4",
+        "ref": "turn200672978search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Han2024",
+    "action": "SEARCH",
+    "query_or_target": "Safety-Critical Stabilization of Force-Controlled Nonholonomic Robots  full text",
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2408.10941",
+        "ref": "turn769255269academia24"
+      },
+      {
+        "url": "https://bwang-ccny.github.io/files/Papers/ACC-2025.pdf#page=1",
+        "ref": "turn769255269search25"
+      },
+      {
+        "url": "https://bwang-ccny.github.io/files/Papers/LCSS-2024.pdf#page=1",
+        "ref": "turn769255269search26"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Hosseinnajad2024",
+    "action": "SEARCH",
+    "query_or_target": "Barrier Lyapunov Function-based Backstepping Controller Design for Path Tracking of Autonomous Vehicles 10.1007/S10846-024-02152-W full text",
+    "results": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s10846-024-02152-w",
+        "ref": "turn524321638search0"
+      },
+      {
+        "url": "https://artefacts-discovery.researcher.life/full_text/DA-2/fe/fe547e4a16c13f0592651140b8b1c5b0/full_text/1a85f245d56ced72e21b8ab1a22be21c.pdf#page=1",
+        "ref": "turn524321638search24"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/382943436_Barrier_Lyapunov_Function-based_Backstepping_Controller_Design_for_Path_Tracking_of_Autonomous_Vehicles",
+        "ref": "turn524321638search1"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Chaudhry2025",
+    "action": "SEARCH",
+    "query_or_target": "Deep-BrownConrady: Prediction of Camera Calibration and Distortion Parameters Using Deep Learning and Synthetic Data  full text",
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2501.14510",
+        "ref": "turn580459642academia24"
+      },
+      {
+        "url": "https://cris.tuni.fi/ws/portalfiles/portal/153058037/Deep-BrownConrady_Prediction_of_Camera_Calibration_and_Distortion_Parameters_Using_Deep_Learning_and_Synthetic_Data.pdf#page=1",
+        "ref": "turn580459642search25"
+      },
+      {
+        "url": "https://www.faizchaudhry.com/publication/2025-01-15-dbc-paper",
+        "ref": "turn580459642search0"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Zhou2020",
+    "action": "SEARCH",
+    "query_or_target": "Research on Camera Calibration Method for Visual Inspection of Excavator Working Object 10.1088/1742-6596/1678/1/012022 full text",
+    "results": [
+      {
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/1678/1/012022",
+        "ref": "turn695222067search0"
+      },
+      {
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/1678/1/012022/pdf#page=2",
+        "ref": "turn695222067search23"
+      },
+      {
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/1678/1/012022/pdf#page=1",
+        "ref": "turn695222067search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "OpenCV2024a",
+    "action": "SEARCH",
+    "query_or_target": "OpenCV: Camera Calibration  full text",
+    "results": [
+      {
+        "url": "https://www.cs.cornell.edu/courses/cs4670/2010fa/projects/OpenCVReferenceManual.pdf#page=109",
+        "ref": "turn693964830search24"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EWqqseIjVqM",
+        "ref": "turn693964830youtube25"
+      },
+      {
+        "url": "https://nana.lecturer.pens.ac.id/index_files/referensi/computer_vision/Introduction%20to%20OpenCV.pdf#page=49",
+        "ref": "turn693964830search26"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "OpenCV2024b",
+    "action": "SEARCH",
+    "query_or_target": "OpenCV: Camera Calibration and 3D Reconstruction  full text",
+    "results": [
+      {
+        "url": "https://github.com/opencv/opencv_attic/blob/master/opencv/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.rst",
+        "ref": "turn386167216search0"
+      },
+      {
+        "url": "https://www.opencv.org.cn/opencvdoc/2.3.1/opencv2refman.pdf#page=339",
+        "ref": "turn386167216search24"
+      },
+      {
+        "url": "https://www.cs.cornell.edu/courses/cs4670/2010fa/projects/OpenCVReferenceManual.pdf#page=109",
+        "ref": "turn386167216search25"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Mathworks2012",
+    "action": "SEARCH",
+    "query_or_target": "What Is Camera Calibration? - MATLAB \\& Simulink  full text",
+    "results": [
+      {
+        "url": "https://www.mathworks.com/help/vision/ug/camera-calibration.html?s_tid=srchtitle_camera+calibration_3",
+        "ref": "turn424780538search0"
+      },
+      {
+        "url": "https://www.mathworks.com/help/vision/camera-calibration.html",
+        "ref": "turn424780538search1"
+      },
+      {
+        "url": "https://www.mathworks.com/videos/camera-calibration-with-matlab-81233.html",
+        "ref": "turn424780538search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Mathworks2012b",
+    "action": "SEARCH",
+    "query_or_target": "Evaluating the Accuracy of Single Camera Calibration - MATLAB \\& Simulink  full text",
+    "results": [
+      {
+        "url": "https://www.mathworks.com/help/vision/ug/evaluating-the-accuracy-of-single-camera-calibration.html",
+        "ref": "turn356302449search0"
+      },
+      {
+        "url": "https://ww2.mathworks.cn/help/vision/ug/evaluating-the-accuracy-of-single-camera-calibration.html",
+        "ref": "turn356302449search1"
+      },
+      {
+        "url": "https://www.mathworks.com/help/vision/camera-calibration.html",
+        "ref": "turn356302449search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "calibio2026",
+    "action": "SEARCH",
+    "query_or_target": "Camera Calibration Pattern Generator  full text",
+    "results": [
+      {
+        "url": "https://calib.io/pages/camera-calibration-pattern-generator",
+        "ref": "turn319612148search0"
+      },
+      {
+        "url": "https://github.com/mirandadam/camera_calibration_patterns",
+        "ref": "turn319612148search1"
+      },
+      {
+        "url": "https://www.calitar.com/",
+        "ref": "turn319612148search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "epon2024",
+    "action": "SEARCH",
+    "query_or_target": "Impact-Pose Estimation Using ArUco Markers in Structural Dynamics 10.1007/s40799-023-00646-0",
+    "results": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40799-023-00646-0",
+        "ref": "turn679367337search0"
+      },
+      {
+        "url": "https://www.ladisk.si/data/pdf/aruco_cepon.pdf#page=1",
+        "ref": "turn679367337search24"
+      },
+      {
+        "url": "https://iris.sena.edu.co/EdsRecord/egs%2C176032812?sid=9927688",
+        "ref": "turn679367337search1"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "He2017",
+    "action": "SEARCH",
+    "query_or_target": "Evaluation of GPS/BDS indoor positioning performance and enhancement 10.1016/j.asr.2016.09.009 full text",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0273117716305221",
+        "ref": "turn749882509search0"
+      },
+      {
+        "url": "https://backend.orbit.dtu.dk/ws/files/151866332/1_s2.0_S0273117716305221_main.pdf#page=3",
+        "ref": "turn749882509search21"
+      },
+      {
+        "url": "https://backend.orbit.dtu.dk/ws/files/151866332/1_s2.0_S0273117716305221_main.pdf#page=2",
+        "ref": "turn749882509search22"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Mihai2012",
+    "action": "SEARCH",
+    "query_or_target": "Wheeled Mobile Robot Development Platforms - From Budget to Full-Featured • Smashing Robotics  full text",
+    "results": [
+      {
+        "url": "https://sosteneslekule.blogspot.com/2018/06/wheeled-mobile-robot-development.html",
+        "ref": "turn584996758search0"
+      },
+      {
+        "url": "https://www.sciencedirect.com/book/9780128042045/wheeled-mobile-robotics",
+        "ref": "turn584996758search1"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s10846-022-01745-7",
+        "ref": "turn584996758search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "FortiumGarra2022",
+    "action": "SEARCH",
+    "query_or_target": "Ackermann steering not completely working - Help and Feedback / Platform Usage Support - Developer Forum | Roblox  full text",
+    "results": [
+      {
+        "url": "https://devforum.roblox.com/t/ackermann-steering-not-completely-working/2078380",
+        "ref": "turn144010946search0"
+      },
+      {
+        "url": "https://devforum.roblox.com/latest?no_definitions=true&page=2347&username=substratosphere",
+        "ref": "turn144010946search1"
+      },
+      {
+        "url": "https://devforum.roblox.com/t/ackermann-steering/855935",
+        "ref": "turn144010946search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Gu2017",
+    "action": "SEARCH",
+    "query_or_target": "Improved Trajectory Planning for On-Road Self-Driving Vehicles Via Combined Graph Search, Optimization \\& Topology Analysis  full text",
+    "results": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12254264/ImprovedTrajectoryPlanningforOnRoadSelfDrivingVehiclesVi.pdf#page=19",
+        "ref": "turn458118669search23"
+      },
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12254264/ImprovedTrajectoryPlanningforOnRoadSelfDrivingVehiclesVi.pdf#page=4",
+        "ref": "turn458118669search24"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/315067229_Improved_Trajectory_Planning_for_On-Road_Self-Driving_Vehicles_Via_Combined_Graph_Search_Optimization_Topology_Analysis",
+        "ref": "turn458118669search0"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Patruno2024",
+    "action": "SEARCH",
+    "query_or_target": "Vision-based omnidirectional indoor robots for autonomous navigation and localization in manufacturing industry 10.1016/j.heliyon.2024.e26042 full text",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2405844024020735",
+        "ref": "turn822337174search0"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38390062/",
+        "ref": "turn822337174search1"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881323/pdf/#page=1",
+        "ref": "turn822337174search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Azizi2021",
+    "action": "SEARCH",
+    "query_or_target": "Applied Mechatronics: Designing a Sliding Mode Controller for Active Suspension System 10.1155/2021/6626842 full text",
+    "results": [
+      {
+        "url": "https://downloads.hindawi.com/journals/complexity/2021/6626842.pdf#page=1",
+        "ref": "turn934003229search23"
+      },
+      {
+        "url": "https://radar.brookes.ac.uk/radar/file/b1cbde9c-0951-4fa0-8072-e81d896846d7/1/6626842.pdf#page=1",
+        "ref": "turn934003229search24"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2021/6626842",
+        "ref": "turn934003229search0"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Meng2022",
+    "action": "SEARCH",
+    "query_or_target": "The Vehicle Testing Based on Digital Twins Theory for Autonomous Vehicles 10.1109/JRFID.2022.3211565 full text",
+    "results": [
+      {
+        "url": "https://scispace.com/papers/the-vehicle-testing-based-on-digital-twins-theory-for-ddlfy4gx",
+        "ref": "turn147451615search0"
+      },
+      {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-75390-9_6",
+        "ref": "turn147451615search1"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s10010-026-00940-4.pdf#page=18",
+        "ref": "turn147451615search22"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Bluemich2009",
+    "action": "SEARCH",
+    "query_or_target": "{N}{M}{R} at low magnetic fields 10.1016/j.cplett.2009.06.096 full text",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0009261409008070",
+        "ref": "turn788517159search0"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/244137819_NMR_at_low_magnetic_fields",
+        "ref": "turn788517159search1"
+      },
+      {
+        "url": "https://scixplorer.org/abs/2009CPL...477..231B/abstract?ads_compat=1&fromADS=true",
+        "ref": "turn788517159search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "SSM2019",
+    "action": "SEARCH",
+    "query_or_target": "Analog Devices SSM2019 self contained audio preamplifier datasheet 2002",
+    "results": [
+      {
+        "url": "https://www.analog.com/en/products/ssm2019.html",
+        "ref": "turn306795328search0"
+      },
+      {
+        "url": "https://www.analog.com/en/products/SSM2019.html",
+        "ref": "turn306795328search1"
+      },
+      {
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ssm2019.pdf#page=1",
+        "ref": "turn306795328search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Wiech2019",
+    "action": "SEARCH",
+    "query_or_target": "Overhead vision system for testing swarms and groups of wheeled robots 10.14313/JAMRIS/2-2019/14 full text",
+    "results": [
+      {
+        "url": "https://www.jamris.org/index.php/JAMRIS/article/view/494",
+        "ref": "turn536521428search0"
+      },
+      {
+        "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-142fd926-d9bd-4527-912d-f6159a43edb6/c/wiech_Overhead_vision_system_for_testing_swarms_and_groups_of_wheeled_robots.pdf#page=1",
+        "ref": "turn536521428search23"
+      },
+      {
+        "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-142fd926-d9bd-4527-912d-f6159a43edb6/c/wiech_Overhead_vision_system_for_testing_swarms_and_groups_of_wheeled_robots.pdf#page=2",
+        "ref": "turn536521428search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Hassani2020",
+    "action": "SEARCH",
+    "query_or_target": "\"Backstepping tracking control for nonholonomic mobile robot\" Hassani Maalej Rekik 9318221",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231207003712",
+        "ref": "turn932878889search0"
+      },
+      {
+        "url": "https://pubs2.ascee.org/index.php/IJRCS/article/view/1110",
+        "ref": "turn932878889search1"
+      },
+      {
+        "url": "https://pubs2.ascee.org/index.php/IJRCS/article/download/1110/pdf#page=21",
+        "ref": "turn932878889search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Dumitrascu2011",
+    "action": "SEARCH",
+    "query_or_target": "\"Backstepping control of wheeled mobile robots\" Dumitrascu Filipescu Minzu 2011 DOI",
+    "results": [
+      {
+        "url": "https://www.researchgate.net/publication/252056969_Backstepping_control_of_wheeled_mobile_robots",
+        "ref": "turn839813062search0"
+      },
+      {
+        "url": "https://orcid.org/0000-0003-2619-8169",
+        "ref": "turn839813062search1"
+      },
+      {
+        "url": "https://aciee.ugal.ro/files/cercetare/rapoarte/Raport_activitate_AIE_2011.pdf#page=9",
+        "ref": "turn839813062search24"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "DeLuca1998",
+    "action": "SEARCH",
+    "query_or_target": "Springer \"Feedback Control of a Nonholonomic Car-Like Robot\" De Luca Oriolo Samson 1998 DOI",
+    "results": [
+      {
+        "url": "https://www.dis.uniroma1.it/~oriolo/pub.html",
+        "ref": "turn595977763search0"
+      },
+      {
+        "url": "https://www-sop.inria.fr/arobas/publications/publi/dos98-eng.html",
+        "ref": "turn595977763search1"
+      },
+      {
+        "url": "https://iris.uniroma1.it/handle/11573/246478",
+        "ref": "turn595977763search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Gu2017",
+    "action": "SEARCH",
+    "query_or_target": "site:kilthub.cmu.edu Tianyu Gu Improved Trajectory Planning On-Road Self-Driving Vehicles 2017",
+    "results": [
+      {
+        "url": "https://kilthub.cmu.edu/articles/journal_contribution/Task_Space_Regions_A_Framework_for_Pose-Constrained_Manipulation_Planning/6561131",
+        "ref": "turn298818674search0"
+      },
+      {
+        "url": "https://kilthub.cmu.edu/articles/book/Civil_Infrastructure_Planning_Investment_and_Pricing_Fundamental_Concepts_for_Owners_Engineers_Architects_and_Builders/28616147",
+        "ref": "turn298818674search1"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Meng2022",
+    "action": "SEARCH",
+    "query_or_target": "\"10.1109/JRFID.2022.3211565\" Meng IEEE",
+    "results": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902484/",
+        "ref": "turn852171311search0"
+      },
+      {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-75390-9_6",
+        "ref": "turn852171311search1"
+      },
+      {
+        "url": "https://scispace.com/papers/the-vehicle-testing-based-on-digital-twins-theory-for-ddlfy4gx",
+        "ref": "turn852171311search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Niu2024",
+    "action": "SEARCH",
+    "query_or_target": "\"Consensus Control with Safety Guarantee\" Niu Abdallah Hayajneh 10644196",
+    "results": [
+      {
+        "url": "https://research.uaeu.ac.ae/en/publications/consensus-control-with-safety-guarantee-an-application-to-the-kin/",
+        "ref": "turn416177903search0"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/383804800_Consensus_Control_with_Safety_Guarantee_An_Application_to_the_Kinematic_Bicycle_Model",
+        "ref": "turn416177903search1"
+      },
+      {
+        "url": "https://confcats-siteplex.s3.us-east-1.amazonaws.com/acc24/ACC_2024_Program_Booklet_Small2b_a7dbd0f5c9.pdf#page=86",
+        "ref": "turn416177903search14"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Mihai2012",
+    "action": "SEARCH",
+    "query_or_target": "",
+    "results": [],
+    "observation": "No results / query not exposed"
+  },
+  {
+    "citation_key": "Widyotriatmo2024",
+    "action": "SEARCH",
+    "query_or_target": "\"Leveraging digital twin for autonomous docking\" Widyotriatmo pdf repository ITB",
+    "results": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rob.22283",
+        "ref": "turn123356236search0"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/rob.22283",
+        "ref": "turn123356236search1"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/377067032_Leveraging_digital_twin_for_autonomous_docking_of_a_container_truck_with_stabilization_control",
+        "ref": "turn123356236search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Wu2025",
+    "action": "SEARCH",
+    "query_or_target": "\"A control strategy for point stabilization and trajectory tracking\" Wu 2025 pdf author",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0921889025001265",
+        "ref": "turn981863688search0"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921889025001265",
+        "ref": "turn981863688search1"
+      },
+      {
+        "url": "https://ouci.dntb.gov.ua/en/works/lDddVxWL/",
+        "ref": "turn981863688search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "NOAAmagnetic",
+    "action": "SEARCH",
+    "query_or_target": "NOAA magnetic field calculator declination historical 2016 official",
+    "results": [
+      {
+        "url": "https://www.ngdc.noaa.gov/geomag/calculators/declinationForm.shtml",
+        "ref": "turn338871824search0"
+      },
+      {
+        "url": "https://www.ngdc.noaa.gov/geomag/declination.shtml",
+        "ref": "turn338871824search1"
+      },
+      {
+        "url": "https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml",
+        "ref": "turn338871824search2"
+      }
+    ],
+    "observation": "Search hits only; review selected evidence in registry"
+  },
+  {
+    "citation_key": "Lin2023",
+    "action": "OPEN",
+    "query_or_target": "turn887816011search24",
+    "results": [
+      {
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3210.pdf#page=1",
+        "ref": "turn663805035view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Hassani2020",
+    "action": "OPEN",
+    "query_or_target": "https://ieeexplore.ieee.org/document/9318221",
+    "results": [
+      {
+        "url": "https://ieeexplore.ieee.org/document/9318221",
+        "ref": "turn469450196view0"
+      }
+    ],
+    "observation": "Challenge page"
+  },
+  {
+    "citation_key": "Dumitrascu2011",
+    "action": "OPEN",
+    "query_or_target": "turn839813062search0",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Rabbani2021",
+    "action": "OPEN",
+    "query_or_target": "turn977493617search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2079-9292/10/16/1992",
+        "ref": "turn391403664view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Petrov2025",
+    "action": "OPEN",
+    "query_or_target": "turn212911298search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2227-7390/13/1/1",
+        "ref": "turn199954201view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Li2024",
+    "action": "OPEN",
+    "query_or_target": "turn879924496search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2227-7390/12/13/1985",
+        "ref": "turn204615166view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Shen2024",
+    "action": "OPEN",
+    "query_or_target": "turn221320286search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-0825/13/10/399",
+        "ref": "turn605235791view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Ma2019",
+    "action": "OPEN",
+    "query_or_target": "turn518879363search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/1424-8220/19/21/4816",
+        "ref": "turn606138028view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Kang2025",
+    "action": "OPEN",
+    "query_or_target": "turn119305141search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-3417/15/2/800",
+        "ref": "turn254772641view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Freire2022",
+    "action": "OPEN",
+    "query_or_target": "turn915641594search26",
+    "results": [
+      {
+        "url": "https://arxiv.org/pdf/2204.08980#page=1",
+        "ref": "turn745834390view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Niu2024",
+    "action": "OPEN",
+    "query_or_target": "https://arxiv.org/pdf/2303.17584",
+    "results": [
+      {
+        "url": "https://arxiv.org/pdf/2303.17584",
+        "ref": "turn918919621view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Wu2025",
+    "action": "OPEN",
+    "query_or_target": "turn633821735search0",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Widyotriatmo2024",
+    "action": "OPEN",
+    "query_or_target": "turn596613327search1",
+    "results": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/rob.22283 ; rewritten summary of https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.22283",
+        "ref": "turn815638510view0"
+      }
+    ],
+    "observation": "Redirect; see registry for target"
+  },
+  {
+    "citation_key": "Andreev2023",
+    "action": "OPEN",
+    "query_or_target": "turn235138594search0",
+    "results": [
+      {
+        "url": "https://ieeexplore.ieee.org/abstract/document/10349567",
+        "ref": "turn181575736view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "He2023",
+    "action": "OPEN",
+    "query_or_target": "turn344771526search0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2076-0825/12/8/326",
+        "ref": "turn669710441view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Li2023",
+    "action": "OPEN",
+    "query_or_target": "turn713171790search0",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "DeLuca1998",
+    "action": "OPEN",
+    "query_or_target": "turn261933643search25",
+    "results": [
+      {
+        "url": "https://www.di.ens.fr/jean-paul.laumond/promotion/chap4.pdf#page=1",
+        "ref": "turn704368618view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Alwan2024",
+    "action": "OPEN",
+    "query_or_target": "turn200672978search23",
+    "results": [
+      {
+        "url": "https://ijtech.eng.ui.ac.id/download/article/6908#page=1",
+        "ref": "turn867061226view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Han2024",
+    "action": "OPEN",
+    "query_or_target": "turn769255269search26",
+    "results": [
+      {
+        "url": "https://bwang-ccny.github.io/files/Papers/LCSS-2024.pdf#page=1",
+        "ref": "turn673668190view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Hosseinnajad2024",
+    "action": "OPEN",
+    "query_or_target": "turn524321638search0",
+    "results": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s10846-024-02152-w",
+        "ref": "turn125129461view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Chaudhry2025",
+    "action": "OPEN",
+    "query_or_target": "turn580459642search25",
+    "results": [
+      {
+        "url": "https://cris.tuni.fi/ws/portalfiles/portal/153058037/Deep-BrownConrady_Prediction_of_Camera_Calibration_and_Distortion_Parameters_Using_Deep_Learning_and_Synthetic_Data.pdf#page=1",
+        "ref": "turn883490335view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Zhou2020",
+    "action": "OPEN",
+    "query_or_target": "turn695222067search23",
+    "results": [
+      {
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/1678/1/012022/pdf#page=2",
+        "ref": "turn583574551view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "OpenCV2024a",
+    "action": "OPEN",
+    "query_or_target": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+    "results": [
+      {
+        "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html ; rewritten summary of https://docs.opencv.org/4.13.0/dc/dbb/tutorial_py_calibration.html",
+        "ref": "turn304779415view0"
+      }
+    ],
+    "observation": "Redirect; see registry for target"
+  },
+  {
+    "citation_key": "OpenCV2024b",
+    "action": "OPEN",
+    "query_or_target": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html",
+    "results": [
+      {
+        "url": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html ; rewritten summary of https://docs.opencv.org/4.13.0/d9/d0c/group__calib3d.html",
+        "ref": "turn264949109view0"
+      }
+    ],
+    "observation": "Redirect; see registry for target"
+  },
+  {
+    "citation_key": "Mathworks2012",
+    "action": "OPEN",
+    "query_or_target": "turn424780538search0",
+    "results": [
+      {
+        "url": "https://www.mathworks.com/help/vision/ug/camera-calibration.html?s_tid=srchtitle_camera+calibration_3",
+        "ref": "turn958049405view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Mathworks2012b",
+    "action": "OPEN",
+    "query_or_target": "turn356302449search0",
+    "results": [
+      {
+        "url": "https://www.mathworks.com/help/vision/ug/evaluating-the-accuracy-of-single-camera-calibration.html",
+        "ref": "turn219712708view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "calibio2026",
+    "action": "OPEN",
+    "query_or_target": "turn319612148search0",
+    "results": [
+      {
+        "url": "https://calib.io/pages/camera-calibration-pattern-generator",
+        "ref": "turn595908221view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "epon2024",
+    "action": "OPEN",
+    "query_or_target": "turn679367337search0",
+    "results": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40799-023-00646-0",
+        "ref": "turn864406881view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "He2017",
+    "action": "OPEN",
+    "query_or_target": "turn749882509search22",
+    "results": [
+      {
+        "url": "https://backend.orbit.dtu.dk/ws/files/151866332/1_s2.0_S0273117716305221_main.pdf#page=2",
+        "ref": "turn832302875view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Mihai2012",
+    "action": "OPEN",
+    "query_or_target": "https://www.smashingrobotics.com/wheeled-mobile-robot-development-platforms-from-budget-to-full-featured/",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "FortiumGarra2022",
+    "action": "OPEN",
+    "query_or_target": "turn144010946search0",
+    "results": [
+      {
+        "url": "https://devforum.roblox.com/t/ackermann-steering-not-completely-working/2078380",
+        "ref": "turn240846520view0"
+      }
+    ],
+    "observation": "Challenge page"
+  },
+  {
+    "citation_key": "Gu2017",
+    "action": "OPEN",
+    "query_or_target": "turn458118669search24",
+    "results": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12254264/ImprovedTrajectoryPlanningforOnRoadSelfDrivingVehiclesVi.pdf#page=4",
+        "ref": "turn750677175view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Patruno2024",
+    "action": "OPEN",
+    "query_or_target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881323/",
+    "results": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881323/",
+        "ref": "turn585179622view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Azizi2021",
+    "action": "OPEN",
+    "query_or_target": "turn934003229search24",
+    "results": [
+      {
+        "url": "https://radar.brookes.ac.uk/radar/file/b1cbde9c-0951-4fa0-8072-e81d896846d7/1/6626842.pdf#page=1",
+        "ref": "turn361523429view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Meng2022",
+    "action": "OPEN",
+    "query_or_target": "https://doi.org/10.1109/JRFID.2022.3211565",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Bluemich2009",
+    "action": "OPEN",
+    "query_or_target": "turn788517159search0",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0009261409008070",
+        "ref": "turn390899075view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "SSM2019",
+    "action": "OPEN",
+    "query_or_target": "turn306795328search24",
+    "results": [
+      {
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ssm2019.pdf#page=1",
+        "ref": "turn652920448view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Wiech2019",
+    "action": "OPEN",
+    "query_or_target": "turn536521428search23",
+    "results": [
+      {
+        "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-142fd926-d9bd-4527-912d-f6159a43edb6/c/wiech_Overhead_vision_system_for_testing_swarms_and_groups_of_wheeled_robots.pdf#page=1",
+        "ref": "turn391782144view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Li2023",
+    "action": "OPEN",
+    "query_or_target": "turn713171790search24",
+    "results": [
+      {
+        "url": "https://www.sciengine.com/cfs/files/pdfs/view/2329-9266/9FC709346D7747DCAE15CACF95A0D6F1.pdf#page=1",
+        "ref": "turn691376928view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Hosseinnajad2024",
+    "action": "OPEN",
+    "query_or_target": "https://link.springer.com/content/pdf/10.1007/s10846-024-02152-w.pdf",
+    "results": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s10846-024-02152-w.pdf",
+        "ref": "turn937293306view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "DeLuca1998_metadata",
+    "action": "OPEN",
+    "query_or_target": "turn595977763search1",
+    "results": [
+      {
+        "url": "https://www-sop.inria.fr/arobas/publications/publi/dos98-eng.html",
+        "ref": "turn420539723view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Dumitrascu2011_metadata",
+    "action": "OPEN",
+    "query_or_target": "turn839813062search24",
+    "results": [
+      {
+        "url": "https://aciee.ugal.ro/files/cercetare/rapoarte/Raport_activitate_AIE_2011.pdf#page=9",
+        "ref": "turn597629542view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Gu2017_cover",
+    "action": "OPEN",
+    "query_or_target": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12254264/ImprovedTrajectoryPlanningforOnRoadSelfDrivingVehiclesVi.pdf",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Hassani2020_crossref",
+    "action": "OPEN",
+    "query_or_target": "https://api.crossref.org/works/10.1109/IC_ASET49463.2020.9318221",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Meng2022_crossref",
+    "action": "OPEN",
+    "query_or_target": "https://api.crossref.org/works/10.1109/JRFID.2022.3211565",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Han2024_arxiv",
+    "action": "OPEN",
+    "query_or_target": "https://arxiv.org/pdf/2408.10941",
+    "results": [
+      {
+        "url": "https://arxiv.org/pdf/2408.10941",
+        "ref": "turn467305087view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Chaudhry2025_arxiv",
+    "action": "OPEN",
+    "query_or_target": "https://arxiv.org/pdf/2501.14510v1",
+    "results": [],
+    "observation": "Open failed"
+  },
+  {
+    "citation_key": "Niu2024_metadata",
+    "action": "OPEN",
+    "query_or_target": "turn416177903search0",
+    "results": [
+      {
+        "url": "https://research.uaeu.ac.ae/en/publications/consensus-control-with-safety-guarantee-an-application-to-the-kin/",
+        "ref": "turn783855650view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Wiech2019_metadata",
+    "action": "OPEN",
+    "query_or_target": "turn536521428search0",
+    "results": [
+      {
+        "url": "https://www.jamris.org/index.php/JAMRIS/article/view/494",
+        "ref": "turn122455565view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "FortiumGarra2022_search",
+    "action": "OPEN",
+    "query_or_target": "turn144010946search0",
+    "results": [
+      {
+        "url": "https://devforum.roblox.com/t/ackermann-steering-not-completely-working/2078380",
+        "ref": "turn562767334view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Wu2025_abstract",
+    "action": "OPEN",
+    "query_or_target": "turn633821735search1",
+    "results": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921889025001265",
+        "ref": "turn611558574view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Gu2017",
+    "action": "OPEN",
+    "query_or_target": "turn750677175view0",
+    "results": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12254264/ImprovedTrajectoryPlanningforOnRoadSelfDrivingVehiclesVi.pdf#page=4",
+        "ref": "turn283643763view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "DeLuca1998",
+    "action": "OPEN",
+    "query_or_target": "turn704368618view0",
+    "results": [
+      {
+        "url": "https://www.di.ens.fr/jean-paul.laumond/promotion/chap4.pdf#page=1",
+        "ref": "turn365993002view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Han2024",
+    "action": "OPEN",
+    "query_or_target": "turn673668190view0",
+    "results": [
+      {
+        "url": "https://bwang-ccny.github.io/files/Papers/LCSS-2024.pdf#page=1",
+        "ref": "turn818055288view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Chaudhry2025",
+    "action": "OPEN",
+    "query_or_target": "turn883490335view0",
+    "results": [
+      {
+        "url": "https://cris.tuni.fi/ws/portalfiles/portal/153058037/Deep-BrownConrady_Prediction_of_Camera_Calibration_and_Distortion_Parameters_Using_Deep_Learning_and_Synthetic_Data.pdf#page=1",
+        "ref": "turn691450337view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "He2017",
+    "action": "OPEN",
+    "query_or_target": "turn832302875view0",
+    "results": [
+      {
+        "url": "https://backend.orbit.dtu.dk/ws/files/151866332/1_s2.0_S0273117716305221_main.pdf#page=2",
+        "ref": "turn386433031view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Petrov2025",
+    "action": "OPEN",
+    "query_or_target": "turn199954201view0",
+    "results": [
+      {
+        "url": "https://www.mdpi.com/2227-7390/13/1/1",
+        "ref": "turn799067781view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Dumitrascu2011",
+    "action": "OPEN",
+    "query_or_target": "turn597629542view0",
+    "results": [
+      {
+        "url": "https://aciee.ugal.ro/files/cercetare/rapoarte/Raport_activitate_AIE_2011.pdf#page=9",
+        "ref": "turn747648819view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Mathworks2012b",
+    "action": "OPEN",
+    "query_or_target": "turn219712708view0",
+    "results": [
+      {
+        "url": "https://www.mathworks.com/help/vision/ug/evaluating-the-accuracy-of-single-camera-calibration.html",
+        "ref": "turn293159391view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  },
+  {
+    "citation_key": "Wiech2019",
+    "action": "OPEN",
+    "query_or_target": "turn122455565view0",
+    "results": [
+      {
+        "url": "https://www.jamris.org/index.php/JAMRIS/article/view/494",
+        "ref": "turn948450206view0"
+      }
+    ],
+    "observation": "Web text returned; not proof of full-text reading"
+  }
+]

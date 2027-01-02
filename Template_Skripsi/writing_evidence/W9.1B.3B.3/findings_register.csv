@@ -1,0 +1,11 @@
+﻿finding_id,severity,scope,finding,action
+BSC-01,HIGH,MAP-0068,Zhang2024 source-topic mismatch at backstepping/SMC claim.,Review intended source; preserve kinematics occurrence MAP-0039.
+BSC-02,HIGH,NUM-01 to NUM-07,Hassani2020 numeric gains and scenarios cannot be verified. Related 2023 paper has exact narrative match and potential Table 2 discrepancy.,"Obtain original 2020 PDF; visually verify 2023 table, do not invent replacement values."
+BSC-03,HIGH,BSC-EQ-05;BSC-EQ-09,Reference-dependent tracking law can fail full pose stabilization for fixed reference; actual thesis BSC unavailable.,Check exact equations/code and stationary-goal behavior algebraically before conclusion.
+BSC-04,HIGH,BSC-EQ-08;BSC-EQ-10,"Continuous independent-input proof does not cover bounded-steering, switching, sampled CLMR.",Separate nominal proof and applied constraints for both methods.
+BSC-05,MEDIUM,MAP-0064;BSC-EQ-01 to 04,Strict feedback template not equivalent to CLMR dynamics without transformation; composite V and assumptions necessary.,"Include model-specific derivation, nonzero input coefficient and domain."
+BSC-06,MEDIUM,MAP-0009;BSC-EQ-06;BSC-EQ-07,BSC can handle point stabilization via specialized formulations.,Do not claim inherent inferiority or only tracking capability.
+BSC-07,MEDIUM,MAP-0024;MAP-0065;MAP-0066,GA optimization and larger formula count do not prove online computational burden.,Describe as methodological distinction; avoid unmeasured runtime claims.
+BSC-08,MEDIUM,Dumitrascu2011,Author-uploaded conference copy includes fourth author not in .bib.,Verify author order; metadata proposal only.
+BSC-09,INFO,Hassani2020,Official abstract and metadata now accessible. PDF/figures remain restricted; no withdrawal notice observed.,"Update access ledger in future handoff, prior withdrawal signal unconfirmed."
+BSC-10,INFO,CMP-01 to CMP-10,Comparator fairness review pending project files.,Codex inspect implementation read-only before making any corrections.

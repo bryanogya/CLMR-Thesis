@@ -1,0 +1,24 @@
+figure_id,chapter,label,asset_or_embedded,figure_class,source_or_ownership,technical_status,provenance_status,closure_status,severity,remaining_action
+F001,II,fig:car-like_mr,images/clmr.png,EXTERNAL,JetsonHacks2018,CONCEPTUALLY_CONSISTENT,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and reuse terms
+F002,II,fig:ackermann_steer,images/ackermann.png,EXTERNAL,Ma2019,CONSISTENT_WITH_ACKERMANN_EQUATIONS,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and permission
+F003,II,fig:bicycle kinematic,images/bicycle-kinematic-model.png,EXTERNAL,Gu2017,CONSISTENT_WITH_BICYCLE_MODEL,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and permission
+F004,II,fig:lyapunov_control,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONCEPTUALLY_CONSISTENT,AUTHOR_CREATED,RESOLVED,INFO,none
+F005,II,fig:lyapunov_graph,images/lyapunov_graph.png,EXTERNAL,Hilhorst2015,CONCEPTUAL_ONLY,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and reuse terms
+F006,II,fig:asymptotic_stability,images/asymptotic.eps,EXTERNAL,Azizi2021,DOMAIN_QUALIFIED_CONCEPTUAL,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and reuse terms
+F007,II,fig:unicycle_complete_polar,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONSISTENT_WITH_POLAR_CONVENTION,AUTHOR_CREATED,RESOLVED,INFO,none
+F008,II,fig:rad-dist,images/rad-dist.png,EXTERNAL,Shipitko2018,CONSISTENT_WITH_BROWN_CONRADY_CONTEXT,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and reuse terms
+F009,II,fig:tang-dist,images/tang-dist.png,EXTERNAL,Shipitko2018,CONSISTENT_WITH_BROWN_CONRADY_CONTEXT,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and reuse terms
+F010,II,fig:pinhole_focal,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONCEPTUAL_GEOMETRY,AUTHOR_CREATED,RESOLVED,INFO,none
+F011,II,fig:chessboard,images/chessboard.pdf,EXTERNAL,calibio2026,CONSISTENT_WITH_CALIBRATION_METHOD,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify generator provenance and terms
+F012,II,fig:contoh_aruco,images/contoh_aruco.png,EXTERNAL,GarridoJurado2014,CONSISTENT_WITH_ARUCO_CONTEXT,EXTERNAL_SOURCE_NOT_FULLY_VERIFIED,OPEN_LIMITATION,MEDIUM,verify visual match and permission
+F013,III,fig:flowchart_penelitian,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONSISTENT,AUTHOR_CREATED,RESOLVED,INFO,none
+F014,III,fig:robot_umum,images/iso-dim-nobg.png;images/samping-dim-nobg.png,CAD_DERIVED,thesis/project design,CAD_SCOPE_ONLY,PROJECT_DERIVED,RESOLVED_WITH_SCOPE,INFO,retain CAD-derived qualification
+F015,III,fig:kinematic model,images/diagram-pcs1.png,AUTHOR_CREATED_RASTER,user confirmed self-created,CONSISTENT_WITH_BICYCLE_CONTEXT,AUTHOR_CONFIRMED_SELF_CREATED,RESOLVED,INFO,none
+F016,III,fig:setup_3d_iso,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONCEPTUAL_CAMERA_SETUP,AUTHOR_CREATED,RESOLVED_WITH_LIMITATION,MEDIUM,validate marker offset and parallax physically
+F017,III,fig:alur_aruco,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,IMPLEMENTATION_FLOW_CONSISTENT,AUTHOR_CREATED,RESOLVED_WITH_LIMITATION,HIGH,validate marker-to-rear-axle transformation
+F018,III,fig:error_model,images/diagram-pcs.png,AUTHOR_CREATED_RASTER,user confirmed self-created,CONSISTENT_WITH_POLAR_CONTEXT,AUTHOR_CONFIRMED_SELF_CREATED,RESOLVED,INFO,none
+F019,III,fig:blok-sistem,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONSISTENT_WITH_SIMULATION_AND_PLANNED_PHYSICAL_SPLIT,AUTHOR_CREATED,RESOLVED_WITH_SCOPE,INFO,retain no-physical-validation qualification
+F020,III,fig:software_architecture,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,PLANNED_PHYSICAL_ARCHITECTURE,AUTHOR_CREATED,RESOLVED_WITH_LIMITATION,MEDIUM,physical latency and hardware loop remain unvalidated
+F021,III,fig:flowchart_parking,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONSISTENT_WITH_GOAL_STATE_MACHINE,AUTHOR_CREATED,RESOLVED_WITH_SCOPE,INFO,retain implementation-qualified interpretation
+F022,III,fig:skenario_1_dual,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONCEPTUAL_SCENARIO,AUTHOR_CREATED,RESOLVED,INFO,none
+F023,III,fig:skenario_2_offset,TikZ,AUTHOR_CREATED_DIAGRAM,author manuscript,CONCEPTUAL_SCENARIO,AUTHOR_CREATED,RESOLVED,INFO,none

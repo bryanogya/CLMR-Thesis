@@ -1,0 +1,4 @@
+﻿mapping_id,asset,source,locator,status,action
+MAP-0034,images/clmr.png,JetsonHacks2018,RACECAR/J official project page,SOURCE_LOCATED_LOCAL_IMAGE_NOT_INSPECTED,Compare actual image against source; record adaptation or reproduction and rights/credit in W9.2.
+MAP-0038,images/ackermann.png,Ma2019,Fig.3 section 2.3.2,SOURCE_LOCATED_LOCAL_IMAGE_NOT_INSPECTED,Compare actual image against source; record adaptation or reproduction and rights/credit in W9.2.
+MAP-0042,images/bicycle-kinematic-model.png,Gu2017,Fig.3.1 p.24,SOURCE_LOCATED_LOCAL_IMAGE_NOT_INSPECTED,Compare actual image against source; record adaptation or reproduction and rights/credit in W9.2.

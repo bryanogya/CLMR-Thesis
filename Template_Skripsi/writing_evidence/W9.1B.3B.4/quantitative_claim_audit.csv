@@ -1,0 +1,10 @@
+﻿id,source,metric,value,unit,scope,status
+Q01,He2017,Signed mean East/North/Up,99.2 / -35.5 / -395.0,m,Table 1 standard Rx BDS+GPS combined,CORRECT_RECEIVER_AND_METRIC
+Q02,He2017,Signed mean East/North/Up,6.2 / 4.7 / 16.3,m,Table 1 enhanced Rx GPS alone,SOURCE_SPECIFIC
+Q03,Wiech2019,Position uncertainty x/y,2 / 3,mm,Authors' experimental setup,NOT_MEAN_EUCLIDEAN
+Q04,Wiech2019,Orientation uncertainty,0.02 rad ≈ 1.146 deg,rad / deg,Authors' setup,NOT_GUARANTEED_BOUND
+Q05,Wiech2019,Position threshold discussed,<5 within 4,cm / m,"Comparison with cited work, authors discuss own result",NOT_MEAN
+Q06,W8C.2E.2 conversation summary,Global pointwise MRE,0.22642292156824415,px,"50 valid images, 2700 points per prior report",REPORTED_NOT_RECOMPUTED
+Q07,W8C.2E.2 conversation summary,Global RMSE,0.6351692537533118,px,Same prior report,REPORTED_NOT_RECOMPUTED
+Q08,W8C.2E.2 conversation summary,Legacy aggregate,0.04277139531449478,px,Same prior report,NOT_COMPARABLE_AS_GLOBAL_MRE
+Q09,Conditional geometry illustration,Hypothetical parallax,0.0695187166,m,"Camera height 2 m, marker height 0.13 m, 1 m radial offset; not actual setup",ILLUSTRATIVE_ONLY

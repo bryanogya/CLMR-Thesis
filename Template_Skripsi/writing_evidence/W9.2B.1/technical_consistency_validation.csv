@@ -1,0 +1,5 @@
+figure_id,notation_check,model_check,manuscript_consistency,experimental_claim_risk,severity,validation_result
+F005,"V(x), x, positive definite",PASS,PASS,"arrows are explicitly not simulation trajectories",INFO,PASS
+F006,"delta, epsilon, x-bar",PASS,PASS,"caption and paragraph exclude global CLMR interpretation",MEDIUM,PASS
+F008,"x_n, y_n, p_n, p_d, Delta_r",PASS,PASS,"coordinates are explicitly normalized",MEDIUM,PASS
+F009,"x_n, y_n, p_n, p_d, Delta_t, p_1, p_2",PASS,PASS,"coordinates are explicitly normalized",MEDIUM,PASS

@@ -1,0 +1,3 @@
+limitation_id,description,location,status,severity,follow_up
+L-001,"The restored original flowchart does not fully represent the implemented Goal 2 terminal logic.","bab3.tex:813-870",RETAINED_BY_USER_DECISION,MEDIUM,"Document in final manuscript notes or revisit only with explicit approval."
+L-002,"The flowchart is conceptual and omits confirmation duration, hold duration, timeout, and metric recording.","bab3.tex:871 and surrounding protocol narrative",RETAINED,"INFO","Keep detailed protocol in methodology prose."

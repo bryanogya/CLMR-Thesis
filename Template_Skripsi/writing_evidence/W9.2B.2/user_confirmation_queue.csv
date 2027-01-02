@@ -1,0 +1,3 @@
+queue_id,asset,question,reason,requested_user_evidence,impact_if_unresolved
+UQ-001,images/diagram-pcs1.png,Apakah gambar ini dibuat sendiri atau berasal dari sumber eksternal?,no ownership/provenance record was found,authoring file or explicit ownership confirmation,retain as unresolved provenance; do not replace automatically
+UQ-002,images/diagram-pcs.png,Apakah gambar ini dibuat sendiri atau berasal dari sumber eksternal?,no ownership/provenance record was found,authoring file or explicit ownership confirmation,retain as unresolved provenance; do not replace automatically

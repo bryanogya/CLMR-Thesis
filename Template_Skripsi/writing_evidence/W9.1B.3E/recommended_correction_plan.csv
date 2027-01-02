@@ -1,0 +1,5 @@
+plan_id,finding_id,priority,action,scope,approval_required,do_not_do,status
+ECP-001,E-001,P1,"Add explicit gain provenance to each final result manifest or retain source-level gain manifest",final runner/reporting only,YES,"do not rerun 240 simulations or alter frozen results",PENDING_APPROVAL
+ECP-002,E-002,P0,"Define measured rigid-body transform from marker frame to rear-axle control point and document camera-plane/elevation treatment",physical localization methodology and implementation,YES,"do not estimate offset from current logs or modify code in this phase",PENDING_APPROVAL
+ECP-003,E-003,P1,"Use path_length_ratio_thesis consistently in manuscript tables and retain legacy reciprocal only as a named compatibility field",reporting/manuscript,YES,"do not recompute or replace frozen results in this phase",PENDING_APPROVAL
+ECP-004,E-004,P2,"Retire or isolate legacy integration modules after confirming no downstream consumer",production code,YES,"do not remove or modify legacy modules now",PENDING_APPROVAL

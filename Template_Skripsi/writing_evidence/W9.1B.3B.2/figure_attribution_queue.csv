@@ -1,0 +1,3 @@
+﻿mapping_id,asset,source,source_figure,status,action
+MAP-0053,images/lyapunov_graph.png,Hilhorst2015,"Figure 2.1, p.11",CANDIDATE_MATCH_ASSET_ABSENT,"Compare image, verify reuse terms and caption."
+MAP-0059,images/asymptotic.eps,Azizi2021,"Figure 2(b), p.5; ref. [44] Medio and Lines, Nonlinear Dynamics: A Primer, 2001",CANDIDATE_MATCH_ASSET_ABSENT,"Compare image, trace original, verify figure license."

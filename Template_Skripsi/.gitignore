@@ -13,6 +13,7 @@
 *.blg
 *.bcf
 *.run.xml
+*.zip
 
 # Temporary files
 *.tmp

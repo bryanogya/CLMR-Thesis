@@ -1,0 +1,6 @@
+limitation_id,scope,related_figures,status,severity,phase_dependency,description
+L001,external provenance,F001;F002;F003;F005;F006;F008;F009;F011;F012,OPEN,MEDIUM,W9.3 or manual rights review,visual identity and license/permission have not been independently established
+L002,physical geometry,F016;F017,OPEN,HIGH,physical validation,marker-to-rear-axle rigid-body offset is not shown as implemented or physically validated
+L003,planar mapping,F016;F017,OPEN,MEDIUM,physical validation,parallax due to marker height versus homography plane has not been measured
+L004,physical architecture,F019;F020,OPEN,MEDIUM,physical validation,latency,marker loss handling,actuator calibration, and hardware loop performance remain unvalidated
+L005,simulation interpretation,F014;F021;F022;F023,OPEN,LOW,none,conceptual or CAD figures do not establish physical collision avoidance or global stability

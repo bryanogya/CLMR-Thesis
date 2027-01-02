@@ -1,0 +1,25 @@
+figure_id,source_identity,source_type,source_figure_locator,source_evidence,visual_match_status,attribution_status,license_permission_status,severity,action
+F001,JetsonHacks2018,RACECAR/J project page,not independently identified in W9.1B.3C,local asset exists; baseline source located,NOT_INSPECTED,caption citation present,LICENSE_NOT_VERIFIED,MEDIUM,compare local image with source and record reuse or adaptation terms
+F002,Ma2019,publication,Figure 3 section 2.3.2 per baseline,baseline locator only,NOT_INSPECTED,caption citation present,LICENSE_NOT_VERIFIED,MEDIUM,verify exact figure and permission or redraw
+F003,Gu2017,publication,Figure 3.1 p.24 per baseline,baseline locator only,NOT_INSPECTED,caption citation present,LICENSE_NOT_VERIFIED,MEDIUM,verify exact figure and permission or redraw
+F004,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain and ensure equations remain consistent
+F005,Hilhorst2015,publication,Figure 2.1 p.11 per baseline,candidate match not independently inspected,UNVERIFIED,caption citation present,LICENSE_NOT_VERIFIED,HIGH,locate source figure and verify identity and reuse terms
+F006,Azizi2021,publication,Figure 2(b) p.5 per baseline,candidate match and upstream reference noted,UNVERIFIED,caption citation present,LICENSE_NOT_VERIFIED,HIGH,trace original figure and obtain permission or redraw
+F007,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain and verify polar convention
+F008,Shipitko2018,thesis or publication candidate,not specified in current asset,baseline says full PDF and exact figure unavailable,UNVERIFIED,caption citation present,LICENSE_NOT_VERIFIED,HIGH,obtain source and verify exact figure or replace with original diagram
+F009,Shipitko2018,thesis or publication candidate,not specified in current asset,baseline says full PDF and exact figure unavailable,UNVERIFIED,caption citation present,LICENSE_NOT_VERIFIED,HIGH,obtain source and verify exact figure or replace with original diagram
+F010,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain as conceptual derivation
+F011,calibio2026,official pattern generator,pattern output not independently verified,local PDF exists,NOT_INSPECTED,caption citation present,TERMS_NOT_VERIFIED,MEDIUM,verify generator version and attribution terms
+F012,GarridoJurado2014,publication,article marker illustration candidate,baseline says local image unverified,NOT_INSPECTED,caption citation present,LICENSE_NOT_VERIFIED,MEDIUM,compare source figure or generate an independently authored marker example
+F013,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+F014,not applicable,CAD-derived,not applicable,local assets exist and are referenced,NOT_APPLICABLE,not required,project-owned asset status not separately licensed,INFO,retain with CAD-derived qualification
+F015,not established,author-created or unverified raster,not applicable,local asset exists but provenance not recorded,UNVERIFIED,caption has no citation,LICENSE_NOT_VERIFIED,MEDIUM,document authoring source or redraw
+F016,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain with geometry limitation
+F017,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain; implementation correspondence remains evidence-dependent
+F018,not established,author-created or unverified raster,not applicable,local asset exists but provenance not recorded,UNVERIFIED,caption has no citation,LICENSE_NOT_VERIFIED,MEDIUM,document authoring source or redraw
+F019,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+F020,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+F021,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+F022,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+F023,not applicable,author-created TikZ,not applicable,source is manuscript code,NOT_APPLICABLE,not required,author-created,INFO,retain
+

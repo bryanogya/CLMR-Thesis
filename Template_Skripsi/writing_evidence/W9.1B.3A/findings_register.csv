@@ -1,0 +1,8 @@
+﻿finding_id,severity,scope,finding,action
+B3A-001,HIGH,retrieval,Five priority sources lack directly accessible full document in current search route. No scientific conclusion.,"Manual authorized access for Hassani2020, Dumitrascu2011, Wu2025, Widyotriatmo2024, Andreev2023."
+B3A-002,MEDIUM,metadata,DeLuca1998 is a chapter by three authors; originating title duplicated and editor listed as author.,Prepare correction in W9.1C after review.
+B3A-003,MEDIUM,metadata,Article DOI for epon2024 has figure path appended in local entry. Han2024 and Chaudhry2025 published versions found.,Review proposed metadata actions before changing bibliography.
+B3A-004,MEDIUM,mapping,MAP-0001 / CMD-0001 / AC-0001 Lin2023 points to the following CLMR-selection sentence while citation appears in preceding logistics/manufacturing statement.,Recheck citation scope against original paragraph in B3B before assigning support; do not overwrite corrected evidence.
+B3A-005,MEDIUM,version,OpenCV and MathWorks current pages do not establish archived years; calib.io live page has unverified year.,Pin version and verify historical date or document accessed version.
+B3A-006,INFO,historical,Seven affected records are not cited in Bab I–III; NOAA and Nobody lack sufficient identity fields.,Preserve entries; review only if another chapter uses them.
+B3A-007,MEDIUM,source integrity,"Hassani2020 secondary aggregation presented an unconfirmed withdrawal label, no official notice verified.",Check official IEEE record/Crossmark with institutional access; do not mark retracted or use as verified meanwhile.

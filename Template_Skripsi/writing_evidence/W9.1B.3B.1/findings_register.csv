@@ -1,0 +1,7 @@
+﻿id,severity,finding,action
+B3B1-001,MEDIUM,Ghosn2024 uses CoG model; Eq.bicycle uses rear axle reference,Cite Gu2017 and/or Shen2024 directly at Eq.bicycle; retain Ghosn as conceptual support.
+B3B1-002,HIGH_PRIORITY_CHECK,Inner physical steering cap and equivalent bicycle delta cap differ if hardware cap is 30 degrees at inner wheel,"Verify definitions and parameters in simulator, firmware, implementation and manuscript before concluding consistency; no code modification."
+B3B1-003,MEDIUM,"Two sentence-scope mapping anomalies MAP-0001 and MAP-0040, plus caption-only mappings MAP-0034, MAP-0038, MAP-0042",Correct claim mapping in later approved evidence; inspect actual TeX and local figures.
+B3B1-004,MEDIUM,Zhang supports rolling/slip discussion but not direct localization accuracy claim and uses approximate geometry,Cite Ma or Kang for exact geometry and separate odometry-specific citation/qualification.
+B3B1-005,LOW,Definition of lateral motion and dynamics wording may overgeneralize,"Use kinematic motion, no instantaneous lateral motion at rear-axle midpoint, not no net lateral displacement."
+B3B1-006,INFO,Tamakloe publisher PDF not retrieved; disclaimer is original scope decision; 3 local figure assets unavailable,Do not assert full text or exact attribution; queue figure review.

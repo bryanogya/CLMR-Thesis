@@ -1,0 +1,17 @@
+﻿id,evidence,resolution,status
+R01,B3A manual Dumitrascu2011 vs B3B.3 author copy,"Later inspected author copy resolves retrieval-only limitation, four authors proposal still needs publisher check.",RESOLVED_ACCESS_ONLY
+R02,B3A Hassani2020 secondary withdrawal vs B3B.3 official abstract,"No official withdrawal notice confirmed; retain uncertainty, PDF and numerical claims open.",OPEN_INTEGRITY_AND_ACCESS
+R03,B3B.1 Zhang2024 MAP-0039 vs B3B.3 MAP-0068,"Different occurrences, qualified chassis support versus BSC mismatch. No global removal.",RESOLVED_SCOPE
+R04,B3B.2 Petrov MAP-0048 vs B3B.5 MAP-0012,"Different claims: Brockett/linearization context versus local tracking proof, no stationary stabilization theorem.",RESOLVED_SCOPE
+R05,B3B.2 Wu MAP-0052 vs B3B.5 Wu multiple,"Both limited to abstract/excerpts, numbers and theorem open; velocity saturation explicitly mentioned.",OPEN_ACCESS
+R06,B3B.1–3 independent v and omega vs Ackermann,"Nominal unicycle proof not bounded steering implementation; common C01 gate, no actual project defect confirmed.",OPEN_PROJECT_CHECK
+R07,B3B.2 polar beta convention,"Two conditional sign variants, no code access; do not pick convention or issue patch.",OPEN_PROJECT_CHECK
+R08,B3B.4 snapshot architecture vs older conversation,"Snapshot excludes physical encoder/odometry, older proposal stale unless user confirms change; inspect actual branch.",OPEN_PROJECT_CHECK
+R09,B3B.4 MRE vs legacy OpenCV tutorial,"Pointwise MRE and RMSE W8C.2E.2 retained; legacy separate compatibility metric, not equal.",RESOLVED_DEFINITION_ONLY
+R10,B3B.3 Hassani2023 narrative vs table,"Different paper, table extraction discrepancy unverified visually; no reassignment to 2020.",OPEN_SOURCE_CHECK
+R11,B3B.4 Chaudhry sign prose/caption,Use explicit forward normalized model; no automatic coefficient sign change.,OPEN_NOTATION_CHECK
+R12,B3B.5 Li MAP-0018 historical text begins with Wu result,Reviewed target Li table row 2; corrected scope ledger only; inspect current TeX.,RESOLVED_EVIDENCE_SCOPE
+R13,B3B.5 Galeli title PDF vs landing,"Same DOI, two title variants; verify cited edition, no automatic replacement.",OPEN_METADATA
+R14,B3A priority access vs B3B claim evidence,Route found is not support; retain distinct retrieval status and claim assessment.,RESOLVED_CLASSIFICATION
+R15,B3B.4 Wiech <5cm vs source uncertainty,Quantitative misattribution distinct from supported method; no global rejection of source.,RESOLVED_SCOPE
+R16,B3B.5 Chenn 0.032 / 0.038 m vs final pose metrics,Mean lateral tracking verified; no direct comparison with final pose error.,RESOLVED_SCOPE

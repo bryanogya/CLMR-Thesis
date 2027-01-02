@@ -1,0 +1,2 @@
+audit_id,scope,result,method,limitation
+FTA-0001,99 citation occurrences,NO_EXPLICIT_CITATION_OCCURRENCE_IDENTIFIED_AS_FIGURE_OR_TABLE_ATTRIBUTION,citation_inventory command and claim excerpt review,This does not audit uncited image provenance; manual manuscript figure review remains required.

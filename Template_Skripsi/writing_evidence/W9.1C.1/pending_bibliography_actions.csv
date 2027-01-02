@@ -1,0 +1,9 @@
+key,action,reason,priority,phase
+Wu2025,Verify full metadata and quantitative claims,Exact convergence values are not retained as verified,MEDIUM,W9.1C.2
+He2017,Verify source identity and numeric GPS context,Exact error figures were removed from manuscript,HIGH,W9.1C.2
+Li2024,Verify quantitative velocity/torsion claims,Exact values were removed,HIGH,W9.1C.2
+Hassani2020,Verify gains and convergence claims,Exact gains and convergence values were removed,HIGH,W9.1C.2
+Chenn2024,Verify NMPC numerical comparison,Specific RMSE and time values were removed,MEDIUM,W9.1C.2
+Wiech2019,Verify accuracy and experimental scope,Accuracy was not generalized,MEDIUM,W9.1C.2
+Tang2025,Verify retained percentage-level statements and context,Only qualified general findings remain,MEDIUM,W9.1C.2
+Zhang2024,Verify cited backstepping/SMC scope,Full claim alignment remains pending,LOW,W9.1C.2

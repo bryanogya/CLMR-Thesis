@@ -1,0 +1,100 @@
+claim_id,chapter,citation_key,claim_classification,claim_level_status,assessment_basis,severity,manual_followup
+CLM-0001,bab1.tex,Lin2023,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0002,bab1.tex,Zotou2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0003,bab1.tex,Hong2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0004,bab1.tex,Schumann2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0005,bab1.tex,Chenn2024,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0006,bab1.tex,Duong2025,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0007,bab1.tex,Wu2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0008,bab1.tex,Dumitrascu2011,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0009,bab1.tex,Rabbani2021,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0010,bab1.tex,Hassani2020,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0011,bab1.tex,Li2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0012,bab1.tex,Petrov2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0013,bab1.tex,Wu2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0014,bab1.tex,Stefanoni2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0015,bab1.tex,He2017,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0016,bab1.tex,Wiech2019,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0017,bab2.tex,Wu2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0018,bab2.tex,Li2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0019,bab2.tex,Hassani2020,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0020,bab2.tex,Chenn2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0021,bab2.tex,Wiech2019,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0022,bab2.tex,Wu2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0023,bab2.tex,Li2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0024,bab2.tex,Hassani2020,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0025,bab2.tex,Chenn2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0026,bab2.tex,Wiech2019,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0027,bab2.tex,Wu2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0028,bab2.tex,Li2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0029,bab2.tex,Hassani2020,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0030,bab2.tex,Chenn2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0031,bab2.tex,Wiech2019,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0032,bab2.tex,Tamakloe2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0033,bab2.tex,Shen2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0034,bab2.tex,JetsonHacks2018,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0035,bab2.tex,Tang2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0036,bab2.tex,Chenn2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0037,bab2.tex,Kang2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0038,bab2.tex,Ma2019,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0039,bab2.tex,Zhang2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0040,bab2.tex,Freire2022,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0041,bab2.tex,Niu2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0042,bab2.tex,Gu2017,SOURCE_DERIVED_EQUATION,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0043,bab2.tex,Ghosn2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0044,bab2.tex,Jia2023,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0045,bab2.tex,Chen2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0046,bab2.tex,Romanov2021,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0047,bab2.tex,Patruno2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0048,bab2.tex,Petrov2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0049,bab2.tex,Alwan2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0050,bab2.tex,DeLuca1998,SOURCE_DERIVED_EQUATION,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0051,bab2.tex,Li2023,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0052,bab2.tex,Wu2025,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0053,bab2.tex,Hilhorst2015,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0054,bab2.tex,Hilhorst2015,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0055,bab2.tex,Sontag1998,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0056,bab2.tex,Moorthy2023,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0057,bab2.tex,Shahab2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0058,bab2.tex,Khalil2002,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0059,bab2.tex,Azizi2021,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0060,bab2.tex,Han2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0061,bab2.tex,Hosseinnajad2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0062,bab2.tex,Widyotriatmo2024,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0063,bab2.tex,Andreev2023,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0064,bab2.tex,Dumitrascu2011,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0065,bab2.tex,Hassani2020,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0066,bab2.tex,Hassani2020,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0067,bab2.tex,He2023,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0068,bab2.tex,Zhang2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0069,bab2.tex,Joon2023,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0070,bab2.tex,Silva2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0071,bab2.tex,Yin2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0072,bab2.tex,Konecny2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0073,bab2.tex,Silva2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0074,bab2.tex,Silva2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0075,bab2.tex,Zhou2020,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0076,bab2.tex,Basler2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0077,bab2.tex,Chaudhry2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0078,bab2.tex,Chaudhry2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0079,bab2.tex,Shipitko2018,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0080,bab2.tex,Chaudhry2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0081,bab2.tex,Shipitko2018,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0082,bab2.tex,Bakti2016,SOURCE_DERIVED_EQUATION,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0083,bab2.tex,OpenCV2024a,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0084,bab2.tex,calibio2026,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0085,bab2.tex,OpenCV2024a,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0086,bab2.tex,OpenCV2024b,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0087,bab2.tex,Mathworks2012,SOURCE_DERIVED_EQUATION,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0088,bab2.tex,Mathworks2012b,SOURCE_DERIVED_EQUATION,UNVERIFIED_SOURCE_IDENTITY,Identity unresolved in W9.1B.1.,MEDIUM,YES
+CLM-0089,bab2.tex,epon2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Source access was unavailable or rate-limited.,MEDIUM,YES
+CLM-0090,bab2.tex,Kim2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0091,bab2.tex,GarridoJurado2014,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0092,bab2.tex,Wiech2019,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0093,bab2.tex,Wiech2019,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0094,bab2.tex,DeCarvalho2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0095,bab2.tex,Mehallel2024,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0096,bab2.tex,Ibrahim2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0097,bab2.tex,Galeli2025,EXTERNAL_SCIENTIFIC_CLAIM,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0098,bab2.tex,Hung2024,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES
+CLM-0099,bab2.tex,Neeharika2025,IMPLEMENTATION_SPECIFIC_STATEMENT,UNVERIFIED_INSUFFICIENT_ACCESS,Metadata identity is not evidence of claim support; full text/section not inspected.,HIGH,YES

@@ -1,0 +1,3 @@
+finding_id,remediation_type,target,action,approval_required,status
+F-B2-001,manual_full_text_verification,99 claim-source pairs,Inspect source sections and record page/section evidence.,NO,PENDING
+F-B2-002,source_identity_resolution,unresolved source keys,Retrieve official record or document inaccessible status.,NO,PENDING

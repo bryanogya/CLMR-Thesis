@@ -1,0 +1,7 @@
+id,limitation,severity,impact,follow_up
+LIM-001,No validated marker-to-rear-axle transform was found in the inspected physical tracker path,HIGH,Physical pose-reference consistency remains unresolved,Obtain measured rigid-body geometry and validate transform in a later approved phase
+LIM-002,Parallax due to marker height relative to planar homography was not measured,MEDIUM,Physical localization accuracy is not established,Conduct approved physical calibration/validation
+LIM-003,Several cited quantitative literature claims remain unverified at full-text level,MEDIUM,Exact literature numbers cannot be treated as confirmed,Complete W9.1C.2
+LIM-004,Lyapunov conclusions do not automatically cover sampled saturated hybrid multibody implementation,HIGH,Global implementation stability is not claimed,Retain scope qualification
+LIM-005,Final result records do not serialize gain tuples per record,HIGH,Gain provenance rests on runner and manifest lineage,Preserve runner-based provenance
+LIM-006,Physical experiments and localization validation remain pending,MEDIUM,Research completion cannot yet be declared,Complete planned physical validation

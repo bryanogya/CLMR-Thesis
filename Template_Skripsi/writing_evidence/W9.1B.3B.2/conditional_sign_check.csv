@@ -1,0 +1,2 @@
+﻿rho_m,alpha_rad,beta_rad,k_rho,k_alpha,k_beta,consistent_vdot,opposite_convention_vdot,scope
+0.01,0.1,-0.5,0.615,1.315,-2.8,-0.01321088704726862,0.15784340676727912,"Illustrative point evaluation; gains from conversation, not verified against project; not a simulation."

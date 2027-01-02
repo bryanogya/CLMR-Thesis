@@ -1,0 +1,14 @@
+﻿id,severity,scope,finding,action
+B501,HIGH,Wu2025 MAP-13/17/22,"Exact convergence times, 43.1 s and 7.53% unavailable; claimed omitted constraints contradicted for velocity saturation.","Hold precise numbers, clarify velocity vs torque."
+B502,HIGH,Petrov2025 MAP-12,"Tracking theorem local exponential, not stationary posture theorem.",Scope theorem and cite Li for stabilization.
+B503,HIGH,MAP-47 Patruno,"Omnidirectional vehicle misidentified as camera, additional sensors and coarse/fine alignment omitted.",Correct architecture.
+B504,HIGH,MAP-97 path ratio,Ratio can exceed one if target not reached; straight-line not feasible pose-optimal path.,"Specify denominator, end condition and failure reporting."
+B505,HIGH,MAP-98/99 Monte Carlo,Historical citation boundaries wrong; sampling and success-probability inference require actual protocol.,"Verify sampling log, fixed threshold and paired design."
+B506,MEDIUM,Li2024,Prescribed bounds incorrectly described as measured maxima; proof not simulation.,Use theorem conditions and simulation validation separately.
+B507,MEDIUM,Chenn2024,"Numbers confirmed, mean lateral tracking not terminal position; Monte Carlo is empirical.",Retain values with method and context.
+B508,MEDIUM,Tang2025,Numbers confirmed by abstract but triggering count is not wall-clock computational burden.,Scope to simulation and metric.
+B509,MEDIUM,Jia2023,Low-light and fused accuracy claims exceed evidence; calibration planned future work.,Qualify separate recognition and docking contributions.
+B510,MEDIUM,Chen2024,Contact force reduction does not prove damage prevention.,Describe scope.
+B511,MEDIUM,MAP-95/96,Motor positioning and Reeds-Shepp sources do not establish full pose and acceleration metrics.,Define metrics explicitly and choose aligned sources.
+B512,MEDIUM,MAP-2/3,Contact risk and time not directly tested by Hong/Zotou.,General motivation or use Schumann scoped.
+B513,MEDIUM,Bibliography metadata,Chenn key spelling; Galeli landing/PDF title discrepancy; year distinctions.,"Propose, do not modify entries."

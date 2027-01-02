@@ -1,0 +1,11 @@
+﻿id,scope,snapshot_or_rule,status,codex_action
+AR01,AC-0011–0013,"Snapshot explicitly excludes GPS, LiDAR, wheel encoder and odometry in planned physical architecture.",SNAPSHOT_CONFIRMED_ONLY,"Scan current Bab I–III and hardware/software for stale encoder, odometry or fusion claims; do not change without phase authorization."
+AR02,Physical camera,"Overhead ArUco main physical pose source, not correction of another sensor.",SNAPSHOT_CONFIRMED_ONLY,Differentiate PyBullet ground-truth state from physical visual pose.
+AR03,Reference markers,"Ground frame, coordinate units, axis signs and ID order must match H direction.",CHECK_REQUIRED,Inspect existing calibration/homography artifacts read-only.
+AR04,Marker height,Ground reference vs elevated robot marker may violate planar assumption.,CHECK_REQUIRED_HIGH,Measure/inspect plane heights and model; no alteration or new measurement in this phase.
+AR05,Camera pipeline,Raw vs undistorted pixel space must match H calibration and runtime.,CHECK_REQUIRED_HIGH,Review actual code; avoid double undistortion and crop/resolution mismatch.
+AR06,Pose reference,Marker center and CLMR rear axle not necessarily coincident.,CHECK_REQUIRED_HIGH,"Verify marker-to-body transform, yaw offset and heading direction."
+AR07,Marker occlusion,No odometry bridge in snapshot.,CHECK_REQUIRED,Verify loss/stale-frame handling and safe stop behavior; do not infer implementation.
+AR08,Validation,Four noncollinear ground point pairs can determine H but fit residual is not independent accuracy.,CHECK_REQUIRED,Use existing independent reference evidence if available; no new trials.
+AR09,Calibration,Pixel residual fit is distinct from planar metric and parking error.,CHECK_REQUIRED,"Keep W8 metrics, independent world error and final parking metrics separate."
+AR10,Estimator terminology,PnP 3D pose vs planar pixel-to-world H are distinct.,CHECK_REQUIRED,"Describe actual method after inspecting production code, not both by default."

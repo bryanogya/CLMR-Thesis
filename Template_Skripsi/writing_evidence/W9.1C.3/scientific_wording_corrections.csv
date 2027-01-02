@@ -1,0 +1,7 @@
+"id","file","old_issue","new_scientific_wording","status"
+"WORD-001","bab1.tex","Exact Wu and He numerical claims sounded confirmed","Values are not used as universal or directly comparable performance facts","APPLIED"
+"WORD-002","bab2.tex","Camera type inferred from Patruno2024","Patruno is limited to robot omnidirectional configuration","APPLIED"
+"WORD-003","bab2.tex","Zhang2024 implied unsupported SMC improvement","BSC-SMC relevance retained without unverified magnitude claim","APPLIED"
+"WORD-004","bab2.tex","Wiech2019 accuracy generalized","Accuracy is conditioned on geometry and test configuration","APPLIED"
+"WORD-005","bab2.tex","Audit/full-text language","Context and comparability are stated directly in scientific prose","APPLIED"
+"WORD-006","bab3.tex","Linear control and Lyapunov wording too absolute","Claims are conditioned on model, domain, and invariance assumptions","APPLIED"

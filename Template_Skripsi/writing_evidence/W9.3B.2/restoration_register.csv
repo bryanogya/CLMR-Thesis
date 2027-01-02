@@ -1,0 +1,5 @@
+item,location,restoration_action,status,limitation
+R-001,"bab3.tex:813-870","Restored the original node order, branches, notation, feedback routes, and layout of fig:flowchart_parking before W9.3B.",APPLIED,"The restored diagram simplifies terminal evaluation."
+R-002,"bab3.tex:868-869","Caption and label retained exactly as the original flowchart.",APPLIED,"None."
+R-003,"bab3.tex:871","Added a conceptual-illustration qualification immediately after the figure.",APPLIED,"The flowchart is not a complete terminal-protocol representation."
+R-004,"bab3.tex:876-886","Preserved narrative on target transition, precision and thesis acceptance, confirmation, hold, and timeout.",PRESERVED,"The stopping-condition representation remains a documented limitation by user decision."

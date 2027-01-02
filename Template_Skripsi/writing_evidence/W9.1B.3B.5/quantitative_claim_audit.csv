@@ -1,0 +1,18 @@
+﻿id,source,metric,value,unit,status,context
+Q01,Wu2025,Position convergence time proposed/comparator,20 / 30,s,UNVERIFIED_FULL_TEXT,"Snapshot graph interpretation, threshold unclear."
+Q02,Wu2025,Heading convergence proposed/comparator,12 / 20,s,UNVERIFIED_FULL_TEXT,Snapshot graph interpretation.
+Q03,Wu2025,Angular velocity settling proposed/comparator,22 / 35,s,UNVERIFIED_FULL_TEXT,Snapshot graph interpretation.
+Q04,Wu2025,Faster convergence range,8–15,s,UNVERIFIED_FULL_TEXT,Do not infer from abstract.
+Q05,Wu2025,Distance threshold and elapsed time,0.001 / 43.1,m / s,UNVERIFIED_FULL_TEXT,Table row 1 and narrative.
+Q06,Wu2025,Travel distance reduction,7.53,%,UNVERIFIED_FULL_TEXT,Baseline not established.
+Q07,Li2024,Prescribed absolute velocity limit,1.6,m/s,VERIFIED_SOURCE_SPECIFIC,"§4, not measured peak."
+Q08,Li2024,Prescribed absolute yaw-rate limit,5.1,rad/s,VERIFIED_SOURCE_SPECIFIC,"§4, not measured peak."
+Q09,Li2024,Prescribed absolute generalized torque limits,3.3 / 51,N m,VERIFIED_SOURCE_SPECIFIC,"§4, not necessarily individual wheel torque."
+Q10,Chenn2024,Mean lateral distance RF-LNMPC parallel/vertical,0.032 / 0.038,m,VERIFIED_SOURCE_SPECIFIC,"Table 2, not final pose."
+Q11,Chenn2024,SD lateral RF-LNMPC parallel/vertical,0.012 / 0.015,m,VERIFIED_SOURCE_SPECIFIC,Table 2.
+Q12,Chenn2024,Mean yaw error RF-LNMPC parallel/vertical,1.321 / 0.561,deg,VERIFIED_SOURCE_SPECIFIC,"Table 3, not final heading."
+Q13,Chenn2024,SD yaw RF-LNMPC parallel/vertical,0.379 / 0.123,deg,VERIFIED_SOURCE_SPECIFIC,Table 3.
+Q14,Tang2025,Tracking error reduction,46.03,%,VERIFIED_ABSTRACT_ONLY,ESO/APST-MPC vs MPC simulation.
+Q15,Tang2025,Trigger count reduction,>59.8,%,VERIFIED_ABSTRACT_ONLY,Not compute time.
+Q16,Jia2023,Target recognition accuracy,95,%,VERIFIED_SOURCE_SPECIFIC,Not final docking accuracy.
+Q17,Neeharika2025,Monte Carlo realizations,2000,count,VERIFIED_SOURCE_SPECIFIC,"Plant parameter uncertainty, not CLMR initial poses."

@@ -1,0 +1,6 @@
+figure_id,correction,status,verification
+F005,"sumbu horizontal diubah menjadi x; kurva diberi definisi V(x)=0.55x^2 dan caption buatan penulis",APPLIED,"TikZ node and caption inspected"
+F006,"delta menjadi radius lingkaran dalam; epsilon menjadi radius lingkaran luar; lintasan dimulai di dalam delta dan menuju x-bar",APPLIED,"TikZ radii and trajectory coordinates inspected"
+F008,"radius r dimulai dari (0,0); p_n dan p_d berada pada satu garis radial dengan faktor skala 1.6",APPLIED,"coordinates satisfy p_d=1.6 p_n"
+F009,"ilustrasi dipertahankan; narasi menyatakan komponen tangensial tidak selalu tegak lurus arah radial",APPLIED,"paragraph inspected"
+ALL,"empat caption menegaskan ilustrasi buatan penulis; citation dipindahkan ke narasi teori",APPLIED,"four labels preserved and citation keys retained"

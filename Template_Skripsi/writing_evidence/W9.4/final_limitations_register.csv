@@ -1,0 +1,7 @@
+limitation_id,limitation_group,status,severity,source_evidence,not_resolved_because,next_phase
+L-W9-001,"literature verification and external figure provenance",OPEN,MEDIUM,"W9.1B.2/W9.1B.2R and W9.2C","Some full-text, source-alignment, licensing, or permission evidence remains incomplete.","W9.1C/W9.2 follow-up as approved"
+L-W9-002,"marker-to-rear-axle transform and parallax",OPEN,MEDIUM,"W9.1B.3E D-002; W9.2C","The physical rigid-body offset and height-related homography effects have not been validated.","Physical validation"
+L-W9-003,"physical localization and hardware validation",OPEN,MEDIUM,"W9.1C.3 and W9.2C","ArUco accuracy, marker loss, latency, steering, actuator behavior, and physical parking remain unmeasured.","Physical experiment phase"
+L-W9-004,"Bab IV figure integration and editorial refinement",OPEN,LOW,"W9.3A","Twenty-four placeholders and selected process-oriented wording remain.","Final Chapter IV integration/editorial phase"
+L-W9-005,"simulation interpretation and Lyapunov scope",OPEN,MEDIUM,"W9.1C.3/W9.3A","Results are bounded by the tested arena, model, initial-condition distribution, sampled acceptance, saturation, switching, and ideal continuous-time proof assumptions.","Final scientific discussion and physical validation"
+L-W9-006,"terminal flowchart representation",OPEN,MEDIUM,"W9.3B.2","Restoration follows the explicit user decision; the conceptual diagram remains intentionally incomplete for terminal details.","Only with future explicit user approval"

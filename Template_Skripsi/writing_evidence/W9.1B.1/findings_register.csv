@@ -1,0 +1,5 @@
+finding_id,severity,status,summary,evidence,action
+F-001,HIGH,OPEN_WITH_LIMITATION,All 67 cited keys received an explicit metadata outcome; only records classified as verified have a Crossref or named authoritative record.,external_metadata_verification.csv,Use verified metadata as input to W9.1B.2; do not infer claim support.
+F-002,MEDIUM,OPEN,Priority metadata entries require differentiated handling: Wiech2019 has DOI match; Han2024 and Chaudhry2025 have external records; NOAAmagnetic is not among the 67 cited keys.,priority rows and W9.1A citation inventory,Review source claims and bibliography scope in W9.1B.2.
+F-003,MEDIUM,CLOSED_FOR_IDENTITY_AUDIT,No confirmed duplicate bibliographic identities were found in the cited-key inventory.,duplicate_identity_audit.csv,Reopen only if full-text/source-version evidence reveals a duplicate.
+F-004,LOW,INFORMATIONAL,The 69 unused bibliography entries are outside the 67-key cited-source verification inventory.,W9.1A baseline,No deletion or bibliography change in this phase.

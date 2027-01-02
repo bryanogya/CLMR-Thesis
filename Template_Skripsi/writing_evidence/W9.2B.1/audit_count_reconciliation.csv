@@ -1,0 +1,6 @@
+register,unit_of_count,high,medium,low,info,total,interpretation
+W9.2A figure_provenance_audit,figure rows,4,7,0,12,23,one provenance classification per figure
+W9.2A figure_technical_consistency,figure rows,1,15,0,7,23,one technical classification per figure; not additive to provenance
+W9.2A figure_remediation_queue,unique remediation items,4,8,0,0,12,actionable queue and basis for W9.2B.1
+W9.2A validation_summary,overlapping audit events,4,16,0,23,43,aggregate classification events across registers; not unique findings
+W9.2B.1 replacement scope,replaced high-priority figures,4,0,0,0,4,all HIGH queue items addressed

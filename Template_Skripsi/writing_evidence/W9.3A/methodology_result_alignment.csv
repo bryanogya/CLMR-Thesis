@@ -1,0 +1,9 @@
+alignment_id,methodology_item,methodology_location,result_location,status,severity,evidence,recommendation
+MR-001,final controller gains,"bab3.tex controller methodology",bab4.md 4.2.2,ALIGNED,INFO,"Reported gains match frozen final values.","Retain values and provenance qualification."
+MR-002,"parking strategy","bab3.tex 810,879,887","bab4.md 4.2.3",ALIGNED,INFO,"Targets, transition radius, and two-stage strategy agree.","No change required except flowchart correction noted separately."
+MR-003,termination protocol,"bab3.tex 879-881",bab4.md 338-383,ALIGNED,INFO,"Precision, confirmation, hold, and timeout are consistent.","Retain sampled-observation limitation."
+MR-004,Monte Carlo design,"bab3.tex 909",bab4.md 449-516,ALIGNED,INFO,"Scenario count, pairing, seed, and valid-execution accounting agree.","No change required."
+MR-005,pose acceptance and geometry,"bab3.tex evaluation methodology",bab4.md 4.2.4-4.2.5,ALIGNED,INFO,"Pose acceptance, containment, sampled overlap, and simulator collision are kept distinct.","Do not collapse them into collision-free physical parking."
+MR-006,calibration metrics,"bab3.tex calibration methodology",bab4.md configuration discussion,ALIGNED,INFO,"MRE/RMSE definitions are consistent; no new calibration results are claimed.","Keep intrinsic pixel residuals separate from world-coordinate localization."
+MR-007,physical validation,"bab3.tex planned physical tests",bab4.md limitations,ALIGNED,INFO,"No completed physical experiment is reported as a simulation result.","Preserve pending physical validation status."
+MR-008,figure availability,"bab4.md: 54-790",W9.2C,INCOMPLETE_PRESENTATION,LOW,"The Markdown draft contains 24 explicit figure placeholders, including figures whose source artifacts are named but not embedded.","Resolve or retain placeholders explicitly during final manuscript integration."

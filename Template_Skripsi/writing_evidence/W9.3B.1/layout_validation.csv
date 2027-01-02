@@ -1,0 +1,7 @@
+check_id,criterion,evidence,expected,actual,status
+LY-001,Stop placement,"node stop","Below check_pose","below of=check_pose",PASS
+LY-002,Control placement,"node control","Right column","right of=check_pose",PASS
+LY-003,Pose branches,"draw check_pose","Yes to Stop; No to Control","Both branches present",PASS
+LY-004,Feedback routing,"draw switch_goal and motor","Outer-side routes without crossing nodes","east-side |- routes present",PASS
+LY-005,Logical preservation,"flowchart_logic_validation.csv from W9.3B","No algorithm or parameter change","Only layout and epsilon_p narrative changed",PASS
+LY-006,Visual style,"tikzpicture styles","Black-white and existing font style","Existing styles preserved",PASS

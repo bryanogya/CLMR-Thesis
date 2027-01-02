@@ -1,0 +1,20 @@
+{
+  "status": "W9_2_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w9c",
+  "figures_consolidated": 23,
+  "user_confirmations_resolved": 2,
+  "external_provenance_limitations_open": 9,
+  "marker_rear_axle_limitations_open": true,
+  "parallax_limitations_open": true,
+  "manuscript_modified": false,
+  "bibliography_modified": false,
+  "assets_modified": false,
+  "historical_evidence_modified": false,
+  "csv_files_validated": 4,
+  "json_files_validated": 1,
+  "protected_hash_check": "PASS",
+  "git_diff_check": "PASS",
+  "new_simulations": 0,
+  "new_physical_experiments": 0,
+  "automatic_latex_compilations": 0
+}

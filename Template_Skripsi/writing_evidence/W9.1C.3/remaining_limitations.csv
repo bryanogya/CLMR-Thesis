@@ -1,0 +1,7 @@
+"id","limitation","status","impact","follow_up"
+"LIM-001","Marker-to-rear-axle transform is not validated in physical tracker","UNRESOLVED_WITH_JUSTIFICATION","Physical pose reference remains an implementation dependency","Measure rigid-body offset and validate in approved physical phase"
+"LIM-002","Marker height/parallax effect is unmeasured","UNRESOLVED_WITH_JUSTIFICATION","Homography localization accuracy is not established","Physical calibration validation"
+"LIM-003","Wu2025 and Hassani2020 full-text limitations remain","UNRESOLVED_WITH_JUSTIFICATION","Detailed quantitative claims remain qualified","Future authorized literature access"
+"LIM-004","Kim2024 has a duplicated URL field in active bibliography","UNRESOLVED_WITH_JUSTIFICATION","Metadata presentation issue; not changed in this phase","Bibliography cleanup in later approved phase"
+"LIM-005","Historical line numbers shift after corrections","UNRESOLVED_WITH_JUSTIFICATION","Mapping register uses historical line plus current citation-presence recheck","Manual claim-boundary review if needed"
+"LIM-006","Physical experiments remain planned rather than completed","UNRESOLVED_WITH_JUSTIFICATION","No physical validation or universal robustness claim","Complete planned experiments"

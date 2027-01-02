@@ -1,0 +1,2 @@
+﻿source,v_ref,omega_ref,e_x,e_y,e_theta,k1,k2,k3,v_cmd,omega_cmd,e_x_dot,e_y_dot,e_theta_dot,interpretation
+He2023 eq.(4),0.0,0.0,0.0,0.2,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,Nonzero lateral error remains at equilibrium for this illustrative fixed-reference law. Not a test of thesis controller.

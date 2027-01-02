@@ -1,0 +1,3 @@
+queue_id,asset,previous_status,resolution_status,confirmation_basis,impact
+UQ-001,images/diagram-pcs1.png,OPEN,AUTHOR_CONFIRMED_SELF_CREATED,user confirmation in W9.2C request,external attribution and permission review no longer required
+UQ-002,images/diagram-pcs.png,OPEN,AUTHOR_CONFIRMED_SELF_CREATED,user confirmation in W9.2C request,external attribution and permission review no longer required

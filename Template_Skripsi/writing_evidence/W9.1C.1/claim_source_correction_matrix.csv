@@ -1,0 +1,8 @@
+id,claim_area,manuscript_action,source_status,remaining_action
+CS-001,Wu2025 quantitative convergence,Exact values removed,UNVERIFIED_FULL_TEXT,Queue W9.1C.2 full-text check
+CS-002,He2017 GPS errors,Exact values removed,UNVERIFIED_FULL_TEXT,Queue W9.1C.2 source-context verification
+CS-003,Hassani2020 gains and convergence,Exact values removed from table and prose,UNVERIFIED_FULL_TEXT,Queue W9.1C.2 full-text check
+CS-004,Li2024 quantitative limits,Exact values removed,PARTIAL_OR_UNVERIFIED,Queue W9.1C.2
+CS-005,Chenn2024 numerical comparison,Specific numbers removed,PARTIAL_OR_UNVERIFIED,Queue W9.1C.2
+CS-006,Wiech2019 accuracy and overhead vision,Accuracy generalized claim removed; methodological relevance retained,METADATA_OR_LIMITED_ACCESS,Queue W9.1C.2
+CS-007,ArUco physical pose reference,Claim qualified as planned methodology,IMPLEMENTATION_LIMITED,D-002 remains open

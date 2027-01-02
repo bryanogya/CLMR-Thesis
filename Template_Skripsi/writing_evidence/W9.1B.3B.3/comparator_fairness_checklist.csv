@@ -1,0 +1,11 @@
+﻿check_id,topic,requirement,project_status
+CMP-01,Task,"Both controllers must target same pose/goal sequence; if one tracks a moving path and other regulates pose, document different reference formulation and do not present as identical control problem.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-02,Plant and frame,"Same rear-axle reference, L, geometry, sign convention, steering definition, actuator limits.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-03,Reference signals,"Record v_ref/omega_ref or virtual reference design, treatment of terminal zero speed, rho=0 and angle wrap.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-04,Mode logic,"Same initial pose set, stop tolerance, goal switch rules, reverse permission, timeout, failure definitions.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-05,Inputs,"Same applied velocity/steering bounds, sampling period, numerical guard, saturation handling and logging of actual commands.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-06,Tuning,"Document separately selected gains and objective, bounds and budget; identical numeric gains are not inherently fair. Do not require GA if baseline does not use it.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-07,Sensors,"Same localization data, estimator behavior, latency and missing-marker handling.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-08,Metrics,"Same endpoint position/orientation metrics, path length and oscillation/acceleration definitions. Do not compare exact zeros against finite tolerances.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-09,Runtime claims,"Do not infer computational cost from number of formulas or offline optimization. No measured runtime, memory or tuning-effort comparison in snapshot.",PENDING_CODE_AND_MANUSCRIPT_REVIEW
+CMP-10,Interpretation,Nominal theorem vs observed performance separate; avoid universal superiority claim or claim BSC cannot stabilize pose.,PENDING_CODE_AND_MANUSCRIPT_REVIEW

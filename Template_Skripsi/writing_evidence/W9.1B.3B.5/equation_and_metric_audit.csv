@@ -1,0 +1,11 @@
+﻿id,scope,conditional_definition,finding,disposition
+M01,End-position error,"e_p=norm([x_f-x_d,y_f-y_d])",Use same point/frame (rear axle); define stop and time horizon.,"Check code/recorded results, no recomputation."
+M02,End-heading error,"e_theta=abs(atan2(sin(theta_f-theta_d),cos(theta_f-theta_d)))","Use rad or deg consistently, wrap at pi; position alone insufficient.",Keep success joint condition.
+M03,Stop criterion,abs(v)<=v_tol AND abs(omega)<=omega_tol for specified dwell or explicit documented stop rule,v tending zero is not finite-time test; timeout and pose validity explicit.,Do not invent tolerances or implementation.
+M04,Acceleration,a_k=(v_k-v_(k-1))/(t_k-t_(k-1)); a_max=max abs(a_k),"Requires actual timestamps or verified constant dt; signed velocity derivative longitudinal only, not vector acceleration.","Distinguish command vs measured velocity; gaps, filters, noise and endpoints."
+M05,Angular acceleration,alpha_k=(omega_k-omega_(k-1))/dt,Unit rad/s² or deg/s² with explicit conversion; not steering angle acceleration.,Verify implementation only when available.
+M06,Smoothness,j_k=(a_k-a_(k-1))/dt or integral jerk² if explicitly defined,Low max acceleration does not guarantee low jerk; De Carvalho uses jerk metric.,Do not add new metric unless authorized.
+M07,Path ratio,S_ref=norm(p_d-p_0); S_act=sum norm(p_k-p_(k-1)); R_L=S_ref/S_act for S_act>0,"If actual final != target ratio may exceed 1; Euclidean lower bound for exact endpoint, not curvature-constrained optimum.","Specify zero distance, failure handling; don't silently clamp."
+M08,Success rate,"p_hat=(1/N) sum I_i, I_i=1 iff joint predefined success condition under fixed horizon and valid pose","Sample proportion, not proof of stability or true probability across all pose domain.","Keep denominator including failures/timeouts, paired runs and prespecified exclusions."
+M09,Sampling protocol,Fixed grid vs random draws vs stratified random repeats,"Grid not automatically Monte Carlo; seed, distributions, limits, strata, shared starts for controllers.",Audit actual logs later; no new trials/statistics.
+M10,Tracking vs endpoint,mean lateral along path != final Euclidean target error,Chen RF-LNMPC comparison uses along-path errors; no numerical ranking against thesis endpoint.,Separate tables and units.

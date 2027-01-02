@@ -1,0 +1,45 @@
+{
+  "status": "W9_1B3E_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "branch": "writing/w9c",
+  "read_only": true,
+  "high_findings": {
+    "D-001": "RESOLVED_WITH_EVIDENCE",
+    "D-002": "UNRESOLVED_INSUFFICIENT_EVIDENCE",
+    "D-003": "RESOLVED_WITH_EVIDENCE"
+  },
+  "execution_lineage": {
+    "final_valid_records": 240,
+    "paired_conditions": 120,
+    "actual_invocations": 241,
+    "infrastructure_failures": 1,
+    "new_final_runner_records": 228,
+    "pilot_records_imported": 12
+  },
+  "gain_lineage": {
+    "dlm": {"k_rho": 0.35, "k_alpha": 3.4, "k_beta": 6.5},
+    "bsc": {"k_rho": 0.35, "k_beta": 0.6036928768687413, "k_z": 3.1887074930959405},
+    "legacy_path_in_final_runner": false,
+    "per_record_gain_serialization": false
+  },
+  "path_ratio": {
+    "final_field": "path_length_ratio_thesis",
+    "final_definition": "S_ideal/S_actual",
+    "legacy_definition": "S_actual/S_ideal",
+    "records_in_correction_report": 240
+  },
+  "protected_hashes_recorded": 18,
+  "csv_validation": "PASSED_ALL_8_CSV_FILES",
+  "json_validation": "PASSED",
+  "git_diff_check": "PASSED",
+  "new_simulations": 0,
+  "new_pybullet_clients": 0,
+  "new_physical_tests": 0,
+  "new_statistical_tests": 0,
+  "latex_compilations": 0,
+  "limitations": [
+    "Gain provenance is established from immutable runner source and artifact lineage, not serialized in each result JSON.",
+    "No measured rigid-body marker-to-rear-axle transform was found in the inspected REAL code.",
+    "Homography height/parallax magnitude remains unmeasured.",
+    "No frozen result was recalculated during W9.1B.3E."
+  ]
+}

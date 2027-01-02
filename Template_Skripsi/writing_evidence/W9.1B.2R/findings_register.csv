@@ -1,0 +1,5 @@
+finding_id,severity,status,finding,evidence,action
+R-001,HIGH,CONFIRMED,W9.1A BibTeX field parser used regex boundaries and allowed trailing comments/next-entry text in field values.,W9_1B2R_recovery.py; Alwan2024/Azizi2021 source entries,Use corrected inventory for retrieval; do not rewrite historical evidence.
+R-002,HIGH,CONFIRMED,W9.1A citation extraction stored a fixed 500-character line fragment and one row per key rather than command occurrence.,W9_1A_generate_audit.py lines 43-54,Use command-level and sentence-level inventories.
+R-003,HIGH,CONFIRMED,W9.1B.2 keyword classifier mislabeled narrative technical text as SOURCE_DERIVED_EQUATION.,W9_1B2_finalize.py function cls; corrected classification review,Use syntax-aware corrected classifier.
+R-004,MEDIUM,CONFIRMED,Open full-text URLs were recorded in W9.1B.1 but not inspected in W9.1B.2.,W9.1B.1 full_text_availability.csv; W9.1B.2 evidence access registry,Prioritize retrieval readiness; do not infer support.
